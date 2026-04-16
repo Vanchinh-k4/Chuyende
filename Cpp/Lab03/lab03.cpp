@@ -16,19 +16,31 @@ public:
     }
 };  
 
+// Tính kế thừa
 class GasCar : public Car {
 public:
+    int fuelCapacity;
+
+     void doXang() {
+        cout << "Xang da bom day " << fuelCapacity << " lit vao xe." << endl;
+    }   
+
     void startEngine() override {
-        cout << "Dong co xang da khoi dong." << endl;
+        cout << "Dong co xang khoi dong di khoang 2 tuan se dot "<<fuelCapacity<<" lit" << endl;
     }
+
+   
 };
 int main()
 {
     // object
     GasCar myCar;
     myCar.brand = "Toyota";
-    myCar.color = "Black";    
+    myCar.color = "Black";
+    myCar.fuelCapacity = 50;    
     myCar.displayDashboard();
+    myCar.doXang();
+
     myCar.startEngine();
     return 0;
 }

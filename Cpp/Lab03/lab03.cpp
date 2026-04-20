@@ -2,9 +2,15 @@
 using namespace std;
 // class
 class Car{
+// private: Chỉ truy cập được từ bên trong chính lớp Car.    
 private:
     // attributes
     int currentSpeed = 0;
+    string secretGPSCode = "GPS-12345";
+//Truy cập được từ bên trong lớp Car và lớp con     
+protected:
+    string chassisNumber = "VIN-0000";
+//public: Truy cập được từ bên trong, lớp dẫn xuất và bên ngoài lớp (Hàm main)
 public:
     // attributes
     string brand;
@@ -19,6 +25,14 @@ public:
             currentSpeed = 0;
         }
     }
+
+    // Hàm này chứng minh truy cập từ bên trong lớp -> Cả 3 đều được
+    void testAccessInsideClass() {
+        cout << "Bên trong Car Public brand: " << brand << endl;
+        cout << "Bên trong Car Protected chassis: " << chassisNumber << endl;
+        cout << "Bên trong Car Private GPS: " << secretGPSCode << endl; // Hoàn toàn hợp lệ
+    }
+
     int getSpeed() {
         return currentSpeed;
     }
@@ -39,6 +53,22 @@ class GasCar : public Car {
 public:
     int fuelCapacity;
 
+    // Hàm này chứng minh truy cập từ lớp dẫn xuất 
+    void testAccessFromDerivedClass() {
+        cout << "\nTest truy cap tu lop GasCar" << endl;
+        
+        // public
+        brand = "Toyota"; 
+        cout << "1. Public brand -> Thanh cong" << endl;
+
+        // protected
+        chassisNumber = "VIN-TOYOTA-999"; 
+        cout << "2. Protected chassisNumber -> Thanh cong, So khung: " << chassisNumber << endl;
+
+        // private 
+        cout << "3. Private secretGPSCode -> That bai" << endl;
+    }
+    
      void doXang() {
         cout << "Xang da bom day " << fuelCapacity << " lit vao xe." << endl;
     }   
@@ -96,5 +126,26 @@ int main()
         listCar[i]->displayDashboard();
         listCar[i]->startEngine();  
     }
+
+    cout << "\nTest truy cap tu ben trong lop Car" << endl;
+    myGasCar.testAccessInsideClass();
+
+    cout << "\nTest truy cap tu ben ngoai lop - Ham Main" << endl;
+    
+    // public
+    myGasCar.brand = "Toyota";
+    myGasCar.color = "Black";
+    cout << "1. Public brand, color -> Thanh cong" << endl;
+
+    // protected
+    cout << "2. Protected chassisNumber -> that bai" << endl;
+
+    // private 
+    cout << "3. Private secretGPSCode -> That bai" << endl;
+
+
+    // Gọi hàm test từ lớp con để chứng minh bảng yêu cầu
+    myGasCar.testAccessFromDerivedClass();
+
     return 0;
 }

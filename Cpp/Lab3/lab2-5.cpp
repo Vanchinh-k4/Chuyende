@@ -1,22 +1,26 @@
 #include <iostream>
 using namespace std;
 
-class Student {
+class Animal {
 private:
+    string name;
     int age;
 
 public:
-    void setAge(int a) {
-        age = a;
-    }
+    void setName(string n) { name = n; }
+    void setAge(int a) { if (a > 0) age = a; }
 
-    int getAge() {
-        return age;
+    string getName() { return name; }
+    int getAge() { return age; }
+
+    void showInfo() {
+        cout << name << " - " << age << endl;
     }
 };
 
 int main() {
-    Student s;
-    s.setAge(69);
-    cout << s.getAge();
+    Animal a;
+    a.setName("Dog");
+    a.setAge(3);
+    a.showInfo();
 }

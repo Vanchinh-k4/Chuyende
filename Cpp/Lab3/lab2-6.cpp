@@ -8,7 +8,7 @@ protected:
 public:
     Animal(string n) { name = n; }
     virtual void speak() {
-        cout << "Animal sound\n";
+        cout << "Suc Vat Noi\n";
     }
 };
 

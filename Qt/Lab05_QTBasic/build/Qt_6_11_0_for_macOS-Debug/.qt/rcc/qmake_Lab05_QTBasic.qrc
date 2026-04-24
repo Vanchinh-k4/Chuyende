@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Lab05_QTBasic">
+    <file alias="qmldir">/Users/phangiahoang/Desktop/Hoang22IT100/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Qt_6_11_0_for_macOS-Debug/Lab05_QTBasic/qmldir</file>
+  </qresource>
+</RCC>
+

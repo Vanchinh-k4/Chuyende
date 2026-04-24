@@ -1,0 +1,15 @@
+-rootPath
+/Users/phangiahoang/Desktop/Hoang22IT100/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic
+-cmake-output
+-output-file
+/Users/phangiahoang/Desktop/Hoang22IT100/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Qt_6_11_0_for_macOS-Debug/.qt/qml_imports/appLab05_QTBasic_build.cmake
+-importPath
+/Users/phangiahoang/Desktop/Hoang22IT100/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Qt_6_11_0_for_macOS-Debug
+-importPath
+/Users/phangiahoang/Desktop/Hoang22IT100/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Qt_6_11_0_for_macOS-Debug/Lab05_QTBasic
+-importPath
+/Users/phangiahoang/Qt/6.11.0/macos/qml
+-qrcFiles
+/Users/phangiahoang/Desktop/Hoang22IT100/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Qt_6_11_0_for_macOS-Debug/.qt/rcc/qmake_Lab05_QTBasic.qrc
+/Users/phangiahoang/Desktop/Hoang22IT100/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Qt_6_11_0_for_macOS-Debug/.qt/rcc/appLab05_QTBasic_raw_qml_0.qrc
+/Users/phangiahoang/Desktop/Hoang22IT100/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Qt_6_11_0_for_macOS-Debug/.qt/rcc/appLab05_QTBasic_raw_res_0.qrc

@@ -1,0 +1,6 @@
+module Lab05_QTBasic
+typeinfo appLab05_QTBasic.qmltypes
+prefer :/qt/qml/Lab05_QTBasic/
+Main 254.0 Main.qml
+depends QtQuick
+

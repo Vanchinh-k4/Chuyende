@@ -27,12 +27,12 @@ Makefile*
 *.prl
 *.app
 moc_*.cpp
-ui_*.h
+ui_*.hddd
 qrc_*.cpp
 Thumbs.db
 *.res
 *.rc
-/.qmake.cache
+/.qmake.cached
 /.qmake.stash
 
 # qtcreator generated files

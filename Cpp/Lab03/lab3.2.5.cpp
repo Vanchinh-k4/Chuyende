@@ -1,26 +1,19 @@
 #include <iostream>
 using namespace std;
 
-class Computer {
+class Account {
+private:
+    string pin = "1234";
 public:
-    virtual void task() { cout << "Dang xu ly..." << endl; }
-};
-
-class GamingPC : public Computer {
-public:
-    void task() override { cout << "Dang xu ly do hoa Game..." << endl; }
-};
-
-class OfficePC : public Computer {
-public:
-    void task() override { cout << "Dang xu ly file Excel..." << endl; }
+    void checkPin(string input) {
+        if (input == pin) cout << "Dang nhap thanh cong!" << endl;
+        else cout << "Sai ma PIN!" << endl;
+    }
 };
 
 int main() {
-    Computer* c1 = new GamingPC();
-    Computer* c2 = new OfficePC();
-    c1->task();
-    c2->task();
-    delete c1; delete c2;
+    Account myAcc;
+    myAcc.checkPin("1111");
+    myAcc.checkPin("1234");
     return 0;
 }

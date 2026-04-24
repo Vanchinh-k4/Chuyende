@@ -1,0 +1,58 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img_Lab06/Panel.png</file>
+        <file>img_Lab06/shade.png</file>
+        <file>img_Lab06/Speedometer.png</file>
+        <file>img_Lab06/SportCarFloorShadow.png</file>
+        <file>img_Lab06/Tacometer.png</file>
+        <file>img_Lab06/TopBar.png</file>
+        <file>img_Lab06/icons/bottom.png</file>
+        <file>img_Lab06/icons/cloud.svg</file>
+        <file>img_Lab06/icons/desal.svg</file>
+        <file>img_Lab06/icons/feaul.svg</file>
+        <file>img_Lab06/icons/left.svg</file>
+        <file>img_Lab06/icons/right.svg</file>
+        <file>img_Lab06/icons/vector3.png</file>
+        <file>img_Lab06/icons/vector4.png</file>
+        <file>img_Lab06/icons/Vector 1.png</file>
+        <file>img_Lab06/icons/Vector 1.svg</file>
+        <file>img_Lab06/icons/Vector 2.png</file>
+        <file>img_Lab06/icons/Vector 2.svg</file>
+        <file>img_Lab06/icons/icons-left/icon-park-solid_right-two.svg</file>
+        <file>img_Lab06/icons/icons-left/mdi_car-battery.svg</file>
+        <file>img_Lab06/icons/icons-left/mdi_car-handbrake.svg</file>
+        <file>img_Lab06/icons/icons-left/mdi_car-tire-alert.svg</file>
+        <file>img_Lab06/icons/icons-left/mdi_oil.svg</file>
+        <file>img_Lab06/icons/icons-left/ph_engine-bold.svg</file>
+        <file>img_Lab06/icons/icons-left-checked/icon-park-solid_right-two.svg</file>
+        <file>img_Lab06/icons/icons-left-checked/mdi_car-battery.svg</file>
+        <file>img_Lab06/icons/icons-left-checked/mdi_car-handbrake.svg</file>
+        <file>img_Lab06/icons/icons-left-checked/mdi_car-tire-alert.svg</file>
+        <file>img_Lab06/icons/icons-left-checked/mdi_oil.svg</file>
+        <file>img_Lab06/icons/icons-left-checked/ph_engine-bold.svg</file>
+        <file>img_Lab06/icons/icons-right/icon-park-solid_right-two.svg</file>
+        <file>img_Lab06/icons/icons-right/mdi_car-brake-parking.svg</file>
+        <file>img_Lab06/icons/icons-right/mdi_car-light-dimmed.svg</file>
+        <file>img_Lab06/icons/icons-right/mdi_car-light-fog.svg</file>
+        <file>img_Lab06/icons/icons-right/mdi_car-light-high.svg</file>
+        <file>img_Lab06/icons/icons-right/mdi_seatbelt.svg</file>
+        <file>img_Lab06/icons/icons-right-checked/icon-park-solid_right-two.svg</file>
+        <file>img_Lab06/icons/icons-right-checked/mdi_car-brake-parking.svg</file>
+        <file>img_Lab06/icons/icons-right-checked/mdi_car-light-dimmed.svg</file>
+        <file>img_Lab06/icons/icons-right-checked/mdi_car-light-fog.svg</file>
+        <file>img_Lab06/icons/icons-right-checked/mdi_car-light-high.svg</file>
+        <file>img_Lab06/icons/icons-right-checked/mdi_seatbelt.svg</file>
+        <file>img_Lab06/icons/Road/car.png</file>
+        <file>img_Lab06/icons/Road/carRoad.svg</file>
+        <file>img_Lab06/icons/Road/Frame 33.png</file>
+        <file>img_Lab06/icons/Road/mdi_clock-time-four-outline.svg</file>
+        <file>img_Lab06/icons/Road/mdi_map-marker-outline.svg</file>
+        <file>img_Lab06/icons/Road/mdi_turn-right-bold.svg</file>
+        <file>img_Lab06/icons/Road/mingcute_steering-wheel-fill.svg</file>
+        <file>img_Lab06/icons/Road/road.png</file>
+        <file>img_Lab06/icons/Road/road2.png</file>
+        <file>img_Lab06/icons/Road/road3.svg</file>
+        <file>img_Lab06/icons/Road/SpeedLimit.svg</file>
+        <file>img_Lab06/icons/Road/ss.svg</file>
+    </qresource>
+</RCC>

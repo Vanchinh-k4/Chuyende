@@ -1,0 +1,5 @@
+module Lab05_QTBasic
+typeinfo appLab05_QTBasic.qmltypes
+prefer :/Lab05_QTBasic/
+Main 1.0 Main.qml
+

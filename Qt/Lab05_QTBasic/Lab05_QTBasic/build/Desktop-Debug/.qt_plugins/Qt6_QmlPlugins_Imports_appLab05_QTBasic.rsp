@@ -1,0 +1,14 @@
+-rootPath
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic
+-cmake-output
+-output-file
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/.qt_plugins/Qt6_QmlPlugins_Imports_appLab05_QTBasic.cmake
+-importPath
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/Lab05_QTBasic
+-importPath
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug
+-importPath
+/usr/lib/x86_64-linux-gnu/qt6/qml
+-qrcFiles
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/.rcc/qmake_Lab05_QTBasic.qrc
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/.rcc/appLab05_QTBasic_raw_qml_0.qrc

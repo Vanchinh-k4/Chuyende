@@ -1,0 +1,15 @@
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster_automoc_json_extraction.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster_qmltyperegistration.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/all_qmltyperegistrations.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster_other_files.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster_qmllint.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster_qmllint_json.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/all_qmllint.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/all_qmllint_json.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster_tooling.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster_qmlimportscan.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster_autogen_timestamp_deps.dir
+/home/noname12/Documents/Tkhoa2Dev/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/Lab05_QTBasic/build/Desktop-Debug/CMakeFiles/SuzukiCluster_autogen.dir

@@ -1,0 +1,5 @@
+module com.suzuki.cluster
+typeinfo SuzukiCluster.qmltypes
+prefer :/com/suzuki/cluster/
+Main 1.0 Main.qml
+

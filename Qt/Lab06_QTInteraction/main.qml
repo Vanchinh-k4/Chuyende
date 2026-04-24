@@ -4,7 +4,7 @@ import "Common"
 
 Window {
     width: 1500
-    height: 750
+    height: 1500
     visible: true
     title: qsTr("Dashboard")
 
@@ -42,10 +42,19 @@ Window {
                 anchors.verticalCenterOffset: 100   // âm = đẩy lên trên
 
                 fillMode: Image.PreserveAspectFit
+
             }
+            QIndicator {
+                            anchors.fill: speedometer
+                            needleAngle: dashboardController.tachoAngle
+                            needleColor: "#d93a3a"
+                            pivotColor: "#707070"
+                            needleWidth: speedometer.width * 0.018
+                            needleLength: speedometer.width * 0.32
+                        }
             Image {
                 id: tacometer
-                source: "../img_Lab05/Tacometer.png"
+                source: "qrc:/img_Lab05/Tacometer.png"
 
                 anchors.right: parent.right
                 anchors.rightMargin: 300   // chỉnh khoảng cách từ mép phải
@@ -55,9 +64,17 @@ Window {
 
                 fillMode: Image.PreserveAspectFit
             }
+            QIndicator {
+                            anchors.fill: tacometer
+                            needleAngle: dashboardController.speedAngle
+                            needleColor: "#d93a3a"
+                            pivotColor: "#707070"
+                            needleWidth: tacometer.width * 0.018
+                            needleLength: tacometer.width * 0.32
+                        }
             Image {
                 id: topBar
-                source: "../img_Lab05/Top Bar.png"
+                source: "qrc:/img_Lab05/Top Bar.png"
 
                 anchors.top: parent.top
                 anchors.horizontalCenter: parent.horizontalCenter
@@ -82,9 +99,12 @@ Window {
                 fillMode: Image.PreserveAspectFit
             }
             Image {
-                source: "../img_Lab05/icons/icons-left/mdi_car-battery.svg"
+               // source: "../img_Lab05/icons/icons-left/mdi_car-battery.svg"
                 x: 950
                 y: 200
+                source: dashboardController.batteryEnabled
+                        ? "../img_Lab05/icons/icons-left-checked/mdi_car-battery.svg"
+                        : "../img_Lab05/icons/icons-left/mdi_car-battery.svg"
             }
             Image {
                 source: "../img_Lab05/icons/icons-left/mdi_car-tire-alert.svg"
@@ -93,15 +113,21 @@ Window {
             }
 
             Image {
-                source: "../img_Lab05/icons/icons-left/mdi_oil.svg"
+                //source: "../img_Lab05/icons/icons-left/mdi_oil.svg"
                 x: 630
                 y: 416
+                source: dashboardController.engineOilEnabled
+                            ? "../img_Lab05/icons/icons-left-checked/mdi_oil.svg"
+                            : "../img_Lab05/icons/icons-left/mdi_oil.svg"
             }
 
             Image {
-                source: "../img_Lab05/icons/icons-left/icon-park-solid_right-two.svg"
+                //source: "../img_Lab05/icons/icons-left/icon-park-solid_right-two.svg"
                 x: 470
                 y: 524
+                source: dashboardController.turnLeftEnabled
+                            ? "../img_Lab05/icons/icons-left-checked/icon-park-solid_right-two.svg"
+                            : "../img_Lab05/icons/icons-left/icon-park-solid_right-two.svg"
             }
 
             Image {
@@ -120,9 +146,12 @@ Window {
                 y: 250
             }
             Image {
-                source: "../img_Lab05/icons/icons-right/mdi_car-light-high.svg"
+                //source: "../img_Lab05/icons/icons-right/mdi_car-light-high.svg"
                 x: 3750
                 y: 356
+                source: dashboardController.hiBeamEnabled
+                        ? "../img_Lab05/icons/icons-right-checked/mdi_car-light-high.svg"
+                        : "../img_Lab05/icons/icons-right/mdi_car-light-high.svg"
             }
 
             Image {
@@ -132,9 +161,12 @@ Window {
             }
 
             Image {
-                source: "../img_Lab05/icons/icons-right/icon-park-solid_right-two.svg"
+               // source: "../img_Lab05/icons/icons-right/icon-park-solid_right-two.svg"
                 x: 4050
                 y: 568
+                source: dashboardController.turnRightEnabled
+                            ? "../img_Lab05/icons/icons-right-checked/icon-park-solid_right-two.svg"
+                            : "../img_Lab05/icons/icons-right/icon-park-solid_right-two.svg"
             }
 
             Image {
@@ -174,58 +206,119 @@ Window {
             }
 
         }
+
+        Item {
+                    width: parent.width * 0.92
+                    height: parent.height * 0.24
+                    anchors.horizontalCenter: parent.horizontalCenter
+                    anchors.bottom: parent.bottom
+                    anchors.bottomMargin: parent.height * 0.015
+                    z: 20
+
+                    Item {
+                        width: parent.width * 0.47
+                        height: parent.height * 0.38
+                        anchors.left: parent.left
+                        anchors.top: parent.top
+
+                        Text {
+                            text: "Speed"
+                            color: "#232323"
+                            font.pixelSize: 22
+                            anchors.left: parent.left
+                            anchors.top: parent.top
+                        }
+
+                        QSlider {
+                            id: tachoSlider
+                            width: parent.width
+                            anchors.left: parent.left
+                            anchors.bottom: parent.bottom
+                            sliderValue: dashboardController.tachoValue
+                            minimumValue: 0
+                            maximumValue: 200
+                            sizePoint: 24
+
+                            onSliderDragged: dashboardController.setTachoFromSlider(value)
+                        }
+                    }
+
+                    Item {
+                        width: parent.width * 0.47
+                        height: parent.height * 0.38
+                        anchors.right: parent.right
+                        anchors.top: parent.top
+
+                        Text {
+                            text: "Tacho"
+                            color: "#232323"
+                            font.pixelSize: 22
+                            anchors.left: parent.left
+                            anchors.top: parent.top
+                        }
+
+                        QSlider {
+                            id: speedSlider
+                            width: parent.width
+                            anchors.left: parent.left
+                            anchors.bottom: parent.bottom
+                            sliderValue: dashboardController.speedValue
+                            minimumValue: 0
+                            maximumValue: 200
+                            sizePoint: 24
+
+                            onSliderDragged: dashboardController.setSpeedFromSlider(value)
+                        }
+                    }
+
+                         Row {
+                        width: parent.width
+                        height: parent.height * 0.46
+                        anchors.left: parent.left
+                        anchors.bottom: parent.bottom
+                        spacing: parent.width * 0.02
+
+                        QButton {
+                            width: (parent.width - parent.spacing * 4) / 5
+                            height: parent.height
+                            text: "Turn-Left"
+                            checked: dashboardController.turnLeftEnabled
+                            onClicked: dashboardController.toggleTurnLeft()
+                        }
+
+                        QButton {
+                            width: (parent.width - parent.spacing * 4) / 5
+                            height: parent.height
+                            text: "Turn-Right"
+                            checked: dashboardController.turnRightEnabled
+                            onClicked: dashboardController.toggleTurnRight()
+                        }
+                        QButton {
+                                            width: (parent.width - parent.spacing * 4) / 5
+                                            height: parent.height
+                                            text: "Hi-Beam"
+                                            checked: dashboardController.hiBeamEnabled
+                                            onClicked: dashboardController.toggleHiBeam()
+                                        }
+
+                                        QButton {
+                                            width: (parent.width - parent.spacing * 4) / 5
+                                            height: parent.height
+                                            text: "Engine Oil"
+                                            checked: dashboardController.engineOilEnabled
+                                            onClicked: dashboardController.toggleEngineOil()
+                                        }
+
+                                        QButton {
+                                            width: (parent.width - parent.spacing * 4) / 5
+                                            height: parent.height
+                                            text: "Battery"
+                                            checked: dashboardController.batteryEnabled
+                                            onClicked: dashboardController.toggleBattery()
+                                        }
+                                    }
+                                }
+
     }
-    Column {
-        spacing: 20
-        anchors.bottom: parent.bottom
-        anchors.horizontalCenter: parent.horizontalCenter
-        anchors.bottomMargin: 40
 
-        // ===== TACHO =====
-        Row {
-            spacing: 10
-
-            Text { text: "Tacho"; color: "black" }
-
-            QSlider {
-                id: tachoSlider
-                widthProgressBar: 400
-                heightProgressBar: 20
-                sizePoint: 30
-
-                colorBackground: "#dcdcdc"
-                colorTimeLine: "#5a8dee"
-                colorPoint: "#f4a100"
-
-                onPositionChanged: {
-                    // scale từ slider -> góc quay kim
-                    let percent = positionPoint / width
-                    tachoNeedle.rotation = percent * 270 - 135
-                }
-            }
-        }
-
-        // ===== SPEED =====
-        Row {
-            spacing: 10
-
-            Text { text: "Speed"; color: "black" }
-
-            QSlider {
-                id: speedSlider
-                widthProgressBar: 400
-                heightProgressBar: 20
-                sizePoint: 30
-
-                colorBackground: "#dcdcdc"
-                colorTimeLine: "#5a8dee"
-                colorPoint: "#f4a100"
-
-                onPositionChanged: {
-                    let percent = positionPoint / width
-                    speedNeedle.rotation = percent * 270 - 135
-                }
-            }
-        }
-    }
 }

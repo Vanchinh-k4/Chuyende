@@ -5,6 +5,7 @@ using namespace std;
 class Computer {
 public:
     string brand;
+    
     void hello() {
         cout << "Day la may tinh nhan hieu: " << brand << endl;
     }

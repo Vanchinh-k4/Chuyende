@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-5cd8456e393e386e47b7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Lab5_QTbasic",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Lab5_QTbasic::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Lab5_QTbasic-Debug-1911b435996996388df4.json",
+					"name" : "Lab5_QTbasic",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Lab5_QTbasic_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Lab5_QTbasic_autogen-Debug-cdaf4f7f9477d194b694.json",
+					"name" : "Lab5_QTbasic_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Lab5_QTbasic_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Lab5_QTbasic_autogen_timestamp_deps-Debug-025045e8c658fa1fe8a6.json",
+					"name" : "Lab5_QTbasic_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/lannguyen/LapTrinhOTo/Qt/Lab5_QTbasic/build/Desktop-Debug",
+		"source" : "/home/lannguyen/LapTrinhOTo/Qt/Lab5_QTbasic"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

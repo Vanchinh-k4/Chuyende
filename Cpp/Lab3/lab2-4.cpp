@@ -4,14 +4,14 @@ using namespace std;
 class Animal {
 public:
     virtual void sound() {
-        cout << "Animal makes sound\n";
+        cout << "Dong Vat Noi\n";
     }
 };
 
 class Dog : public Animal {
 public:
     void sound() override {
-        cout << "Dog barks\n";
+        cout << "Cho Sua\n";
     }
 };
 

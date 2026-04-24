@@ -4,14 +4,14 @@ using namespace std;
 class Animal {
 public:
     void eat() {
-        cout << "Animal eats\n";
+        cout << "Suc Vat An\n";
     }
 };
 
 class Dog : public Animal {
 public:
     void bark() {
-        cout << "Dog barks\n";
+        cout << "Cho Sua\n";
     }
 };
 

@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+6e7e9344f96153352b87abf63ec4ff11 CMakeFiles/Lab5_QTbasic_autogen
+6e7e9344f96153352b87abf63ec4ff11 CMakeFiles/Lab5_QTbasic_autogen_timestamp_deps
+4a64e063f5e7987f97fd32033d782472 Lab5_QTbasic_autogen/EWIEGA46WW/qrc_qml.cpp
+4b18db1a4671fe1e97356a5ef70e08e2 Lab5_QTbasic_autogen/timestamp

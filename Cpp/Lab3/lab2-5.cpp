@@ -20,7 +20,7 @@ public:
 
 int main() {
     Animal a;
-    a.setName("Dog");
+    a.setName("Van Thien");
     a.setAge(3);
     a.showInfo();
 }

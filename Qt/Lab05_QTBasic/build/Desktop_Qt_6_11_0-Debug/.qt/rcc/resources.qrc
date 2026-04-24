@@ -1,0 +1,57 @@
+<RCC>
+  <qresource prefix="/img">
+    <file alias="img_Lab05/icons/bottom.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/bottom.png</file>
+    <file alias="img_Lab05/icons/cloud.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/cloud.svg</file>
+    <file alias="img_Lab05/icons/desal.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/desal.svg</file>
+    <file alias="img_Lab05/icons/feaul.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/feaul.svg</file>
+    <file alias="img_Lab05/icons/icons-left-checked/icon-park-solid_right-two.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left-checked/icon-park-solid_right-two.svg</file>
+    <file alias="img_Lab05/icons/icons-left-checked/mdi_car-battery.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left-checked/mdi_car-battery.svg</file>
+    <file alias="img_Lab05/icons/icons-left-checked/mdi_car-handbrake.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left-checked/mdi_car-handbrake.svg</file>
+    <file alias="img_Lab05/icons/icons-left-checked/mdi_car-tire-alert.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left-checked/mdi_car-tire-alert.svg</file>
+    <file alias="img_Lab05/icons/icons-left-checked/mdi_oil.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left-checked/mdi_oil.svg</file>
+    <file alias="img_Lab05/icons/icons-left-checked/ph_engine-bold.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left-checked/ph_engine-bold.svg</file>
+    <file alias="img_Lab05/icons/icons-left/icon-park-solid_right-two.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left/icon-park-solid_right-two.svg</file>
+    <file alias="img_Lab05/icons/icons-left/mdi_car-battery.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left/mdi_car-battery.svg</file>
+    <file alias="img_Lab05/icons/icons-left/mdi_car-handbrake.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left/mdi_car-handbrake.svg</file>
+    <file alias="img_Lab05/icons/icons-left/mdi_car-tire-alert.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left/mdi_car-tire-alert.svg</file>
+    <file alias="img_Lab05/icons/icons-left/mdi_oil.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left/mdi_oil.svg</file>
+    <file alias="img_Lab05/icons/icons-left/ph_engine-bold.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-left/ph_engine-bold.svg</file>
+    <file alias="img_Lab05/icons/icons-right-checked/icon-park-solid_right-two.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right-checked/icon-park-solid_right-two.svg</file>
+    <file alias="img_Lab05/icons/icons-right-checked/mdi_car-brake-parking.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right-checked/mdi_car-brake-parking.svg</file>
+    <file alias="img_Lab05/icons/icons-right-checked/mdi_car-light-dimmed.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right-checked/mdi_car-light-dimmed.svg</file>
+    <file alias="img_Lab05/icons/icons-right-checked/mdi_car-light-fog.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right-checked/mdi_car-light-fog.svg</file>
+    <file alias="img_Lab05/icons/icons-right-checked/mdi_car-light-high.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right-checked/mdi_car-light-high.svg</file>
+    <file alias="img_Lab05/icons/icons-right-checked/mdi_seatbelt.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right-checked/mdi_seatbelt.svg</file>
+    <file alias="img_Lab05/icons/icons-right/icon-park-solid_right-two.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right/icon-park-solid_right-two.svg</file>
+    <file alias="img_Lab05/icons/icons-right/mdi_car-brake-parking.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right/mdi_car-brake-parking.svg</file>
+    <file alias="img_Lab05/icons/icons-right/mdi_car-light-dimmed.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right/mdi_car-light-dimmed.svg</file>
+    <file alias="img_Lab05/icons/icons-right/mdi_car-light-fog.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right/mdi_car-light-fog.svg</file>
+    <file alias="img_Lab05/icons/icons-right/mdi_car-light-high.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right/mdi_car-light-high.svg</file>
+    <file alias="img_Lab05/icons/icons-right/mdi_seatbelt.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/icons-right/mdi_seatbelt.svg</file>
+    <file alias="img_Lab05/icons/left.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/left.svg</file>
+    <file alias="img_Lab05/icons/right.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/right.svg</file>
+    <file alias="img_Lab05/icons/Road/car.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/car.png</file>
+    <file alias="img_Lab05/icons/Road/carRoad.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/carRoad.svg</file>
+    <file alias="img_Lab05/icons/Road/Frame33.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/Frame33.png</file>
+    <file alias="img_Lab05/icons/Road/mdi_clock-time-four-outline.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/mdi_clock-time-four-outline.svg</file>
+    <file alias="img_Lab05/icons/Road/mdi_map-marker-outline.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/mdi_map-marker-outline.svg</file>
+    <file alias="img_Lab05/icons/Road/mdi_turn-right-bold.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/mdi_turn-right-bold.svg</file>
+    <file alias="img_Lab05/icons/Road/mingcute_steering-wheel-fill.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/mingcute_steering-wheel-fill.svg</file>
+    <file alias="img_Lab05/icons/Road/road2.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/road2.png</file>
+    <file alias="img_Lab05/icons/Road/road3.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/road3.svg</file>
+    <file alias="img_Lab05/icons/Road/road.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/road.png</file>
+    <file alias="img_Lab05/icons/Road/SpeedLimit.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/SpeedLimit.svg</file>
+    <file alias="img_Lab05/icons/Road/ss.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Road/ss.svg</file>
+    <file alias="img_Lab05/icons/Vector1.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Vector1.png</file>
+    <file alias="img_Lab05/icons/Vector1.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Vector1.svg</file>
+    <file alias="img_Lab05/icons/Vector2.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Vector2.png</file>
+    <file alias="img_Lab05/icons/Vector2.svg">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/icons/Vector2.svg</file>
+    <file alias="img_Lab05/Panel.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/Panel.png</file>
+    <file alias="img_Lab05/shade.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/shade.png</file>
+    <file alias="img_Lab05/Speedometer.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/Speedometer.png</file>
+    <file alias="img_Lab05/SportCarFloorShadow.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/SportCarFloorShadow.png</file>
+    <file alias="img_Lab05/Tacometer.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/Tacometer.png</file>
+    <file alias="img_Lab05/Top_Bar.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/img_Lab05/Top_Bar.png</file>
+  </qresource>
+</RCC>
+

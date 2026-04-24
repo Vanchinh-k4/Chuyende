@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appLab05_QTBasic_FILE /home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Desktop_Qt_6_11_0-Debug/appLab05_QTBasic)
+set(__QT_DEPLOY_TARGET_appLab05_QTBasic_TYPE EXECUTABLE)

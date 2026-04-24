@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img_Lab05/Top Bar.png</file>
+        <file>img_Lab05/Tacometer.png</file>
+        <file>img_Lab05/SportCarFloorShadow.png</file>
+        <file>img_Lab05/Speedometer.png</file>
+        <file>img_Lab05/shade.png</file>
+        <file>img_Lab05/Panel.png</file>
+    </qresource>
+</RCC>

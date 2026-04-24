@@ -1,0 +1,16 @@
+-I
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Desktop_Qt_6_11_0-Debug
+-I
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Desktop_Qt_6_11_0-Debug/Lab05_QTBasic
+-I
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Desktop_Qt_6_11_0-Debug
+-I
+/home/nhat/Qt/6.11.0/gcc_64/qml
+--resource
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Desktop_Qt_6_11_0-Debug/.qt/rcc/qmake_Lab05_QTBasic.qrc
+--resource
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Desktop_Qt_6_11_0-Debug/.qt/rcc/appLab05_QTBasic_raw_qml_0.qrc
+--resource
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic/build/Desktop_Qt_6_11_0-Debug/.qt/rcc/resources.qrc
+--module
+Lab05_QTBasic

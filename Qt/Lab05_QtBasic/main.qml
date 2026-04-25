@@ -5,6 +5,10 @@ import QtGraphicalEffects 1.15
  Window {
     width: 1100
     height: 540
+    maximumWidth: 1100
+    maximumHeight: 540
+    minimumWidth: 1100
+    minimumHeight: 540
     visible: true
     title: qsTr("Dashboard")
     property real uiScale: width / 1100
@@ -21,8 +25,6 @@ import QtGraphicalEffects 1.15
     }
 
 
-
-//     // UI on panel
     Item {
         anchors.fill: panelImg
         z: 1
@@ -44,7 +46,9 @@ import QtGraphicalEffects 1.15
 
             Item {
                 id: topBarOverlay
-                anchors.fill: parent
+                width: parent.paintedWidth
+                height: parent.paintedHeight
+                anchors.centerIn: parent
                 z: 10
 
                 Row {

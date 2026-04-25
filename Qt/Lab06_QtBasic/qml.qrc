@@ -1,6 +1,9 @@
 <RCC>
     <qresource prefix="/">
         <file>main.qml</file>
+        <file>Common/QSlider.qml</file>
+        <file>Common/QIndicator.qml</file>
+        <file>Common/QButton.qml</file>
         <file>img_Lab05/Panel.png</file>
         <file>img_Lab05/shade.png</file>
         <file>img_Lab05/Speedometer.png</file>

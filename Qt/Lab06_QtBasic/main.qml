@@ -1,14 +1,28 @@
 import QtQuick 2.15
 import QtQuick.Window 2.15
 import QtGraphicalEffects 1.15
+import "Common"
 
  Window {
     width: 1100
     height: 540
+    maximumWidth: 1100
+    maximumHeight: 540
+    minimumWidth: 1100
+    minimumHeight: 540
     visible: true
     title: qsTr("Dashboard")
     property real uiScale: width / 1100
     property real sideGradientSplit: 0.1
+    property bool blinkFlag: false
+
+    Timer {
+        id: blinkTimer
+        interval: 500
+        running: dashboardController.leftTurnState || dashboardController.rightTurnState
+        repeat: true
+        onTriggered: blinkFlag = !blinkFlag
+    }
 
     // Panel
     Image {
@@ -20,9 +34,7 @@ import QtGraphicalEffects 1.15
         fillMode: Image.PreserveAspectFit
     }
 
-
-
-//     // UI on panel
+     // UI on panel
     Item {
         anchors.fill: panelImg
         z: 1
@@ -44,7 +56,9 @@ import QtGraphicalEffects 1.15
 
             Item {
                 id: topBarOverlay
-                anchors.fill: parent
+                width: parent.paintedWidth
+                height: parent.paintedHeight
+                anchors.centerIn: parent
                 z: 10
 
                 Row {
@@ -132,21 +146,14 @@ import QtGraphicalEffects 1.15
                 }
 
                 // ===== Cây kim =====
-                Rectangle {
+                QIndicator {
                     id: needle
-
-                    width: parent.width * 0.01
-                    height: parent.height * 0.40
-                    color: "red"
-                    radius: width / 2
-
-                    // đặt gốc kim vào đúng tâm
-                    x: parent.width / 2 - width / 2
-                    y: parent.height / 2 - height   // QUAN TRỌNG
-
-                    transformOrigin: Item.Bottom
-
-                    rotation: -120
+                    widthIndicator: parent.width * 0.01
+                    heightIndicator: parent.height * 0.40
+                    colorIndicator: "red"
+                    x: parent.width / 2 - widthIndicator / 2
+                    y: parent.height / 2 - heightIndicator
+                    angleIndicator: dashboardController.tachoAngle
                     z: 2
                 }
 
@@ -176,7 +183,7 @@ import QtGraphicalEffects 1.15
                 width: panelImg.width * 0.2
                 height: panelImg.height * 0.6
                 color: "transparent"
-                property real baseSize: width * 0.12   // 🔥 đặt ở đây
+                property real baseSize: width * 0.12 
 
                 scale: 1.6   // Zoom without change layout
                 transformOrigin: Item.Center
@@ -341,18 +348,14 @@ import QtGraphicalEffects 1.15
                     fillMode: Image.PreserveAspectFit
                 }
 
-                Rectangle {
+                QIndicator {
                     id: needle1
-                    width: parent.width * 0.01
-                    height: parent.height * 0.38
-                    color: "red"
-                    radius: width / 2
-
-                    x: parent.width / 2 - width / 2
-                    y: parent.height / 2 - height
-
-                    transformOrigin: Item.Bottom
-                    rotation: -120
+                    widthIndicator: parent.width * 0.01
+                    heightIndicator: parent.height * 0.38
+                    colorIndicator: "red"
+                    x: parent.width / 2 - widthIndicator / 2
+                    y: parent.height / 2 - heightIndicator
+                    angleIndicator: dashboardController.speedAngle
                     z: 2
                 }
 
@@ -447,11 +450,15 @@ import QtGraphicalEffects 1.15
 
 
             Image {
-                source: "img_Lab05/icons/icons-left/icon-park-solid_right-two.svg"
+                id: leftTurnIcon
+                source: (dashboardController.leftTurnState && blinkFlag) 
+                        ? "img_Lab05/icons/icons-left-checked/icon-park-solid_right-two.svg" 
+                        : "img_Lab05/icons/icons-left/icon-park-solid_right-two.svg"
                 width: 22 * uiScale
                 height: width
                 x: 160 * uiScale
                 y: 30
+                
             }
 
 
@@ -513,7 +520,10 @@ import QtGraphicalEffects 1.15
             y: 20 * uiScale
 
             Image {
-                source: "img_Lab05/icons/icons-right/icon-park-solid_right-two.svg"
+                id: rightTurnIcon
+                source: (dashboardController.rightTurnState && blinkFlag)
+                        ? "img_Lab05/icons/icons-right-checked/icon-park-solid_right-two.svg"
+                        : "img_Lab05/icons/icons-right/icon-park-solid_right-two.svg"
                 width: 22 * uiScale
                 height: width
                 x: 0 * uiScale
@@ -618,7 +628,98 @@ import QtGraphicalEffects 1.15
             fillMode: Image.PreserveAspectFit
             z: 2
         }
+
      }
+
+    // Real controls for both gauges (outside panel)
+    QSlider {
+        id: tachoSlider
+        widthProgressBar: panelImg.width * 0.18
+        heightProgressBar: 14
+        sizePoint: 16
+        positionPoint: widthProgressBar * 0.15
+        colorBackground: "#1E1E1E"
+        colorTimeLine: "#00FF88"
+        colorPoint: "white"
+
+        anchors.left: panelImg.left
+        anchors.top: panelImg.bottom
+        anchors.leftMargin: panelImg.width * 0.09
+        anchors.topMargin: 8
+        z: 4
+
+        onPositionPointChanged: {
+            dashboardController.setTachoFromSlider(positionPoint, widthProgressBar)
+        }
+    }
+
+    Text {
+        id: tachoLabel
+        text: "Tacho"
+        color: "red"
+        font.bold: true
+        font.pixelSize: 14
+        anchors.right: tachoSlider.left
+        anchors.rightMargin: 10
+        anchors.verticalCenter: tachoSlider.verticalCenter
+        z: 4
+    }
+
+    QSlider {
+        id: speedSlider
+        widthProgressBar: panelImg.width * 0.18
+        heightProgressBar: 14
+        sizePoint: 16
+        positionPoint: widthProgressBar * 0.15
+        colorBackground: "#1E1E1E"
+        colorTimeLine: "#00C2FF"
+        colorPoint: "white"
+
+        anchors.right: panelImg.right
+        anchors.top: panelImg.bottom
+        anchors.rightMargin: panelImg.width * 0.09
+        anchors.topMargin: 8
+        z: 4
+
+        onPositionPointChanged: {
+            dashboardController.setSpeedFromSlider(positionPoint, widthProgressBar)
+        }
+    }
+
+    Text {
+        id: speedLabel
+        text: "Speed"
+        color: "red"
+        font.bold: true
+        font.pixelSize: 14
+        anchors.left: speedSlider.right
+        anchors.leftMargin: 10
+        anchors.verticalCenter: speedSlider.verticalCenter
+        z: 4
+    }
+
+    // === Control Buttons at bottom ===
+    Row {
+        anchors.bottom: parent.bottom
+        anchors.bottomMargin: 20
+        anchors.horizontalCenter: parent.horizontalCenter
+        spacing: 30
+        z: 10
+
+        QButton {
+            widthButton: 120
+            heightButton: 40
+            textButton: "Turn Left"
+            stateButton: dashboardController.leftTurnState
+            onClicked: dashboardController.toggleLeftTurn()
+        }
+
+        QButton {
+            widthButton: 120
+            heightButton: 40
+            textButton: "Turn Right"
+            stateButton: dashboardController.rightTurnState
+            onClicked: dashboardController.toggleRightTurn()
+        }
+    }
 }
-
-

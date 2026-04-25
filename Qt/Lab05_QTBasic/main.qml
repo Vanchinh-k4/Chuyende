@@ -57,29 +57,29 @@ Window {
             fillMode: Image.PreserveAspectFit
             z: 1
 
-            Rectangle {
-                id: leftNeedle
-                width: 4
-                height: parent.height * 0.35
-                color: "red"
-                transformOrigin: Item.Bottom
-                anchors.horizontalCenter: parent.horizontalCenter
-                anchors.bottom: parent.verticalCenter
-                antialiasing: true
-                z: 9
-                rotation: -120
-            }
+//            Rectangle {
+//                id: leftNeedle
+//                width: 4
+//                height: parent.height * 0.35
+//                color: "red"
+//                transformOrigin: Item.Bottom
+//                anchors.horizontalCenter: parent.horizontalCenter
+//                anchors.bottom: parent.verticalCenter
+//                antialiasing: true
+//                z: 9
+//                rotation: -120
+//            }
 
-            Rectangle {
-                width: 30
-                height: 30
-                radius: 15
-                color: "#2C2C2C"
-                border.color: "#888888"
-                border.width: 2
-                anchors.centerIn: parent
-                z: 10
-            }
+//            Rectangle {
+//                width: 30
+//                height: 30
+//                radius: 15
+//                color: "#2C2C2C"
+//                border.color: "#888888"
+//                border.width: 2
+//                anchors.centerIn: parent
+//                z: 10
+//            }
         }
 
         Image {
@@ -94,29 +94,29 @@ Window {
             fillMode: Image.PreserveAspectFit
             z: 1
 
-            Rectangle {
-                id: rightNeedle
-                width: 4
-                height: parent.height * 0.35
-                color: "red"
-                transformOrigin: Item.Bottom
-                anchors.horizontalCenter: parent.horizontalCenter
-                anchors.bottom: parent.verticalCenter
-                antialiasing: true
-                z: 9
-                rotation: -118
-            }
+//            Rectangle {
+//                id: rightNeedle
+//                width: 4
+//                height: parent.height * 0.35
+//                color: "red"
+//                transformOrigin: Item.Bottom
+//                anchors.horizontalCenter: parent.horizontalCenter
+//                anchors.bottom: parent.verticalCenter
+//                antialiasing: true
+//                z: 9
+//                rotation: -118
+//            }
 
-            Rectangle {
-                width: 30
-                height: 30
-                radius: 15
-                color: "#2C2C2C"
-                border.color: "#888888"
-                border.width: 2
-                anchors.centerIn: parent
-                z: 10
-            }
+//            Rectangle {
+//                width: 30
+//                height: 30
+//                radius: 15
+//                color: "#2C2C2C"
+//                border.color: "#888888"
+//                border.width: 2
+//                anchors.centerIn: parent
+//                z: 10
+//            }
         }
 
         Image {

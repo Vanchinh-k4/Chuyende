@@ -1,0 +1,68 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Lab06",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Lab06::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Lab06-Debug-fbe8169721721573a343.json",
+					"name" : "Lab06",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Lab06_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Lab06_autogen-Debug-cc069c0a1e74b62aa30c.json",
+					"name" : "Lab06_autogen",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/trithong/ChuyenDe4_IR_2025_2026/Qt/build-Lab06-Desktop-Debug",
+		"source" : "/home/trithong/ChuyenDe4_IR_2025_2026/Qt/Lab06"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

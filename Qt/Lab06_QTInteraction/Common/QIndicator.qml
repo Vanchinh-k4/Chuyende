@@ -7,11 +7,11 @@ Item {
 
     property real angle: 0
 
-    // 🔴 kim + mũi quay quanh tâm thật
+   
     Item {
         id: needleGroup
 
-        // 👇 đặt đúng tâm thật
+        
         x: root.width / 2
         y: root.height / 2
 
@@ -30,7 +30,7 @@ Item {
             color: "red"
 
             x: -width / 2
-            y: -height   // 👈 kéo lên từ tâm
+            y: -height   
         }
 
         // mũi
@@ -55,7 +55,7 @@ Item {
         }
     }
 
-    // ⚫ tâm (đứng yên)
+    // tâm (đứng yên)
     Rectangle {
         width: 14
         height: 14

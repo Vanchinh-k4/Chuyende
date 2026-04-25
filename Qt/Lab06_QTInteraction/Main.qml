@@ -94,7 +94,7 @@ Window {
         anchors.horizontalCenter: leftGauge.horizontalCenter
         anchors.verticalCenter: leftGauge.verticalCenter
 
-        angle: backend.speedAngle   // 👈 bind trực tiếp
+        angle: backend.speedAngle   
     }
 
     // ===== dong ho phai =====
@@ -117,7 +117,7 @@ Window {
         anchors.horizontalCenter: rightGauge.horizontalCenter
         anchors.verticalCenter: rightGauge.verticalCenter
 
-        angle: backend.tachoAngle   // 👈 bind trực tiếp
+        angle: backend.tachoAngle   
     }
 
     // ===== Phan panel center
@@ -241,9 +241,9 @@ Window {
         color: "red"
         font.bold: true
 
-        anchors.horizontalCenter: speedLimit.horizontalCenter   // 👈 căn giữa ngang
-        anchors.verticalCenter: speedLimit.verticalCenter       // 👈 căn giữa dọc
-        anchors.verticalCenterOffset: 8                         // 👈 lệch xuống
+        anchors.horizontalCenter: speedLimit.horizontalCenter   
+        anchors.verticalCenter: speedLimit.verticalCenter       
+        anchors.verticalCenterOffset: 8                         
 
         z: 11
     }
@@ -444,7 +444,7 @@ Window {
 
     Timer {
         id: blinkTimer
-        interval: 400   // tốc độ nhấp nháy (ms)
+        interval: 400   
         repeat: true
         running: isLeftOn
 
@@ -530,7 +530,7 @@ Window {
             anchors.bottomMargin: 50
             z: 15
 
-            // 🔵 Slider Speed
+            //  Slider Speed
             MySlider {
                 id: speedSlider
 
@@ -548,7 +548,7 @@ Window {
                 }
             }
 
-            // 🟢 Slider Tacho
+            //  Slider Tacho
             MySlider {
                 id: tachoSlider
 
@@ -572,7 +572,7 @@ Window {
 
             anchors.bottom: panelControl.bottom
             anchors.horizontalCenter: panelControl.horizontalCenter
-            anchors.bottomMargin: 0   // 👈 đặt thấp hơn slider
+            anchors.bottomMargin: 0   
 
             QButton {
                 label: "LEFT"

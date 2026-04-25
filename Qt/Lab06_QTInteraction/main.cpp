@@ -11,10 +11,10 @@ int main(int argc, char *argv[])
 
     QQmlApplicationEngine engine;
 
-    // 👉 tạo object backend
+    
     Backend backend;
 
-    // 👉 expose sang QML TRƯỚC khi load
+   
     engine.rootContext()->setContextProperty("backend", &backend);
 
     QObject::connect(
@@ -24,7 +24,7 @@ int main(int argc, char *argv[])
         []() { QCoreApplication::exit(-1); },
         Qt::QueuedConnection);
 
-    // 👉 load sau
+   
     engine.loadFromModule("Lab06_QTInteraction", "Main");
 
     return app.exec();

@@ -3,7 +3,7 @@
 Backend::Backend(QObject *parent)
     : QObject(parent),
     m_speedAngle(-120),
-    m_tachoAngle(-120)   // 👈 thêm dòng này
+    m_tachoAngle(-120)   
 {
 }
 

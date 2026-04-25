@@ -16,12 +16,12 @@ Rectangle {
     property string label: "BTN"
 
     // ===== COLOR =====
-    color: isOn ? "#00ff00" : "#444"   // ON xanh, OFF xám
+    color: isOn ? "#00ff00" : "#444"   
 
     border.width: 2
     border.color: "white"
 
-    // ===== TEXT HIỂN THỊ =====
+   
     Text {
         anchors.centerIn: parent
         text: root.label
@@ -41,7 +41,7 @@ Rectangle {
         }
     }
 
-    // ===== ANIMATION (mượt màu) =====
+    
     Behavior on color {
         ColorAnimation { duration: 150 }
     }

@@ -21,11 +21,10 @@ public:
 
 signals:
     void speedAngleChanged();
-    void tachoAngleChanged();   // ✅ gộp vào đây
-
+    void tachoAngleChanged();   
 private:
     double m_speedAngle;
-    double m_tachoAngle;        // ✅ thêm dòng này
+    double m_tachoAngle;        
 };
 
 #endif // BACKEND_H

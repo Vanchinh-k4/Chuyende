@@ -18,7 +18,7 @@ int main()
   SinhVien sv1;
   SinhVien sv2;
 
-  sv1.ten = "Nhiên";
+  sv1.ten = "Nhan";
   sv1.tuoi = 20;
 
   sv2.ten = "An";

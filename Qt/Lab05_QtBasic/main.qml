@@ -36,7 +36,7 @@ import QtGraphicalEffects 1.15
 
             anchors.topMargin: parent.height * 0.08   
 
-            width: parent.width * 0.9
+            width: parent.width * 0.6
             height: parent.height * 0.15
 
             fillMode: Image.PreserveAspectFit
@@ -47,7 +47,6 @@ import QtGraphicalEffects 1.15
                 anchors.fill: parent
                 z: 10
 
-                // ===== LEFT: Cloud + nhiệt độ =====
                 Row {
                     spacing: 6
                     anchors.verticalCenter: parent.verticalCenter

@@ -27,12 +27,12 @@ Makefile*
 *.prl
 *.app
 moc_*.cpp
-ui_*.hddd
+ui_*.h
 qrc_*.cpp
 Thumbs.db
 *.res
 *.rc
-/.qmake.cached
+/.qmake.cache
 /.qmake.stash
 
 # qtcreator generated files
@@ -70,4 +70,11 @@ Thumbs.db
 # --------
 *.dll
 *.exe
+
+# Build folders (Qt Creator/CMake shadow builds)
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
 

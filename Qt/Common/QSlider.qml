@@ -2,67 +2,74 @@ import QtQuick 2.15
 
 Item {
     id: rootItem
-    width: widthProgressBar
-    height: heightProgressBar
 
-    property int widthProgressBar: 0
-    property int heightProgressBar: 0
-    property int sizePoint: 0
-    property int positionPoint: 0
-    property string colorBackground: "transparent"
-    property string colorTimeLine: "transparent"
-    property string colorPoint: "transparent"
+    property int minimumValue: 0
+    property int maximumValue: 200
+    property int sliderValue: 0
+    property int sizePoint: 24
+    property color colorBackground: "#d7e8f7"
+    property color colorTimeLine: "#73a8df"
+    property color colorPoint: "#f2b21c"
 
-    signal clicked()
-    signal positionChanged()
-    signal exited()
+    signal sliderDragged(int value)
+
+    implicitWidth: 320
+    implicitHeight: 28
+
+    readonly property real normalizedValue: maximumValue > minimumValue
+                                            ? (sliderValue - minimumValue) / (maximumValue - minimumValue)
+                                            : 0
+    readonly property real handleX: normalizedValue * width
+
+    onSliderValueChanged: {
+        if (sliderValue < minimumValue)
+            sliderValue = minimumValue
+        else if (sliderValue > maximumValue)
+            sliderValue = maximumValue
+    }
 
     Rectangle {
-        id: bgProgressBarID
+        id: trackBackground
         anchors.fill: parent
+        radius: height / 2
         color: rootItem.colorBackground
-        radius: parent.width/2
         border.width: 1
         border.color: rootItem.colorTimeLine
 
-        Rectangle{
-            id: bgTimeLineID
-            width: rootItem.positionPoint
-            height: bgProgressBarID.height
+        Rectangle {
+            id: trackFill
+            width: rootItem.handleX
+            height: parent.height
+            radius: height / 2
             color: rootItem.colorTimeLine
-            radius: height/2
         }
 
         Rectangle {
-            id: pointProgressBarID
+            id: handle
             width: rootItem.sizePoint
             height: rootItem.sizePoint
-            radius: rootItem.sizePoint/2
+            radius: width / 2
             color: rootItem.colorPoint
-            x: rootItem.positionPoint - width/2
+            x: Math.max(0, Math.min(rootItem.width - width, rootItem.handleX - width / 2))
             anchors.verticalCenter: parent.verticalCenter
         }
     }
 
-    MouseArea{
+    MouseArea {
         anchors.fill: parent
-        onClicked: {
-            positionPoint = mouse.x
-            rootItem.clicked()
+        hoverEnabled: true
+
+        function updateSlider(mouseX) {
+            var clampedX = Math.max(0, Math.min(rootItem.width, mouseX))
+            var ratio = rootItem.width > 0 ? clampedX / rootItem.width : 0
+            var value = Math.round(rootItem.minimumValue + ratio * (rootItem.maximumValue - rootItem.minimumValue))
+            if (value !== rootItem.sliderValue) {
+                rootItem.sliderValue = value
+                rootItem.sliderDragged(value)
+            }
         }
 
-        onPositionChanged: {
-            let checkPosition = mouse.x
-            if(checkPosition > rootItem.width) checkPosition = rootItem.width
-            if(checkPosition < 0) checkPosition = 0
-            positionPoint = checkPosition
-
-            rootItem.positionChanged()
-        }
-
-
-        onExited: {
-            rootItem.exited()
-        }
+        onPressed: updateSlider(mouse.x)
+        onPositionChanged: if (pressed) updateSlider(mouse.x)
     }
 }

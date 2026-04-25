@@ -10,7 +10,7 @@ Window {
     width: 1600
     height: 700
     visible: true
-    title: "Lab05 Dashboard"
+    title: "Lab06 Dashboard"
 
     // ===== Background =====
     Image {

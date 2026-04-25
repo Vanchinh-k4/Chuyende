@@ -2,75 +2,135 @@ import QtQuick 2.15
 import QtQuick.Window 2.15
 
 Window {
-    width: 1280
-    height: 480          // ← đúng tỉ lệ dashboard ô tô (ngang dài)
-    visible: true
-    title: "Lab05 Dashboard"
-    color: "white"
-    // Khai báo 1 lần ở đầu
-       readonly property string imgPath: "qrc:/Data_Lab05/Qt/img_Lab05/"
+    width: 1280; height: 480
+    visible: true; title: "Lab05 Dashboard"; color: "white"
 
-    // Lớp 1: Panel nền - dùng PreserveAspectFit để không bị crop
-    Image {
-        id: panel
-        anchors.fill: parent
-        source: imgPath + "Panel.png"
-        fillMode: Image.PreserveAspectFit   // ← đổi từ Crop sang Fit
+    Item {
+        id: mainContainer
+        width: 1280; height: 480
+        anchors.centerIn: parent
+        scale: Math.min(parent.width / width, parent.height / height)
+
+        // 1. NỀN
+        Image {
+            anchors.fill: parent
+            source: "qrc:/Panel.png"
+            fillMode: Image.PreserveAspectFit
+        }
+
+        // 2. VỆT SÁNG ĐÁY (BottomBar)
+        BottomBar {
+            anchors.bottom: parent.bottom
+            anchors.horizontalCenter: parent.horizontalCenter
+            width: parent.width * 0.4
+            height: 50
+        }
+
+        // 3. THANH TRÊN CÙNG
+        TopBar {
+            anchors.top: parent.top
+            anchors.horizontalCenter: parent.horizontalCenter
+            width: parent.width * 0.40
+            height: parent.height * 0.18
+        }
+
+        // 4. ĐỒNG HỒ TRÁI
+        LeftClock {
+            width: parent.width * 0.4
+            height: parent.height * 0.8
+            anchors.left: parent.left
+            anchors.leftMargin: parent.width * 0.06
+            anchors.verticalCenter: parent.verticalCenter
+            anchors.verticalCenterOffset: 25
+        }
+
+        // 5. ĐỒNG HỒ PHẢI
+        RightClock {
+            width: parent.width * 0.35
+            height: parent.height * 0.75
+            anchors.right: parent.right
+            anchors.rightMargin: parent.width * 0.09
+            anchors.verticalCenter: parent.verticalCenter
+            anchors.verticalCenterOffset: 25
+        }
+
+        // 6. ĐƯỜNG ĐI Ở GIỮA
+        Road {
+            width: parent.width * 0.30
+            height: parent.height * 0.7
+            anchors.horizontalCenter: parent.horizontalCenter
+            anchors.bottom: parent.bottom
+            anchors.bottomMargin: parent.height * 0.07
+        }
+
+        // 7. ICON TRÁI & PHẢI
+        LeftIcons {
+            anchors.left: parent.left
+            anchors.leftMargin: 25
+            anchors.verticalCenter: parent.verticalCenter
+
+        }
+        RightIcons {
+            anchors.right: parent.right
+            anchors.rightMargin: 25
+            anchors.verticalCenter: parent.verticalCenter
+
+        }
+
+        // 8. THANH TIẾN ĐỘ 2 BÊN RÌA NGOÀI CÙNG
+        // ----------------------------------------------
+                // KHU VỰC GAUGE & STATUS ICON HAI BÊN
+                // ----------------------------------------------
+
+                // 1. Cụm Gauge TRÁI (Nhiệt độ)
+                SideGauge {
+                    id: leftGauge
+                    gaugeSource: "qrc:/icons/left.svg"
+
+                    anchors.left: parent.left
+                    anchors.bottom: parent.bottom
+                    anchors.leftMargin: 150
+                    anchors.bottomMargin: 35
+                }
+
+                // Icon Status cho gauge TRÁI (Fuel)
+                Image {
+                    id: leftStatusIcon
+                    source: "qrc:/icons/feaul.svg" // Hình nhiệt kế
+                    width: 30
+                    height: 30
+                    fillMode: Image.PreserveAspectFit
+                    anchors.bottom: leftGauge.top
+                    anchors.horizontalCenter: leftGauge.horizontalCenter
+                    // SỬA Ở ĐÂY: Đẩy icon sang TRÁI (số âm) để khớp với đỉnh cong
+                    anchors.horizontalCenterOffset: -20
+                    anchors.bottomMargin: 10
+                    }
+
+                // ----------------------------------------------
+
+                // 2. Cụm Gauge PHẢI (Nhiên liệu)
+                SideGauge {
+                    id: rightGauge
+                    gaugeSource: "qrc:/icons/right.svg"
+                    anchors.right: parent.right
+                    anchors.bottom: parent.bottom
+                    anchors.rightMargin: 150
+                    anchors.bottomMargin: 15
+                }
+                // Icon Status cho gauge PHẢI (Nhiệt độ)
+                // Icon Status cho gauge PHẢI (Nhiên liệu)
+                Image {
+                    id: rightStatusIcon
+                    source: "qrc:/icons/desal.svg" // Hình cây xăng
+                    width: 30
+                    height: 30
+                    fillMode: Image.PreserveAspectFit
+                    anchors.bottom: rightGauge.top
+                    anchors.horizontalCenter: rightGauge.horizontalCenter
+                    // SỬA Ở ĐÂY: Đẩy icon sang PHẢI (số dương) để khớp với đỉnh cong
+                    anchors.horizontalCenterOffset: 60
+                    anchors.bottomMargin: 10
+                }
     }
-
-    // Lớp 2: TopBar - căn sát trên, thu nhỏ lại
-    Image {
-        id: topBar
-        anchors.top: parent.top
-        anchors.horizontalCenter: parent.horizontalCenter
-        width: parent.width * 0.45          // ← chỉ chiếm giữa
-        height: parent.height * 0.18
-        source: imgPath +"TopBar.png"
-        fillMode: Image.PreserveAspectFit
-    }
-
-    // Lớp 3: Speedometer - đồng hồ trái
-    Image {
-        id: speedometer
-        width: parent.width * 0.30
-        height: parent.height * 0.7
-        anchors.left: parent.left
-        anchors.leftMargin: parent.width * 0.1
-        anchors.verticalCenter: parent.verticalCenter
-        source: imgPath +"Speedometer.png"
-        fillMode: Image.PreserveAspectFit
-    }
-
-    // Lớp 4: Tacometer - đồng hồ phải
-    Image {
-        id: tacometer
-        width: parent.width * 0.30
-        height: parent.height * 0.70
-        anchors.right: parent.right
-        anchors.rightMargin: parent.width * 0.1
-        anchors.verticalCenter: parent.verticalCenter
-        source: imgPath +"Tacometer.png"
-        fillMode: Image.PreserveAspectFit
-    }
-
-    // Lớp 5: SportCarFloorShadow - bóng xe giữa
-    Image {
-        id: carShadow
-        width: parent.width * 0.35
-        height: parent.height * 0.55
-        anchors.horizontalCenter: parent.horizontalCenter
-        anchors.bottom: parent.bottom
-        anchors.bottomMargin: parent.height * 0.02
-        source: imgPath +"SportCarFloorShadow.png"
-        fillMode: Image.PreserveAspectFit
-    }
-
-    // Lớp 6: Shade phủ trên cùng
-    // Image {
-    //     id: shade
-    //     anchors.fill: parent
-    //     source: "qrc:/shade.png"
-    //     fillMode: Image.PreserveAspectFit
-    //     opacity: 0.6                        // ← trong suốt 1 chút
-    // }
 }

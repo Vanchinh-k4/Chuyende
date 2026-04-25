@@ -68,6 +68,9 @@ Thumbs.db
 # --------
 *.dll
 *.exe
+*.out
+*.elf
+*.hex
 
 # Build folders (Qt Creator/CMake shadow builds)
 build/
@@ -75,4 +78,34 @@ build-*/
 cmake-build-*/
 out/
 bin/
+
+# CMake in-source artifacts
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Compiler/linker byproducts
+*.d
+*.gcno
+*.gcda
+*.gcov
+*.lai
+*.la
+*.lo
+*.dylib
+*.lib
+*.exp
+*.manifest
+*.gch
+*.pch
+*.ipch
+*.dSYM/
+
+# C/C++ lab executable outputs (no extension)
+Cpp/Lab*/lab*
+!Cpp/Lab*/*.cpp
+!Cpp/Lab*/*.txt
 

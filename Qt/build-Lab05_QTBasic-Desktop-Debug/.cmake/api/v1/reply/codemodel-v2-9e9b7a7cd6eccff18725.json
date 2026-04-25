@@ -1,0 +1,68 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Lab05_QTBasic",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Lab05_QTBasic::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Lab05_QTBasic-Debug-ea3221beace6fa1af83b.json",
+					"name" : "Lab05_QTBasic",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Lab05_QTBasic_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Lab05_QTBasic_autogen-Debug-099650478c462fb777b6.json",
+					"name" : "Lab05_QTBasic_autogen",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/trithong/ChuyenDe4_IR_2025_2026/Qt/build-Lab05_QTBasic-Desktop-Debug",
+		"source" : "/home/trithong/ChuyenDe4_IR_2025_2026/Qt/Lab05_QTBasic"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

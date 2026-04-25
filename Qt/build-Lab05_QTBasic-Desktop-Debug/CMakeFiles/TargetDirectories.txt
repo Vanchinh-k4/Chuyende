@@ -1,0 +1,4 @@
+/home/trithong/ChuyenDe4_IR_2025_2026/Qt/build-Lab05_QTBasic-Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/trithong/ChuyenDe4_IR_2025_2026/Qt/build-Lab05_QTBasic-Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/trithong/ChuyenDe4_IR_2025_2026/Qt/build-Lab05_QTBasic-Desktop-Debug/CMakeFiles/Lab05_QTBasic.dir
+/home/trithong/ChuyenDe4_IR_2025_2026/Qt/build-Lab05_QTBasic-Desktop-Debug/CMakeFiles/Lab05_QTBasic_autogen.dir

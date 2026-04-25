@@ -405,28 +405,6 @@ Window {
         }
 
         Image {
-            source: "qrc:/img_Lab05/icons/left.svg"
-            width: dashboard.width * 0.055
-            height: dashboard.height * 0.36
-            anchors.left: parent.left
-            anchors.leftMargin: dashboard.width * 0.006
-            anchors.verticalCenter: parent.verticalCenter
-            anchors.verticalCenterOffset: dashboard.height * 0.22
-            fillMode: Image.PreserveAspectFit
-        }
-
-        Image {
-            source: "qrc:/img_Lab05/icons/right.svg"
-            width: dashboard.width * 0.055
-            height: dashboard.height * 0.36
-            anchors.right: parent.right
-            anchors.rightMargin: dashboard.width * 0.006
-            anchors.verticalCenter: parent.verticalCenter
-            anchors.verticalCenterOffset: dashboard.height * 0.22
-            fillMode: Image.PreserveAspectFit
-        }
-
-        Image {
             source: "qrc:/img_Lab05/icons/feaul.svg"
             width: dashboard.width * 0.026
             height: width

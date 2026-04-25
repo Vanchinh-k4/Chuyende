@@ -13,8 +13,6 @@ Window {
     readonly property real panelRatio: 4610 / 2026
     property bool blinkState: true
     required property var dashboardController
-    property real temperatureLevel: 0.64
-    property real fuelLevel: 0.56
 
     function mapPositionToValue(position, minValue, maxValue, width) {
         const p = Math.max(0, Math.min(position, width))
@@ -294,110 +292,50 @@ Window {
             }
         }
 
-        Canvas {
-            id: leftCurveBar
-            width: dashboard.width * 0.10
-            height: dashboard.height * 0.50
+        Image {
+            source: "qrc:/img_Lab05/icons/Vector%201.png"
+            width: dashboard.width * 0.12
+            height: width
             anchors.left: parent.left
-            anchors.leftMargin: dashboard.width * 0.004
-            anchors.verticalCenter: leftGauge.verticalCenter
-            anchors.verticalCenterOffset: dashboard.height * 0.15
-            z: 6
+            anchors.leftMargin: dashboard.width * 0.018
+            anchors.bottom: parent.bottom
+            anchors.bottomMargin: dashboard.height * 0.04
+            fillMode: Image.PreserveAspectFit
+        }
 
-            onPaint: {
-                const ctx = getContext("2d")
-                ctx.clearRect(0, 0, width, height)
-
-                const cx = width * 0.995
-                const cy = height * 0.66
-                const radius = height * 0.34
-                const startAngle = Math.PI * 0.76
-                const endAngle = Math.PI * 1.29
-                const level = Math.max(0.0, Math.min(1.0, root.temperatureLevel))
-                const levelStart = endAngle - (endAngle - startAngle) * level
-
-                ctx.lineCap = "round"
-
-                ctx.strokeStyle = "#F3F5F8"
-                ctx.lineWidth = Math.max(6, width * 0.078)
-                ctx.beginPath()
-                ctx.arc(cx, cy, radius, startAngle, endAngle, false)
-                ctx.stroke()
-
-                ctx.strokeStyle = "#83CC5B"
-                ctx.lineWidth = Math.max(5, width * 0.064)
-                ctx.beginPath()
-                ctx.arc(cx, cy, radius, levelStart, endAngle, false)
-                ctx.stroke()
-            }
-
-            onWidthChanged: requestPaint()
-            onHeightChanged: requestPaint()
+        Image {
+            source: "qrc:/img_Lab05/icons/Vector%202.png"
+            width: dashboard.width * 0.12
+            height: width
+            anchors.right: parent.right
+            anchors.rightMargin: dashboard.width * 0.018
+            anchors.bottom: parent.bottom
+            anchors.bottomMargin: dashboard.height * 0.04
+            fillMode: Image.PreserveAspectFit
         }
 
         Image {
             id: leftCurveIcon
-            width: leftCurveBar.width * 0.32
+            width: dashboard.width * 0.026
             height: width
-            anchors.horizontalCenter: leftCurveBar.horizontalCenter
-            anchors.horizontalCenterOffset: -leftCurveBar.width * 0.16
-            anchors.bottom: leftCurveBar.bottom
-            anchors.bottomMargin: leftCurveBar.height * 0.01
+            anchors.left: parent.left
+            anchors.leftMargin: dashboard.width * 0.015
+            anchors.verticalCenter: parent.verticalCenter
+            anchors.verticalCenterOffset: dashboard.height * 0.05
             source: "qrc:/img_Lab05/icons/feaul.svg"
             fillMode: Image.PreserveAspectFit
             smooth: true
             z: 7
         }
 
-        Canvas {
-            id: rightCurveBar
-            width: dashboard.width * 0.10
-            height: dashboard.height * 0.50
-            anchors.right: parent.right
-            anchors.rightMargin: dashboard.width * 0.004
-            anchors.verticalCenter: rightGauge.verticalCenter
-            anchors.verticalCenterOffset: dashboard.height * 0.15
-            z: 6
-
-            onPaint: {
-                const ctx = getContext("2d")
-                ctx.clearRect(0, 0, width, height)
-
-                const cx = width * 0.005
-                const cy = height * 0.66
-                const radius = height * 0.34
-                const startAngle = -Math.PI * 0.29
-                const endAngle = Math.PI * 0.29
-                const level = Math.max(0.0, Math.min(1.0, root.fuelLevel))
-                const levelStart = endAngle - (endAngle - startAngle) * level
-
-                ctx.lineCap = "round"
-
-                ctx.strokeStyle = "#F3F5F8"
-                ctx.lineWidth = Math.max(6, width * 0.078)
-                ctx.beginPath()
-                ctx.arc(cx, cy, radius, startAngle, endAngle, false)
-                ctx.stroke()
-
-                ctx.strokeStyle = "#83CC5B"
-                ctx.lineWidth = Math.max(5, width * 0.064)
-                ctx.beginPath()
-                ctx.arc(cx, cy, radius, levelStart, endAngle, false)
-                ctx.stroke()
-            }
-
-            onWidthChanged: requestPaint()
-            onHeightChanged: requestPaint()
-        }
-
         Image {
             id: rightCurveIcon
-            width: rightCurveBar.width * 0.32
+            width: dashboard.width * 0.026
             height: width
-            anchors.horizontalCenter: rightCurveBar.horizontalCenter
-            anchors.horizontalCenterOffset: rightCurveBar.width * 0.16
-            anchors.bottom: rightCurveBar.bottom
-            anchors.bottomMargin: rightCurveBar.height * 0.01
+            anchors.right: parent.right
+            anchors.rightMargin: dashboard.width * 0.015
+            anchors.verticalCenter: parent.verticalCenter
+            anchors.verticalCenterOffset: dashboard.height * 0.05
             source: "qrc:/img_Lab05/icons/desal.svg"
             fillMode: Image.PreserveAspectFit
             smooth: true

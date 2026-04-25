@@ -49,8 +49,6 @@
     <file alias="img_Lab05/icons/icons-right/mdi_car-light-fog.svg">img_Lab05/icons/icons-right/mdi_car-light-fog.svg</file>
     <file alias="img_Lab05/icons/icons-right/mdi_car-light-high.svg">img_Lab05/icons/icons-right/mdi_car-light-high.svg</file>
     <file alias="img_Lab05/icons/icons-right/mdi_seatbelt.svg">img_Lab05/icons/icons-right/mdi_seatbelt.svg</file>
-    <file alias="img_Lab05/icons/left.svg">img_Lab05/icons/left.svg</file>
-    <file alias="img_Lab05/icons/right.svg">img_Lab05/icons/right.svg</file>
     <file alias="img_Lab05/shade.png">img_Lab05/shade.png</file>
   </qresource>
 </RCC>

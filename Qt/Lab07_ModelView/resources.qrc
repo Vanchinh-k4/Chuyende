@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="img_Lab07/darkBg.png">Img/darkBg.png</file>
+    <file alias="img_Lab07/lightBg.png">Img/lightBg.png</file>
+    <file alias="img_Lab07/iconBltBlack.png">Img/iconBltBlack.png</file>
+    <file alias="img_Lab07/iconBltWhite.png">Img/iconBltWhite.png</file>
+    <file alias="img_Lab07/top_dark.png">Img/top_dark.png</file>
+    <file alias="img_Lab07/top_light.png">Img/top_light.png</file>
+  </qresource>
+</RCC>

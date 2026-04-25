@@ -11,11 +11,14 @@ Window {
     Image {
         id: myPanel
         anchors.fill: parent
+        width: 900
+        height: 450
         source: "qrc:/img_Lab05/Panel.png"
         fillMode: Image.PreserveAspectCrop   // đổi để phủ kín nền, không lộ viền
     }
     // ==== Top bar ====
     Image {
+        id: topBar
         source: "qrc:/img_Lab05/Top_Bar.png"
         anchors.top: myPanel.top
         anchors.horizontalCenter: myPanel.horizontalCenter
@@ -23,11 +26,54 @@ Window {
         fillMode: Image.PreserveAspectFit
     }
 
+    Image {
+        id: cloud
+        width: 30
+        height: 30
+
+        source: "qrc:/img_Lab05/icons/cloud.svg"
+
+        anchors.horizontalCenter: topBar.horizontalCenter
+        anchors.verticalCenter: topBar.verticalCenter
+        anchors.horizontalCenterOffset: -230
+
+        fillMode: Image.PreserveAspectFit
+    }
+
+    Text {
+        id: textCloud
+        text: "30°C"
+
+        anchors.horizontalCenter: topBar.horizontalCenter
+        anchors.verticalCenter: topBar.verticalCenter
+        anchors.horizontalCenterOffset: -190
+
+        font.family: "Helvetica"
+        font.pointSize: 12
+        color: "white"
+        font.bold: true
+    }
+
+    Text {
+        id: textTimeTopBar
+        text: "12:00 AM"
+
+        anchors.horizontalCenter: topBar.horizontalCenter
+        anchors.verticalCenter: topBar.verticalCenter
+        anchors.horizontalCenterOffset: 190
+
+        font.family: "Helvetica"
+        font.pointSize: 12
+        color: "white"
+        font.bold: true
+    }
+
     // ===== Đồng hồ trái =====
     Image {
         id: leftGauge
         source: "qrc:/img_Lab05/Tacometer.png"
         width: 280
+        height: 280
         anchors.left: parent.left
         anchors.verticalCenter: parent.verticalCenter
         anchors.leftMargin: 40
@@ -39,6 +85,7 @@ Window {
         id: rightGauge
         source: "qrc:/img_Lab05/Speedometer.png"
         width: 280
+        height: 280
         anchors.right: parent.right
         anchors.verticalCenter: parent.verticalCenter
         anchors.rightMargin: 40
@@ -71,7 +118,7 @@ Window {
         id: car
         source: "qrc:/img_Lab05/icons/Road/car.png"
 
-        anchors.centerIn: road   // 👈 QUAN TRỌNG
+        anchors.centerIn: road
         anchors.verticalCenterOffset: 75
         anchors.horizontalCenterOffset: 25
 
@@ -226,56 +273,169 @@ Window {
         z: 11
     }
 
-    // ===== right clock
-    Item {
-        id: fuelBox
+    // ===== right clock =====
+    Image {
+        id: rightIcon
 
+        source: "qrc:/img_Lab05/icons/right.svg"
         width: 180
         height: 180
 
         anchors.right: myPanel.right
         anchors.bottom: myPanel.bottom
         anchors.rightMargin: 30
-        anchors.bottomMargin: 120
+        anchors.bottomMargin: 110
 
-        property real fuelLevel: 0.6
-
-        // ===== KHUNG TRẮNG =====
-        Image {
-            id: frame
-            source: "qrc:/img_Lab05/icons/right.svg"
-            anchors.fill: parent
-            fillMode: Image.PreserveAspectFit
-        }
-
-        // ===== MASK (cắt theo shape) =====
-        Item {
-            id: maskLayer
-            anchors.fill: frame
-            clip: true   // 👈 chỉ giữ vùng trong
-
-            // ===== XĂNG (KHÔNG SCALE) =====
-            Image {
-                id: fuel
-                source: "qrc:/img_Lab05/icons/Vector_2.svg"
-
-                anchors.fill: frame   // 👈 GIỮ NGUYÊN SHAPE
-
-                // 👇 QUAN TRỌNG: chỉ di chuyển lên xuống
-                y: frame.height * (1 - fuelBox.fuelLevel)
-
-                fillMode: Image.PreserveAspectFit
-            }
-        }
-
-        // ===== ĐÈ VIỀN LÊN TRÊN =====
-        Image {
-            source: "qrc:/img_Lab05/icons/right.svg"
-            anchors.fill: parent
-            fillMode: Image.PreserveAspectFit
-        }
+        fillMode: Image.PreserveAspectFit
     }
 
+    Image {
+        id: desal
+        width: 30
+        height: 30
+
+        source: "qrc:/img_Lab05/icons/desal.svg"
+        anchors.right: myPanel.right
+        anchors.bottom: myPanel.bottom
+        anchors.rightMargin: 30
+        anchors.bottomMargin: 300
+
+        fillMode: Image.PreserveAspectFit
+    }
+
+    // ===== left clock =====
+    Image {
+        id: leftIcon
+
+        source: "qrc:/img_Lab05/icons/left.svg"
+        width: 180
+        height: 180
+
+        anchors.left: myPanel.left
+        anchors.bottom: myPanel.bottom
+        anchors.leftMargin: 30
+        anchors.bottomMargin: 110
+
+        fillMode: Image.PreserveAspectFit
+    }
+
+    Image {
+        id: feaul
+        width: 30
+        height: 30
+
+        source: "qrc:/img_Lab05/icons/feaul.svg"
+        anchors.left: myPanel.left
+        anchors.bottom: myPanel.bottom
+        anchors.leftMargin: 30
+        anchors.bottomMargin: 300
+
+        fillMode: Image.PreserveAspectFit
+    }
+
+    // ===== right panel ======
+    Image{
+        id: rightP_turnRight
+        source: "qrc:/img_Lab05/icons/icons-right-checked/icon-park-solid_right-two.svg"
+        width: 30
+        height: 30
+        x: 810
+        y: 30
+        fillMode: Image.PreserveAspectFit
+    }
+
+    Image{
+        id: rightP_Parking
+        source: "qrc:/img_Lab05/icons/icons-right-checked/mdi_car-brake-parking.svg"
+        width: 30
+        height: 30
+        x: 850
+        y: 50
+        fillMode: Image.PreserveAspectFit
+    }
+
+    Image{
+        id: rightP_lightDimmed
+        source: "qrc:/img_Lab05/icons/icons-right-checked/mdi_car-light-dimmed.svg"
+        width: 30
+        height: 30
+        x: 890
+        y: 70
+        fillMode: Image.PreserveAspectFit
+    }
+
+    Image{
+        id: rightP_Fog
+        source: "qrc:/img_Lab05/icons/icons-right-checked/mdi_car-light-fog.svg"
+        width: 30
+        height: 30
+        x: 930
+        y: 90
+        fillMode: Image.PreserveAspectFit
+    }
+
+    Image{
+        id: rightP_seatbelt
+        source: "qrc:/img_Lab05/icons/icons-right-checked/mdi_seatbelt.svg"
+        width: 30
+        height: 30
+        x: 960
+        y: 110
+        fillMode: Image.PreserveAspectFit
+    }
+
+    // ===== left panel ======
+    Image{
+        id: leftP_carTireAlert
+        source: "qrc:/img_Lab05/icons/icons-left-checked/mdi_car-tire-alert.svg"
+        width: 30
+        height: 30
+        x: 20
+        y: 110
+        fillMode: Image.PreserveAspectFit
+    }
+
+    Image{
+        id: leftP_oil
+        source: "qrc:/img_Lab05/icons/icons-left-checked/mdi_oil.svg"
+        width: 30
+        height: 30
+        x: 50
+        y: 90
+        fillMode: Image.PreserveAspectFit
+    }
+
+
+    Image{
+        id: leftP_carBattery
+        source: "qrc:/img_Lab05/icons/icons-left-checked/mdi_car-battery.svg"
+        width: 30
+        height: 30
+        x: 80
+        y: 70
+        fillMode: Image.PreserveAspectFit
+    }
+
+
+    Image{
+        id: leftP_carEngine
+        source: "qrc:/img_Lab05/icons/icons-left-checked/ph_engine-bold.svg"
+        width: 30
+        height: 30
+        x: 110
+        y: 50
+        fillMode: Image.PreserveAspectFit
+    }
+
+    Image{
+        id: leftP_ledTurnLeft
+        source: "qrc:/img_Lab05/icons/icons-left-checked/icon-park-solid_right-two.svg"
+        width: 30
+        height: 30
+        x: 140
+        y: 30
+        fillMode: Image.PreserveAspectFit
+    }
    // ===== bottom =====
     Image {
         source: "qrc:/img_Lab05/icons/bottom.png"

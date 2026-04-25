@@ -8,7 +8,10 @@ DashboardController::DashboardController(QObject *parent)
       m_tachoAngle(-120.0),
       m_speedAngle(-120.0),
       m_leftTurnState(false),
-      m_rightTurnState(false)
+      m_rightTurnState(false),
+      m_batteryState(false),
+      m_engineState(false)
+
 {
 }
 
@@ -40,6 +43,29 @@ bool DashboardController::leftTurnState() const
 bool DashboardController::rightTurnState() const
 {
     return m_rightTurnState;
+}
+
+bool DashboardController::batteryState() const
+{
+    return m_batteryState;
+}
+
+bool DashboardController::engineState() const
+{
+    return m_engineState;
+}
+
+
+void DashboardController::toggleBattery()
+{
+    m_batteryState = !m_batteryState;
+    emit batteryStateChanged();
+}
+
+void DashboardController::toggleEngine()
+{
+    m_engineState = !m_engineState;
+    emit engineStateChanged();
 }
 
 void DashboardController::toggleLeftTurn()

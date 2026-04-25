@@ -29,6 +29,7 @@ import "Common"
         id: panelImg
         source: "img_Lab05/Panel.png"
         anchors.centerIn: parent
+        anchors.verticalCenterOffset: -15 // Kéo panel lên một chút để nhường chỗ cho phía dưới
         width: parent.width * 0.75
         height: parent.height * 0.75
         fillMode: Image.PreserveAspectFit
@@ -472,7 +473,9 @@ import "Common"
 
 
             Image {
-                source: "img_Lab05/icons/icons-left/mdi_car-battery.svg"
+                source: dashboardController.batteryState
+                        ? "img_Lab05/icons/icons-left-checked/mdi_car-battery.svg"
+                        : "img_Lab05/icons/icons-left/mdi_car-battery.svg"
                 width: 22 * uiScale
                 height: width
                 x: 90 * uiScale
@@ -481,7 +484,9 @@ import "Common"
 
 
             Image {
-                source: "img_Lab05/icons/icons-left/ph_engine-bold.svg"
+                source: dashboardController.engineState
+                        ? "img_Lab05/icons/icons-left-checked/ph_engine-bold.svg"
+                        : "img_Lab05/icons/icons-left/ph_engine-bold.svg"
                 width: 22 * uiScale
                 height: width
                 x: 55 * uiScale
@@ -701,9 +706,9 @@ import "Common"
     // === Control Buttons at bottom ===
     Row {
         anchors.bottom: parent.bottom
-        anchors.bottomMargin: 20
+        anchors.bottomMargin: 15 // Căn margin đủ rộng dãi
         anchors.horizontalCenter: parent.horizontalCenter
-        spacing: 30
+        spacing: 25
         z: 10
 
         QButton {
@@ -712,6 +717,22 @@ import "Common"
             textButton: "Turn Left"
             stateButton: dashboardController.leftTurnState
             onClicked: dashboardController.toggleLeftTurn()
+        }
+
+        QButton {
+            widthButton: 120
+            heightButton: 40
+            textButton: "Battery"
+            stateButton: dashboardController.batteryState
+            onClicked: dashboardController.toggleBattery()
+        }
+
+        QButton {
+            widthButton: 120
+            heightButton: 40
+            textButton: "Engine"
+            stateButton: dashboardController.engineState
+            onClicked: dashboardController.toggleEngine()
         }
 
         QButton {

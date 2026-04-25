@@ -24,7 +24,7 @@ Rectangle {
         text: root.textButton
         color: root.textColor
         font.bold: true
-        font.pixelSize: parent.height * 0.28
+        font.pixelSize: parent.height * 0.38
     }
 
     MouseArea {

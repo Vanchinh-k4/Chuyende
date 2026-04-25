@@ -4,6 +4,9 @@ project(Lab07_ModelView VERSION 0.1 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(QT_QML_GENERATE_QMLLS_INI ON)
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTORCC ON)
+
 
 find_package(Qt6 REQUIRED COMPONENTS Quick)
 
@@ -11,12 +14,21 @@ qt_standard_project_setup(REQUIRES 6.8)
 
 qt_add_executable(appLab07_ModelView
     main.cpp
+    qml.qrc
+    bluetoothmodel.h
+    bluetoothmodel.cpp
 )
 
 qt_add_qml_module(appLab07_ModelView
     URI Lab07_ModelView
+    VERSION 1.0
     QML_FILES
         Main.qml
+        QButton.qml
+        QML_FILES
+
+
+
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

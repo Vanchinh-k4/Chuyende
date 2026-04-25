@@ -8,9 +8,11 @@ Item {
     property int heighthBox: 50
     property color colorBox: "#FFFFFF"
     property color colorText: "#FFFFFF"
-    property string text: txtInput.text
 
-    Rectangle{
+    // Xuất dữ liệu của ô nhập ra ngoài
+    property alias text: txtInput.text
+
+    Rectangle {
         id: bgTB
         anchors.fill: parent
         color: "transparent"
@@ -19,15 +21,17 @@ Item {
         radius: 5
         clip: true
 
-        TextInput{
+        TextInput {
             id: txtInput
-            anchors.fill: bgTB
-            anchors.left: bgTB.left
-            anchors.top: bgTB.top
-            anchors.topMargin: 5
-            anchors.leftMargin: 10
+            // Điền kín khung để click nhạy hơn
+            anchors.fill: parent
+
+            // Căn giữa chữ theo chiều dọc
+            verticalAlignment: TextInput.AlignVCenter
+            leftPadding: 10
+            rightPadding: 10
+
             font.pixelSize: 30
-            anchors.verticalCenter: bgTB.verticalCenter
             color: rootItem.colorText
         }
     }

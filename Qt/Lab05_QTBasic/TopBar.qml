@@ -1,7 +1,7 @@
 import QtQuick 2.15
 
 Item {
-    // Kích thước sẽ được Main.qml truyền vào
+
     Image {
         anchors.fill: parent
         source: "qrc:/TopBar.png"
@@ -11,10 +11,10 @@ Item {
                     anchors.verticalCenter: parent.verticalCenter
                     anchors.left: parent.left
                     anchors.leftMargin: 50
-                    spacing: 8 // Khoảng cách giữa đám mây và chữ "12 °C"
+                    spacing: 8
 
                     Image {
-                        // Nhớ kiểm tra lại đường dẫn này trong file resources.qrc của bạn nhé
+
                         source: "qrc:/icons/cloud.svg"
                         width: 24
                         height: 24

@@ -20,7 +20,7 @@ Item {
         anchors.topMargin: 20
     }
 
-    // Icon 2 - Giảm đi 20px
+
     Image {
         source: "qrc:/icons-right/parking.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit

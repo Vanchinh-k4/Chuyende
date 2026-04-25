@@ -8,8 +8,7 @@ Item {
         fillMode: Image.PreserveAspectFit
     }
 
-    // Tích hợp Kim đồng hồ
-    Rectangle {
+       Rectangle {
         id: needle
         width: 4
         height: parent.height * 0.35
@@ -19,7 +18,7 @@ Item {
         anchors.horizontalCenter: parent.horizontalCenter
 
         transformOrigin: Item.Bottom
-        rotation: -120 // Góc bắt đầu (Tốc độ 0)
+        rotation: -120
 
         Behavior on rotation { NumberAnimation { duration: 300 } }
     }

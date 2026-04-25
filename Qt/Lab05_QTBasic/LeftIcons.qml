@@ -19,7 +19,6 @@ Item {
         anchors.topMargin: 20
     }
 
-    // Icon 2 - Giảm đi 20px
     Image {
         source: "qrc:/icons-left/battery.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
@@ -38,7 +37,6 @@ Item {
     }
 
 
-    // Icon 4 - Giảm tiếp 20px
     Image {
         source: "qrc:/icons-left/oil.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
@@ -47,7 +45,7 @@ Item {
         anchors.top: parent.top
         anchors.topMargin:80
     }
-    // Icon 3 (Giữa) - Giảm tiếp 20px
+
     Image {
         source: "qrc:/icons-left/tire.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit

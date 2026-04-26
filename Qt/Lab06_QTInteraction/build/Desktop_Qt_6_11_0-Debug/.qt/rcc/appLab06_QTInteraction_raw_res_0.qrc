@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Lab06_QTInteraction/">
+    <file alias="resources.qrc">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab06_QTInteraction/resources.qrc</file>
+  </qresource>
+</RCC>
+

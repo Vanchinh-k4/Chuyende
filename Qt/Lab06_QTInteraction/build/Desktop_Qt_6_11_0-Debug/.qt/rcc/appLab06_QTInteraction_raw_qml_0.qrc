@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/qt/qml/Lab06_QTInteraction/">
+    <file alias="Main.qml">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab06_QTInteraction/Main.qml</file>
+    <file alias="Common/QSlider.qml">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab06_QTInteraction/Common/QSlider.qml</file>
+    <file alias="Common/QButton.qml">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab06_QTInteraction/Common/QButton.qml</file>
+    <file alias="Common/QIndicator.qml">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab06_QTInteraction/Common/QIndicator.qml</file>
+  </qresource>
+</RCC>
+

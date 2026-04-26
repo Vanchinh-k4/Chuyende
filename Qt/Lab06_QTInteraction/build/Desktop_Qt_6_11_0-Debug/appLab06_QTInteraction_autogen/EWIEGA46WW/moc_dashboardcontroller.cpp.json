@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "DashboardController",
+            "lineNumber": 6,
+            "object": true,
+            "qualifiedClassName": "DashboardController",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "dashboardcontroller.h",
+    "outputRevision": 69
+}

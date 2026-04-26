@@ -1,0 +1,9 @@
+module Lab06_QTInteraction
+typeinfo appLab06_QTInteraction.qmltypes
+prefer :/qt/qml/Lab06_QTInteraction/
+Main 254.0 Main.qml
+QSlider 254.0 Common/QSlider.qml
+QButton 254.0 Common/QButton.qml
+QIndicator 254.0 Common/QIndicator.qml
+depends QtQuick
+

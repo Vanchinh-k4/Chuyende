@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appLab06_QTInteraction_FILE /home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab06_QTInteraction/build/Desktop_Qt_6_11_0-Debug/appLab06_QTInteraction)
+set(__QT_DEPLOY_TARGET_appLab06_QTInteraction_TYPE EXECUTABLE)

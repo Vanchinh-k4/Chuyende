@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appLab07_ModelView_FILE /home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/build/Desktop_Qt_6_11_0-Debug/appLab07_ModelView)
+set(__QT_DEPLOY_TARGET_appLab07_ModelView_TYPE EXECUTABLE)

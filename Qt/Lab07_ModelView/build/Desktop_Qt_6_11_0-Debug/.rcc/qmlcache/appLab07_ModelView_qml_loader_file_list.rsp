@@ -1,0 +1,13 @@
+--resource
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/build/Desktop_Qt_6_11_0-Debug/.qt/rcc/qmake_Lab07_ModelView.qrc
+--resource
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/build/Desktop_Qt_6_11_0-Debug/.qt/rcc/appLab07_ModelView_raw_qml_0.qrc
+--resource
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/build/Desktop_Qt_6_11_0-Debug/.qt/rcc/appLab07_ModelView_raw_qml_0_extra_qmldirs.qrc
+--resource
+/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/build/Desktop_Qt_6_11_0-Debug/.qt/rcc/resources.qrc
+/qt/qml/Lab07_ModelView/Main.qml
+/qt/qml/Lab07_ModelView/Common/QButton.qml
+/qt/qml/Lab07_ModelView/Common/QDelegateBox.qml
+/qt/qml/Lab07_ModelView/Common/QTextBox.qml
+/qt/qml/Lab07_ModelView/Common/QToggleButton.qml

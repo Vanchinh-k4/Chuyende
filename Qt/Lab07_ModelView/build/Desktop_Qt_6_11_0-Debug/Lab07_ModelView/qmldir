@@ -1,0 +1,10 @@
+module Lab07_ModelView
+typeinfo appLab07_ModelView.qmltypes
+prefer :/qt/qml/Lab07_ModelView/
+Main 254.0 Main.qml
+QButton 254.0 Common/QButton.qml
+QDelegateBox 254.0 Common/QDelegateBox.qml
+QTextBox 254.0 Common/QTextBox.qml
+QToggleButton 254.0 Common/QToggleButton.qml
+depends QtQuick
+

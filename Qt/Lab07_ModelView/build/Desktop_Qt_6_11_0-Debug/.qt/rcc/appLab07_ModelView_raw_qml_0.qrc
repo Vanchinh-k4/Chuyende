@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/qt/qml/Lab07_ModelView/">
+    <file alias="Main.qml">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Main.qml</file>
+    <file alias="Common/QButton.qml">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Common/QButton.qml</file>
+    <file alias="Common/QDelegateBox.qml">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Common/QDelegateBox.qml</file>
+    <file alias="Common/QTextBox.qml">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Common/QTextBox.qml</file>
+    <file alias="Common/QToggleButton.qml">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Common/QToggleButton.qml</file>
+  </qresource>
+</RCC>
+

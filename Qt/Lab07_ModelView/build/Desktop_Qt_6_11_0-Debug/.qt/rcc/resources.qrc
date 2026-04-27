@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/img">
+    <file alias="Img/darkBg.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Img/darkBg.png</file>
+    <file alias="Img/iconBltWhite.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Img/iconBltWhite.png</file>
+    <file alias="Img/top_dark.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Img/top_dark.png</file>
+    <file alias="Img/iconBltBlack.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Img/iconBltBlack.png</file>
+    <file alias="Img/lightBg.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Img/lightBg.png</file>
+    <file alias="Img/top_light.png">/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/Img/top_light.png</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,37 @@
+{
+    "classes": [
+        {
+            "className": "BluetoothModel",
+            "lineNumber": 13,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "macID",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "nameDevice",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 29,
+                    "name": "addDevice",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "BluetoothModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractListModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "bluetoothmodel.h",
+    "outputRevision": 69
+}

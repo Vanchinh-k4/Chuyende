@@ -1,0 +1,4 @@
+#ifndef DEVICEMODEL_H
+#define DEVICEMODEL_H
+
+#endif // DEVICEMODEL_H

@@ -1,30 +1,30 @@
-//#ifndef BACKEND_H
-//#define BACKEND_H
+#ifndef BACKEND_H
+#define BACKEND_H
 
-//#include <QObject>
+#include <QObject>
 
-//class Backend : public QObject
-//{
-//    Q_OBJECT
+class Backend : public QObject
+{
+   Q_OBJECT
 
-//    Q_PROPERTY(double speedAngle READ speedAngle NOTIFY speedAngleChanged)
-//    Q_PROPERTY(double tachoAngle READ tachoAngle NOTIFY tachoAngleChanged)
+   Q_PROPERTY(double speedAngle READ speedAngle NOTIFY speedAngleChanged)
+   Q_PROPERTY(double tachoAngle READ tachoAngle NOTIFY tachoAngleChanged)
 
-//public:
-//    explicit Backend(QObject *parent = nullptr);
+public:
+   explicit Backend(QObject *parent = nullptr);
 
-//    Q_INVOKABLE void setSpeed(double value);
-//    Q_INVOKABLE void setTacho(double value);
+   Q_INVOKABLE void setSpeed(double value);
+   Q_INVOKABLE void setTacho(double value);
 
-//    double speedAngle() const;
-//    double tachoAngle() const;
+   double speedAngle() const;
+   double tachoAngle() const;
 
-//signals:
-//    void speedAngleChanged();
-//    void tachoAngleChanged();
-//private:
-//    double m_speedAngle;
-//    double m_tachoAngle;
-//};
+signals:
+   void speedAngleChanged();
+   void tachoAngleChanged();
+private:
+   double m_speedAngle;
+   double m_tachoAngle;
+};
 
-//#endif // BACKEND_H
+#endif // BACKEND_H

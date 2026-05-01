@@ -1,44 +1,39 @@
-cmake_minimum_required(VERSION 3.5)
+import QtQuick 2.12
 
-project(Lab07_ModelView LANGUAGES CXX)
+Item {
+    id: rootItem
+    width: widthBtn
+    height: heightBtn
 
-set(CMAKE_INCLUDE_CURRENT_DIR ON)
+    property int widthBtn: 60
+    property int heightBtn: 50
+    property color colorButton: "orange"
+    property color colorText: "#FFFFFF"
+    property string textButton: "ADD"
+    property int fontSize: 20
 
-set(CMAKE_AUTOUIC ON)
-set(CMAKE_AUTOMOC ON)
-set(CMAKE_AUTORCC ON)
+    signal clicked()
 
-set(CMAKE_CXX_STANDARD 11)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
+    Rectangle {
+        id: btnBg
+        anchors.fill: parent
+        radius: 6
+        color: mouseArea.pressed ? Qt.darker(rootItem.colorButton, 1.2) : rootItem.colorButton
+        border.width: 1
+        border.color: Qt.darker(rootItem.colorButton, 1.3)
 
-# QtCreator supports the following variables for Android, which are identical to qmake Android variables.
-# Check http://doc.qt.io/qt-5/deployment-android.html for more information.
-# They need to be set before the find_package(Qt5 ...) call.
+        Text {
+            anchors.centerIn: parent
+            text: rootItem.textButton
+            color: rootItem.colorText
+            font.pixelSize: rootItem.fontSize
+            font.bold: true
+        }
 
-#if(ANDROID)
-#    set(ANDROID_PACKAGE_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/android")
-#    if (ANDROID_ABI STREQUAL "armeabi-v7a")
-#        set(ANDROID_EXTRA_LIBS
-#            ${CMAKE_CURRENT_SOURCE_DIR}/path/to/libcrypto.so
-#            ${CMAKE_CURRENT_SOURCE_DIR}/path/to/libssl.so)
-#    endif()
-#endif()
-
-find_package(Qt5 COMPONENTS Core Quick REQUIRED)
-
-if(ANDROID)
-    add_library(Lab07_ModelView SHARED
-      main.cpp
-      qml.qrc
-    )
-else()
-    add_executable(Lab07_ModelView
-      main.cpp
-      qml.qrc
-    )
-endif()
-
-target_compile_definitions(Lab07_ModelView
-  PRIVATE $<$<OR:$<CONFIG:Debug>,$<CONFIG:RelWithDebInfo>>:QT_QML_DEBUG>)
-target_link_libraries(Lab07_ModelView
-  PRIVATE Qt5::Core Qt5::Quick)
+        MouseArea {
+            id: mouseArea
+            anchors.fill: parent
+            onClicked: rootItem.clicked()
+        }
+    }
+}

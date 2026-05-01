@@ -1,4 +1,4 @@
-import QtQuick 2.15
+import QtQuick 2.12
 
 Item {
     id: rootItem
@@ -25,15 +25,17 @@ Item {
             color: rootItem.colorButton
             anchors.verticalCenter: bgBtn.verticalCenter
             radius: height/2
-            x: 2
+            // statusBtn=true means LIGHT, so keep knob on the left side.
+            x: rootItem.statusBtn ? 2 : (bgBtn.width - width - 2)
+
+            Behavior on x {
+                NumberAnimation { duration: 120 }
+            }
 
             MouseArea{
                 anchors.fill: parent
                 onClicked:{
                     rootItem.statusBtn = !rootItem.statusBtn
-                    if(rootItem.statusBtn) pointBtn.x = pointBtn.width +2
-                    else pointBtn.x = 2
-                    console.log("CLICK")
                 }
             }
         }

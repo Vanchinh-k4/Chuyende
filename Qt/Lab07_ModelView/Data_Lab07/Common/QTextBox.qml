@@ -1,4 +1,4 @@
-import QtQuick 2.15
+import QtQuick 2.12
 
 Item {
     id: rootItem
@@ -8,7 +8,7 @@ Item {
     property int heighthBox: 50
     property color colorBox: "#FFFFFF"
     property color colorText: "#FFFFFF"
-    property string text: txtInput.text
+    property alias text: txtInput.text
 
     Rectangle{
         id: bgTB

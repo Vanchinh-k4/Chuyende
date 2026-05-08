@@ -1,0 +1,31 @@
+{
+	"BUILD_DIR" : "/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen",
+	"CMAKE_BINARY_DIR" : "/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/lannguyen/CuoiKyNhom4/Nhom4_App",
+	"CMAKE_SOURCE_DIR" : "/home/lannguyen/CuoiKyNhom4/Nhom4_App",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/lannguyen/CuoiKyNhom4/Nhom4_App/main.qml",
+		"/home/lannguyen/CuoiKyNhom4/Nhom4_App/Common/QIndicator.qml",
+		"/home/lannguyen/CuoiKyNhom4/Nhom4_App/Common/VirtualKeyboard.qml",
+		"/home/lannguyen/CuoiKyNhom4/Nhom4_App/Common/CircularGauge.qml",
+		"/home/lannguyen/CuoiKyNhom4/Nhom4_App/Common/TextInputScreen.qml",
+		"/home/lannguyen/CuoiKyNhom4/Nhom4_App/Common/IndicatorItem.qml",
+		"/home/lannguyen/CuoiKyNhom4/Nhom4_App/Common/Speedometer.qml",
+		"/home/lannguyen/CuoiKyNhom4/Nhom4_App/Common/Tachometer.qml",
+		"/home/lannguyen/CuoiKyNhom4/Nhom4_App/Common/DashboardScreen.qml"
+	],
+	"LOCK_FILE" : "/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen.dir/AutoRcc_qml_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "qml" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_qml.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt5/bin/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen.dir/AutoRcc_qml_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/lannguyen/CuoiKyNhom4/Nhom4_App/qml.qrc",
+	"VERBOSITY" : 0
+}

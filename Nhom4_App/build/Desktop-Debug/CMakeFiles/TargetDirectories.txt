@@ -1,0 +1,9 @@
+/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App.dir
+/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/list_install_components.dir
+/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/install.dir
+/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/install/local.dir
+/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/install/strip.dir
+/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen_timestamp_deps.dir
+/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen.dir

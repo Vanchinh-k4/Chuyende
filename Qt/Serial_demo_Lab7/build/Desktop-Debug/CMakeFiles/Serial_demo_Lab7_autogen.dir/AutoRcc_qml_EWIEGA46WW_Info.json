@@ -1,0 +1,20 @@
+{
+	"BUILD_DIR" : "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7/build/Desktop-Debug/Serial_demo_Lab7_autogen",
+	"CMAKE_BINARY_DIR" : "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7/build/Desktop-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7/build/Desktop-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7",
+	"CMAKE_SOURCE_DIR" : "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7/build/Desktop-Debug/Serial_demo_Lab7_autogen/include",
+	"INPUTS" : [ "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7/main.qml" ],
+	"LOCK_FILE" : "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7/build/Desktop-Debug/CMakeFiles/Serial_demo_Lab7_autogen.dir/AutoRcc_qml_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "qml" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_qml.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt5/bin/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7/build/Desktop-Debug/CMakeFiles/Serial_demo_Lab7_autogen.dir/AutoRcc_qml_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/lannguyen/LapTrinhOTo/Qt/Serial_demo_Lab7/qml.qrc",
+	"VERBOSITY" : 0
+}

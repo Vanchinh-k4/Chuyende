@@ -71,7 +71,7 @@ CMakeFiles/Nhom4_App_autogen: Nhom4_App_autogen/timestamp
 Nhom4_App_autogen/timestamp: /usr/lib/qt5/bin/moc
 Nhom4_App_autogen/timestamp: CMakeFiles/Nhom4_App_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target Nhom4_App"
-	/usr/bin/cmake -E cmake_autogen /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen.dir/AutogenInfo.json Debug
+	/usr/bin/cmake -E cmake_autogen /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen.dir/AutogenInfo.json ""
 	/usr/bin/cmake -E touch /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/timestamp
 
 Nhom4_App_autogen: CMakeFiles/Nhom4_App_autogen

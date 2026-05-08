@@ -121,7 +121,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-DQT_QML_DEBUG -g -std=gnu++17 -fdiagnostics-color=always"
+					"fragment" : "-std=gnu++17"
 				},
 				{
 					"backtrace" : 3,
@@ -141,6 +141,10 @@
 				{
 					"backtrace" : 3,
 					"define" : "QT_NETWORK_LIB"
+				},
+				{
+					"backtrace" : 3,
+					"define" : "QT_NO_DEBUG"
 				},
 				{
 					"backtrace" : 3,
@@ -249,10 +253,6 @@
 		"commandFragments" : 
 		[
 			{
-				"fragment" : "-DQT_QML_DEBUG -g",
-				"role" : "flags"
-			},
-			{
 				"fragment" : "",
 				"role" : "flags"
 			},
@@ -267,7 +267,7 @@
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 9,
+				"backtrace" : 3,
 				"fragment" : "/usr/lib/x86_64-linux-gnu/libQt5Qml.so.5.15.13",
 				"role" : "libraries"
 			},

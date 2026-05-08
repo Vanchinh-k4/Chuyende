@@ -72,7 +72,7 @@ include CMakeFiles/Nhom4_App.dir/flags.make
 Nhom4_App_autogen/timestamp: /usr/lib/qt5/bin/moc
 Nhom4_App_autogen/timestamp: CMakeFiles/Nhom4_App.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target Nhom4_App"
-	/usr/bin/cmake -E cmake_autogen /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen.dir/AutogenInfo.json Debug
+	/usr/bin/cmake -E cmake_autogen /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen.dir/AutogenInfo.json ""
 	/usr/bin/cmake -E touch /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/timestamp
 
 Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp: /home/lannguyen/CuoiKyNhom4/Nhom4_App/qml.qrc
@@ -88,49 +88,49 @@ Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp: /home/lannguyen/CuoiKyNhom4/Nhom4_App/
 Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp: /home/lannguyen/CuoiKyNhom4/Nhom4_App/Common/DashboardScreen.qml
 Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp: /usr/lib/qt5/bin/rcc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic RCC for qml.qrc"
-	/usr/bin/cmake -E cmake_autorcc /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen.dir/AutoRcc_qml_EWIEGA46WW_Info.json Debug
+	/usr/bin/cmake -E cmake_autorcc /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles/Nhom4_App_autogen.dir/AutoRcc_qml_EWIEGA46WW_Info.json 
 
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o: CMakeFiles/Nhom4_App.dir/flags.make
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o: Nhom4_App_autogen/mocs_compilation.cpp
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o: CMakeFiles/Nhom4_App.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o"
-	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o -MF CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o -c /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/mocs_compilation.cpp
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o -MF CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.o -c /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/mocs_compilation.cpp
 
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.i"
-	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/mocs_compilation.cpp > CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/mocs_compilation.cpp > CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.i
 
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.s"
-	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/mocs_compilation.cpp -o CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/mocs_compilation.cpp -o CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/mocs_compilation.cpp.s
 
 CMakeFiles/Nhom4_App.dir/main.cpp.o: CMakeFiles/Nhom4_App.dir/flags.make
 CMakeFiles/Nhom4_App.dir/main.cpp.o: /home/lannguyen/CuoiKyNhom4/Nhom4_App/main.cpp
 CMakeFiles/Nhom4_App.dir/main.cpp.o: CMakeFiles/Nhom4_App.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/Nhom4_App.dir/main.cpp.o"
-	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Nhom4_App.dir/main.cpp.o -MF CMakeFiles/Nhom4_App.dir/main.cpp.o.d -o CMakeFiles/Nhom4_App.dir/main.cpp.o -c /home/lannguyen/CuoiKyNhom4/Nhom4_App/main.cpp
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Nhom4_App.dir/main.cpp.o -MF CMakeFiles/Nhom4_App.dir/main.cpp.o.d -o CMakeFiles/Nhom4_App.dir/main.cpp.o -c /home/lannguyen/CuoiKyNhom4/Nhom4_App/main.cpp
 
 CMakeFiles/Nhom4_App.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Nhom4_App.dir/main.cpp.i"
-	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lannguyen/CuoiKyNhom4/Nhom4_App/main.cpp > CMakeFiles/Nhom4_App.dir/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lannguyen/CuoiKyNhom4/Nhom4_App/main.cpp > CMakeFiles/Nhom4_App.dir/main.cpp.i
 
 CMakeFiles/Nhom4_App.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Nhom4_App.dir/main.cpp.s"
-	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lannguyen/CuoiKyNhom4/Nhom4_App/main.cpp -o CMakeFiles/Nhom4_App.dir/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lannguyen/CuoiKyNhom4/Nhom4_App/main.cpp -o CMakeFiles/Nhom4_App.dir/main.cpp.s
 
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o: CMakeFiles/Nhom4_App.dir/flags.make
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o: Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o: CMakeFiles/Nhom4_App.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o"
-	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o -MF CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o.d -o CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o -c /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o -MF CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o.d -o CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.o -c /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp
 
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.i"
-	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp > CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp > CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.i
 
 CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.s"
-	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp -o CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lannguyen/CuoiKyNhom4/Nhom4_App/build/Desktop-Debug/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp -o CMakeFiles/Nhom4_App.dir/Nhom4_App_autogen/EWIEGA46WW/qrc_qml.cpp.s
 
 # Object files for target Nhom4_App
 Nhom4_App_OBJECTS = \

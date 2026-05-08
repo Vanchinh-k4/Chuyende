@@ -6,10 +6,6 @@
 		},
 		{
 			"isGenerated" : true,
-			"path" : "build/Desktop-Debug/.qtc/package-manager/auto-setup.cmake"
-		},
-		{
-			"isGenerated" : true,
 			"path" : "build/Desktop-Debug/CMakeFiles/3.28.3/CMakeSystem.cmake"
 		},
 		{
@@ -335,6 +331,14 @@
 		{
 			"isExternal" : true,
 			"path" : "/usr/lib/x86_64-linux-gnu/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5QmlConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/x86_64-linux-gnu/cmake/Qt5Qml/Qt5QmlConfig.cmake"
 		},
 		{
 			"isCMake" : true,

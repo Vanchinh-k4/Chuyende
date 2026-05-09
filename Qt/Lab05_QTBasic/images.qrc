@@ -54,5 +54,6 @@
         <file>img_Lab05/icons/Road/ss.svg</file>
         <file>img_Lab05/icons/Untitled2-removebg-preview.png</file>
         <file>img_Lab05/icons/Untitled-removebg-preview.png</file>
+        <file>Main.qml</file>
     </qresource>
 </RCC>

@@ -5,70 +5,56 @@ Item {
     width: 150
     height: 150
 
+    // Biến nhận góc quay từ C++
     property real angle: 0
-
 
     Item {
         id: needleGroup
 
-
+        // Đặt mỏ neo tại tâm của QIndicator
         x: root.width / 2
         y: root.height / 2
 
+        // Xoay quanh tâm
         transform: Rotation {
             origin.x: 0
             origin.y: 0
             angle: root.angle
         }
 
-        property int needleLength: 60
+        property int needleLength: 70
 
-        // thân kim
+        // THÂN KIM CHỈ BÁO (Chỉ dùng Rectangle theo đúng yêu cầu 2.5)
         Rectangle {
             width: 4
             height: needleGroup.needleLength
             color: "red"
+            // Dùng thuộc tính radius để bo tròn đầu kim cho đẹp
+            radius: 2
 
             x: -width / 2
             y: -height
         }
-
-        // mũi
-        Canvas {
-            width: 12
-            height: 12
-
-            x: -width / 2
-            y: -needleGroup.needleLength - height
-
-            onPaint: {
-                var ctx = getContext("2d")
-                ctx.clearRect(0,0,width,height)
-                ctx.fillStyle = "red"
-                ctx.beginPath()
-                ctx.moveTo(width/2, 0)
-                ctx.lineTo(0, height)
-                ctx.lineTo(width, height)
-                ctx.closePath()
-                ctx.fill()
-            }
-        }
     }
 
-    // tâm (đứng yên)
+    // NÚT TÂM KIM (Đứng yên - Dùng Rectangle bo tròn thành hình tròn)
     Rectangle {
-        width: 14
-        height: 14
-        radius: 7
-        color: "red"
+        width: 16
+        height: 16
+        radius: 8 // width/2 sẽ ra hình tròn
+        color: "darkred"
+        border.color: "red"
+        border.width: 2
 
         anchors.centerIn: parent
         z: 10
     }
+
+    // Hiệu ứng quay mượt mà
     Behavior on angle {
         NumberAnimation {
-            duration: 300   // thời gian (ms) → tăng lên cho mượt hơn
-            easing.type: Easing.InOutQuad
+            duration: 300
+            easing.type: Easing.OutBack // Thêm hiệu ứng nảy nhẹ lúc dừng cho giống kim xe thật
         }
     }
 }

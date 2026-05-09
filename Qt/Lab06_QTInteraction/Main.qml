@@ -10,7 +10,18 @@ Window {
     title: qsTr("Giao diện Dashboard - Lab 06")
 
     color: "white"
-
+    // Bộ đếm thời gian tạo hiệu ứng nhấp nháy (500ms / nhịp)
+    // Bộ đếm thời gian tạo hiệu ứng nhấp nháy (500ms / nhịp)
+    // Bộ đếm thời gian tạo hiệu ứng nhấp nháy (500ms / nhịp)
+        Timer {
+            id: blinkTimer
+            interval: 500
+            // Cho phép Timer chạy nếu bật BẤT KỲ nút nào
+            running: backend.turnLeftOn || backend.turnRightOn || backend.hiBeamOn || backend.engineOilOn || backend.batteryOn
+            repeat: true
+            property bool isOn: false
+            onTriggered: isOn = !isOn
+        }
     Image {
         id: dashboardBackground
         source: "qrc:/img_Lab05/Panel.png"
@@ -250,11 +261,17 @@ Window {
             height: 200
             z: 2
 
-            Image { source: "qrc:/img_Lab05/icons/icons-right/icon-park-solid_right-two.svg"; width: 22; height: 22; fillMode: Image.PreserveAspectFit; x: 80; y: 30 }
+            Image { source: (backend.turnRightOn && blinkTimer.isOn)
+                ?"qrc:/img_Lab05/icons/icons-right/icon-park-solid_right-two.svg":"qrc:/img_Lab05/icons/icons-right-checked/icon-park-solid_right-two.svg";
+                width: 22; height: 22; fillMode: Image.PreserveAspectFit; x: 80; y: 30
+            }
             Image { source: "qrc:/img_Lab05/icons/icons-right/mdi_seatbelt.svg"; width: 26; height: 26; fillMode: Image.PreserveAspectFit; x: 130; y: 50 }
             Image { source: "qrc:/img_Lab05/icons/icons-right/mdi_car-brake-parking.svg"; width: 26; height: 26; fillMode: Image.PreserveAspectFit; x: 180; y: 70 }
             Image { source: "qrc:/img_Lab05/icons/icons-right/mdi_car-light-dimmed.svg"; width: 28; height: 28; fillMode: Image.PreserveAspectFit; x: 220; y: 95 }
-            Image { source: "qrc:/img_Lab05/icons/icons-right/mdi_car-light-high.svg"; width: 28; height: 28; fillMode: Image.PreserveAspectFit; x: 250; y: 120 }
+            Image { source: (backend.hiBeamOn && blinkTimer.isOn)
+                            ? "qrc:/img_Lab05/icons/icons-right/mdi_car-light-high.svg":"qrc:/img_Lab05/icons/icons-right-checked/mdi_car-light-high.svg";
+                width: 28; height: 28; fillMode: Image.PreserveAspectFit; x: 250; y: 120
+            }
             Image { source: "qrc:/img_Lab05/icons/icons-right/mdi_car-light-fog.svg"; width: 28; height: 28; fillMode: Image.PreserveAspectFit; x: 280; y: 150 }
         }
 
@@ -268,11 +285,20 @@ Window {
             height: 200
             z: 2
 
-            Image { source: "qrc:/img_Lab05/icons/icons-left/icon-park-solid_right-two.svg"; width: 28; height: 28; fillMode: Image.PreserveAspectFit; x: 80; y: 30 }
+            Image { source: (backend.turnLeftOn && blinkTimer.isOn)
+                ? "qrc:/img_Lab05/icons/icons-left/icon-park-solid_right-two.svg":"qrc:/img_Lab05/icons/icons-left-checked/icon-park-solid_right-two.svg";
+                width: 28; height: 28; fillMode: Image.PreserveAspectFit; x: 80; y: 30
+       }
             Image { source: "qrc:/img_Lab05/icons/icons-left/mdi_car-handbrake.svg"; width: 28; height: 28; fillMode: Image.PreserveAspectFit; x: 30; y: 50 }
-            Image { source: "qrc:/img_Lab05/icons/icons-left/mdi_car-battery.svg"; width: 28; height: 28; fillMode: Image.PreserveAspectFit; x: -20; y: 70 }
+            Image { source: (backend.batteryOn && blinkTimer.isOn)
+                ?"qrc:/img_Lab05/icons/icons-left/mdi_car-battery.svg" :"qrc:/img_Lab05/icons/icons-left-checked/mdi_car-battery.svg";
+                width: 28; height: 28; fillMode: Image.PreserveAspectFit; x: -20; y: 70
+            }
             Image { source: "qrc:/img_Lab05/icons/icons-left/ph_engine-bold.svg"; width: 26; height: 26; fillMode: Image.PreserveAspectFit; x: -60; y: 95 }
-            Image { source: "qrc:/img_Lab05/icons/icons-left/mdi_oil.svg"; width: 26; height: 26; fillMode: Image.PreserveAspectFit; x: -90; y: 120 }
+            Image { source: (backend.engineOilOn && blinkTimer.isOn)
+                ?"qrc:/img_Lab05/icons/icons-left/mdi_oil.svg":"qrc:/img_Lab05/icons/icons-left-checked/mdi_oil.svg";
+                width: 26; height: 26; fillMode: Image.PreserveAspectFit; x: -90; y: 120
+            }
             Image { source: "qrc:/img_Lab05/icons/icons-left/mdi_car-tire-alert.svg"; width: 22; height: 22; fillMode: Image.PreserveAspectFit; x: -120; y: 150 }
         }
 
@@ -442,24 +468,29 @@ Window {
 
         // --- Hàng 2: 5 Nút bấm ---
         Row {
-            spacing: 20
-            anchors.horizontalCenter: parent.horizontalCenter
+                    spacing: 20
+                    anchors.horizontalCenter: parent.horizontalCenter
 
-            QButton { label: "Turn-Left"; width: 100
-            onClicked: backend.buttonClicked(label)
-            }
-            QButton { label: "Turn-Right"; width: 100
-                onClicked: backend.buttonClicked(label)
-            }
-            QButton { label: "Hi-Beam"; width: 100
-                onClicked: backend.buttonClicked(label)
-            }
-            QButton { label: "Engine Oil"; width: 100
-                onClicked: backend.buttonClicked(label)
-            }
-            QButton { label: "Battery"; width: 100
-                onClicked: backend.buttonClicked(label)
-            }
-        }
+                    QButton {
+                        label: "Turn-Left"; width: 100
+                        onClicked: backend.updateButtonState(label, isOn) // Truyền label và trạng thái isOn
+                    }
+                    QButton {
+                        label: "Turn-Right"; width: 100
+                        onClicked: backend.updateButtonState(label, isOn)
+                    }
+                    QButton {
+                        label: "Hi-Beam"; width: 100
+                        onClicked: backend.updateButtonState(label, isOn)
+                    }
+                    QButton {
+                        label: "Engine Oil"; width: 100
+                        onClicked: backend.updateButtonState(label, isOn)
+                    }
+                    QButton {
+                        label: "Battery"; width: 100
+                        onClicked: backend.updateButtonState(label, isOn)
+                    }
+                }
     }
 }

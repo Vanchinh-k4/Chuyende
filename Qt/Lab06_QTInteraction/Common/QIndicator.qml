@@ -7,11 +7,11 @@ Item {
 
     property real angle: 0
 
-   
+
     Item {
         id: needleGroup
 
-        
+
         x: root.width / 2
         y: root.height / 2
 
@@ -30,7 +30,7 @@ Item {
             color: "red"
 
             x: -width / 2
-            y: -height   
+            y: -height
         }
 
         // mũi

@@ -1,31 +1,27 @@
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
-#include <QQmlContext>
-#include "event.h"
+#include <QQmlContext>   // Đã có
+#include "dashboard.h"   // Đã có
 
 int main(int argc, char *argv[])
 {
-    qputenv("QT_IM_MODULE", QByteArray("qtvirtualkeyboard"));
-
     QGuiApplication app(argc, argv);
 
     QQmlApplicationEngine engine;
 
-    
-    Backend backend;
+    // --- ĐOẠN CẦN THÊM VÀO ĐÂY ---
+    Dashboard myDashboard;
+    // Dòng dưới đây cực kỳ quan trọng, nó "đặt tên" cho C++ ở phía QML là "backend"
+    engine.rootContext()->setContextProperty("backend", &myDashboard);
+    // ----------------------------
 
-   
-    engine.rootContext()->setContextProperty("event", &backend);
-
-    QObject::connect(
-        &engine,
-        &QQmlApplicationEngine::objectCreationFailed,
-        &app,
-        []() { QCoreApplication::exit(-1); },
-        Qt::QueuedConnection);
-
-   
-    engine.loadFromModule("Lab06_QTInteraction", "Main");
+    const QUrl url(QStringLiteral("qrc:/Main.qml"));
+    QObject::connect(&engine, &QQmlApplicationEngine::objectCreated,
+                     &app, [url](QObject *obj, const QUrl &objUrl) {
+                         if (!obj && url == objUrl)
+                             QCoreApplication::exit(-1);
+                     }, Qt::QueuedConnection);
+    engine.load(url);
 
     return app.exec();
 }

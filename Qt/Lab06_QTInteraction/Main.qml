@@ -1,6 +1,6 @@
 import QtQuick 2.15
 import QtQuick.Window 2.15
-import "Common" // Import thư mục chứa QButton, QIndicator, MySlider
+import "Common"
 
 Window {
     id: rootWindow
@@ -10,9 +10,6 @@ Window {
     title: qsTr("Giao diện Dashboard - Lab 06")
 
     color: "white"
-    // Bộ đếm thời gian tạo hiệu ứng nhấp nháy (500ms / nhịp)
-    // Bộ đếm thời gian tạo hiệu ứng nhấp nháy (500ms / nhịp)
-    // Bộ đếm thời gian tạo hiệu ứng nhấp nháy (500ms / nhịp)
         Timer {
             id: blinkTimer
             interval: 500
@@ -69,7 +66,6 @@ Window {
             fillMode: Image.PreserveAspectFit
             z: 1
 
-            // SỬ DỤNG QINDICATOR CHO ĐỒNG HỒ TACHO
             QIndicator {
                 id: leftNeedle
                 anchors.centerIn: parent
@@ -397,16 +393,12 @@ Window {
         }
     }
 
-    // ==========================================
-    // CỤM ĐIỀU KHIỂN LAB 6 (SLIDERS & BUTTONS)
-    // ==========================================
     Column {
         anchors.bottom: parent.bottom
         anchors.bottomMargin: 20
         anchors.horizontalCenter: parent.horizontalCenter
         spacing: 20
 
-        // --- Hàng 1: 2 thanh Slider ---
         Row {
             spacing: 100
             anchors.horizontalCenter: parent.horizontalCenter
@@ -429,7 +421,6 @@ Window {
                     colorTimeLine: "#2b6cb0"
                     colorPoint: "#f6ad55"
 
-                    // Xử lý kéo Slider làm quay kim trái
                     onPositionChanged: {
                         let percent = positionPoint / widthProgressBar
                         // Góc quét từ -120 đến +120 (tổng 240 độ)
@@ -466,14 +457,13 @@ Window {
             }
         }
 
-        // --- Hàng 2: 5 Nút bấm ---
         Row {
                     spacing: 20
                     anchors.horizontalCenter: parent.horizontalCenter
 
                     QButton {
                         label: "Turn-Left"; width: 100
-                        onClicked: backend.updateButtonState(label, isOn) // Truyền label và trạng thái isOn
+                        onClicked: backend.updateButtonState(label, isOn)
                     }
                     QButton {
                         label: "Turn-Right"; width: 100

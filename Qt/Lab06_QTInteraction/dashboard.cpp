@@ -27,18 +27,15 @@ void Dashboard::setSpeedAngle(float angle) {
 }
 
 void Dashboard::updateTachoFromSlider(float percent) {
-    // 2.8.1: Quy đổi giá trị sang góc
     float angle = -120.0f + (percent * 240.0f);
     setTachoAngle(angle);
 }
 
 void Dashboard::updateSpeedFromSlider(float percent) {
-    // 2.8.1: Quy đổi giá trị sang góc
     float angle = -118.0f + (percent * 236.0f);
     setSpeedAngle(angle);
 }
 
-// 2.8.2: Nhận trạng thái từ nút, LƯU LẠI vào biến C++ và báo cho QML
 void Dashboard::updateButtonState(QString btnName, bool isOn) {
     if (btnName == "Turn-Left") {
         m_turnLeftOn = isOn;

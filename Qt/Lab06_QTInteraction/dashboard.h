@@ -7,11 +7,9 @@
 class Dashboard : public QObject
 {
     Q_OBJECT
-    // --- CHO SLIDER ---
     Q_PROPERTY(float tachoAngle READ tachoAngle WRITE setTachoAngle NOTIFY tachoAngleChanged)
     Q_PROPERTY(float speedAngle READ speedAngle WRITE setSpeedAngle NOTIFY speedAngleChanged)
 
-    // --- CHO BUTTON (Thêm mới theo yêu cầu 2.8.2) ---
     Q_PROPERTY(bool turnLeftOn READ turnLeftOn NOTIFY turnLeftOnChanged)
     Q_PROPERTY(bool turnRightOn READ turnRightOn NOTIFY turnRightOnChanged)
     Q_PROPERTY(bool hiBeamOn READ hiBeamOn NOTIFY hiBeamOnChanged)
@@ -33,7 +31,7 @@ public:
     // Các hàm nhận dữ liệu từ QML
     Q_INVOKABLE void updateTachoFromSlider(float percent);
     Q_INVOKABLE void updateSpeedFromSlider(float percent);
-    Q_INVOKABLE void updateButtonState(QString btnName, bool isOn); // Hàm mới
+    Q_INVOKABLE void updateButtonState(QString btnName, bool isOn);
 
 public slots:
     void setTachoAngle(float angle);
@@ -53,7 +51,6 @@ private:
     float m_tachoAngle;
     float m_speedAngle;
 
-    // Biến lưu trữ trạng thái nút
     bool m_turnLeftOn = false;
     bool m_turnRightOn = false;
     bool m_hiBeamOn = false;
@@ -61,4 +58,4 @@ private:
     bool m_batteryOn = false;
 };
 
-#endif // DASHBOARD_H
+#endif

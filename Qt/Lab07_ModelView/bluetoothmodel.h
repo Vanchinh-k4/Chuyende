@@ -2,11 +2,11 @@
 #define BLUETOOTHMODEL_H
 
 #include <QAbstractListModel>
-#include <QStringList>
+#include <QVector>
 
-struct DeviceData {
-    QString macID;
-    QString nameDevice;
+struct BluetoothDevice {
+    QString mac;
+    QString name;
 };
 
 class BluetoothModel : public QAbstractListModel
@@ -18,16 +18,19 @@ public:
         NameRole
     };
 
-    explicit BluetoothModel(QObject *parent = nullptr);
+    BluetoothModel(QObject *parent = nullptr);
+
+    // Hàm để QML gọi thêm dữ liệu
+    Q_INVOKABLE void addDevice(const QString &mac, const QString &name);
 
     int rowCount(const QModelIndex &parent = QModelIndex()) const override;
     QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;
+
+protected:
     QHash<int, QByteArray> roleNames() const override;
 
-    Q_INVOKABLE void addDevice(const QString &mac, const QString &name);
-
 private:
-    QList<DeviceData> m_devices;
+    QVector<BluetoothDevice> m_devices;
 };
 
 #endif // BLUETOOTHMODEL_H

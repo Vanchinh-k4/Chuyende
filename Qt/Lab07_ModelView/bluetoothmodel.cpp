@@ -2,40 +2,34 @@
 
 BluetoothModel::BluetoothModel(QObject *parent) : QAbstractListModel(parent) {}
 
-int BluetoothModel::rowCount(const QModelIndex &parent) const
-{
-    if (parent.isValid()) return 0;
-    return m_devices.count();
+void BluetoothModel::addDevice(const QString &mac, const QString &name) {
+    if(mac.isEmpty() || name.isEmpty()) return;
+
+    // Ép kiểu m_devices.size() về int để Qt 6 không báo lỗi
+    int rowIndex = static_cast<int>(m_devices.size());
+
+    beginInsertRows(QModelIndex(), rowIndex, rowIndex);
+    m_devices.append({mac, name});
+    endInsertRows();
 }
 
-QVariant BluetoothModel::data(const QModelIndex &index, int role) const
-{
-    if (!index.isValid() || index.row() >= m_devices.count()) return QVariant();
+int BluetoothModel::rowCount(const QModelIndex &parent) const {
+    Q_UNUSED(parent);
+    // Tương tự, ép kiểu trả về int cho hàm rowCount
+    return static_cast<int>(m_devices.size());
+}
 
-    const DeviceData &device = m_devices[index.row()];
-    if (role == MacRole) return device.macID;
-    else if (role == NameRole) return device.nameDevice;
-
+QVariant BluetoothModel::data(const QModelIndex &index, int role) const {
+    if (index.row() < 0 || index.row() >= m_devices.size()) return QVariant();
+    const BluetoothDevice &device = m_devices[index.row()];
+    if (role == MacRole) return device.mac;
+    else if (role == NameRole) return device.name;
     return QVariant();
 }
 
-QHash<int, QByteArray> BluetoothModel::roleNames() const
-{
+QHash<int, QByteArray> BluetoothModel::roleNames() const {
     QHash<int, QByteArray> roles;
     roles[MacRole] = "macAddress";
     roles[NameRole] = "deviceName";
     return roles;
-}
-
-void BluetoothModel::addDevice(const QString &mac, const QString &name)
-{
-    if (mac.trimmed().isEmpty() || name.trimmed().isEmpty()) {
-        return;
-    }
-
-    int newRow = m_devices.count();
-
-    beginInsertRows(QModelIndex(), newRow, newRow);
-    m_devices.append({mac, name});
-    endInsertRows();
 }

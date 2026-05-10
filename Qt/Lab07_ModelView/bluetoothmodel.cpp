@@ -5,7 +5,6 @@ BluetoothModel::BluetoothModel(QObject *parent) : QAbstractListModel(parent) {}
 void BluetoothModel::addDevice(const QString &mac, const QString &name) {
     if(mac.isEmpty() || name.isEmpty()) return;
 
-    // Ép kiểu m_devices.size() về int để Qt 6 không báo lỗi
     int rowIndex = static_cast<int>(m_devices.size());
 
     beginInsertRows(QModelIndex(), rowIndex, rowIndex);
@@ -15,7 +14,6 @@ void BluetoothModel::addDevice(const QString &mac, const QString &name) {
 
 int BluetoothModel::rowCount(const QModelIndex &parent) const {
     Q_UNUSED(parent);
-    // Tương tự, ép kiểu trả về int cho hàm rowCount
     return static_cast<int>(m_devices.size());
 }
 

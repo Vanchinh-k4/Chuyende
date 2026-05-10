@@ -17,7 +17,7 @@ CXX           = g++
 DEFINES       = -DQT_DEPRECATED_WARNINGS -DQT_QML_DEBUG -DQT_QUICK_LIB -DQT_OPENGL_LIB -DQT_GUI_LIB -DQT_QMLMETA_LIB -DQT_QMLMODELS_LIB -DQT_QMLWORKERSCRIPT_LIB -DQT_QML_LIB -DQT_QMLINTEGRATION_LIB -DQT_NETWORK_LIB -DQT_SERIALPORT_LIB -DQT_CORE_LIB
 CFLAGS        = -pipe -g -Wall -Wextra -fPIC -D_REENTRANT $(DEFINES)
 CXXFLAGS      = -pipe -g -Wall -Wextra -fPIC -D_REENTRANT $(DEFINES)
-INCPATH       = -I../../../Lab07_ModelView -I. -I../../../Qt/6.8.3/gcc_64/include -I../../../Qt/6.8.3/gcc_64/include/QtQuick -I../../../Qt/6.8.3/gcc_64/include/QtOpenGL -I../../../Qt/6.8.3/gcc_64/include/QtGui -I../../../Qt/6.8.3/gcc_64/include/QtQmlMeta -I../../../Qt/6.8.3/gcc_64/include/QtQmlModels -I../../../Qt/6.8.3/gcc_64/include/QtQmlWorkerScript -I../../../Qt/6.8.3/gcc_64/include/QtQml -I../../../Qt/6.8.3/gcc_64/include/QtQmlIntegration -I../../../Qt/6.8.3/gcc_64/include/QtNetwork -I../../../Qt/6.8.3/gcc_64/include/QtSerialPort -I../../../Qt/6.8.3/gcc_64/include/QtCore -I. -I../../../Qt/6.8.3/gcc_64/mkspecs/linux-g++
+INCPATH       = -I../../../Lab07_ModelView -I. -I/home/thinhvv/Qt/6.8.3/gcc_64/include -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQuick -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtOpenGL -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlMeta -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlModels -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlWorkerScript -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlIntegration -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtNetwork -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtSerialPort -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore -I. -I/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/linux-g++
 QMAKE         = /home/thinhvv/Qt/6.8.3/gcc_64/bin/qmake
 DEL_FILE      = rm -f
 CHK_DIR_EXISTS= test -d
@@ -37,7 +37,7 @@ MOVE          = mv -f
 TAR           = tar -cf
 COMPRESS      = gzip -9f
 DISTNAME      = Lab07_ModelView1.0.0
-DISTDIR = /home/thinhvv/Lab07_ModelView/build/Desktop_Qt_6_8_3-Debug/.tmp/Lab07_ModelView1.0.0
+DISTDIR = /home/thinhvv/WorkSpace/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/build/Desktop_Qt_6_8_3-Debug/.tmp/Lab07_ModelView1.0.0
 LINK          = g++
 LFLAGS        = -Wl,-rpath,/home/thinhvv/Qt/6.8.3/gcc_64/lib -Wl,-rpath-link,/home/thinhvv/Qt/6.8.3/gcc_64/lib
 LIBS          = $(SUBLIBS) /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Quick.so /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6OpenGL.so /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Gui.so /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6QmlMeta.so /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6QmlModels.so /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6QmlWorkerScript.so /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Qml.so /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Network.so /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6SerialPort.so -pthread /home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Core.so -lpthread -lGL   
@@ -59,360 +59,360 @@ OBJECTS       = main.o \
 		bluetoothmodel.o \
 		qrc_qml.o \
 		moc_bluetoothmodel.o
-DIST          = /Qt/6.8.3/gcc_64/mkspecs/features/spec_pre.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/common/unix.conf \
-		/Qt/6.8.3/gcc_64/mkspecs/common/linux.conf \
-		/Qt/6.8.3/gcc_64/mkspecs/common/sanitize.conf \
-		/Qt/6.8.3/gcc_64/mkspecs/common/gcc-base.conf \
-		/Qt/6.8.3/gcc_64/mkspecs/common/gcc-base-unix.conf \
-		/Qt/6.8.3/gcc_64/mkspecs/common/g++-base.conf \
-		/Qt/6.8.3/gcc_64/mkspecs/common/g++-unix.conf \
-		/Qt/6.8.3/gcc_64/mkspecs/qconfig.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libjpeg.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libpng.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_openxr_loader.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bodymovin_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designercomponents_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_devicediscovery_support_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_gbm_support_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_support_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfsdeviceintegration_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_example_icons_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_fb_support_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_harfbuzz_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_input_support_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jpeg_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jsonrpc_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_kms_support_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_languageserver_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_linguist.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediaquick_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_packetprotocol_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_png_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatch_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldebug_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldom_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlls_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dglslparser_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickeffects_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickparticles_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickshapes_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testinternals_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_tools_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uiplugin.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_client_hw_integration_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_compositor_hw_integration_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandglobal_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wl_shell_integration_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xcb_qpa_lib_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml_private.pri \
-		/Qt/6.8.3/gcc_64/mkspecs/features/qt_functions.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/qt_config.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/linux-g++/qmake.conf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/spec_post.prf \
+DIST          = /home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/spec_pre.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/unix.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/linux.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/sanitize.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/gcc-base.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/gcc-base-unix.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/g++-base.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/g++-unix.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/qconfig.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libjpeg.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libpng.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_openxr_loader.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bodymovin_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designercomponents_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_devicediscovery_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_gbm_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfsdeviceintegration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_example_icons_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_fb_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_harfbuzz_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_input_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jpeg_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jsonrpc_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_kms_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_languageserver_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_linguist.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediaquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_packetprotocol_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_png_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatch_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldebug_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldom_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlls_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dglslparser_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickeffects_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickparticles_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickshapes_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testinternals_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_tools_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uiplugin.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_client_hw_integration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_compositor_hw_integration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandglobal_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wl_shell_integration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xcb_qpa_lib_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qt_functions.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qt_config.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/linux-g++/qmake.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/spec_post.prf \
 		../../.qmake.stash \
-		/Qt/6.8.3/gcc_64/mkspecs/features/exclusive_builds.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/toolchain.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/default_pre.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/resolve_config.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/default_post.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/qml_debug.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/warn_on.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/permissions.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/qt.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/resources_functions.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/resources.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/moc.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/unix/opengl.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/unix/thread.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/qmake_use.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/file_copies.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/testcase_targets.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/exceptions.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/yacc.prf \
-		/Qt/6.8.3/gcc_64/mkspecs/features/lex.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/exclusive_builds.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/toolchain.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/default_pre.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/resolve_config.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/default_post.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qml_debug.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/warn_on.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/permissions.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qt.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/resources_functions.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/resources.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/moc.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/unix/opengl.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/unix/thread.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qmake_use.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/file_copies.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/testcase_targets.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/exceptions.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/yacc.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/lex.prf \
 		../../../../Lab07_ModelView.pro ../../bluetoothmodel.h ../../main.cpp \
 		../../bluetoothmodel.cpp
 QMAKE_TARGET  = Lab07_ModelView
@@ -426,739 +426,739 @@ first: all
 Lab07_ModelView:  $(OBJECTS)  
 	$(LINK) $(LFLAGS) -o $(TARGET)  $(OBJECTS) $(OBJCOMP) $(LIBS)
 
-Makefile: ../../Lab07_ModelView.pro ../../../Qt/6.8.3/gcc_64/mkspecs/features/spec_pre.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/common/unix.conf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/common/linux.conf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/common/sanitize.conf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/common/gcc-base.conf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/common/gcc-base-unix.conf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/common/g++-base.conf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/common/g++-unix.conf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/qconfig.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libjpeg.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libpng.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_openxr_loader.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bodymovin_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designercomponents_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_devicediscovery_support_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_gbm_support_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_support_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfsdeviceintegration_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_example_icons_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_fb_support_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_harfbuzz_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_input_support_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jpeg_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jsonrpc_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_kms_support_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_languageserver_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_linguist.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediaquick_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_packetprotocol_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_png_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatch_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldebug_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldom_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlls_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dglslparser_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickeffects_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickparticles_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickshapes_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testinternals_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_tools_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uiplugin.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_client_hw_integration_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_compositor_hw_integration_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandglobal_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wl_shell_integration_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xcb_qpa_lib_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml_private.pri \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/qt_functions.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/qt_config.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/linux-g++/qmake.conf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/spec_post.prf \
+Makefile: ../../Lab07_ModelView.pro /home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/linux-g++/qmake.conf /home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/spec_pre.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/unix.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/linux.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/sanitize.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/gcc-base.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/gcc-base-unix.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/g++-base.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/g++-unix.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/qconfig.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libjpeg.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libpng.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_openxr_loader.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bodymovin_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designercomponents_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_devicediscovery_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_gbm_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfsdeviceintegration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_example_icons_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_fb_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_harfbuzz_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_input_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jpeg_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jsonrpc_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_kms_support_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_languageserver_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_linguist.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediaquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_packetprotocol_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_png_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatch_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldebug_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldom_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlls_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dglslparser_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickeffects_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickparticles_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickshapes_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testinternals_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_tools_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uiplugin.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_client_hw_integration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_compositor_hw_integration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandglobal_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wl_shell_integration_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xcb_qpa_lib_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml_private.pri \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qt_functions.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qt_config.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/linux-g++/qmake.conf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/spec_post.prf \
 		.qmake.stash \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/exclusive_builds.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/toolchain.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/default_pre.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/resolve_config.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/default_post.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/qml_debug.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/warn_on.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/permissions.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/qt.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/resources_functions.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/resources.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/moc.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/unix/opengl.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/unix/thread.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/qmake_use.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/file_copies.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/testcase_targets.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/exceptions.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/yacc.prf \
-		../../../Qt/6.8.3/gcc_64/mkspecs/features/lex.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/exclusive_builds.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/toolchain.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/default_pre.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/resolve_config.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/default_post.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qml_debug.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/warn_on.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/permissions.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qt.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/resources_functions.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/resources.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/moc.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/unix/opengl.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/unix/thread.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qmake_use.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/file_copies.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/testcase_targets.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/exceptions.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/yacc.prf \
+		/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/lex.prf \
 		../../Lab07_ModelView.pro \
 		../../qml.qrc \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6Quick.prl \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6OpenGL.prl \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6Gui.prl \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6QmlMeta.prl \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6QmlModels.prl \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6QmlWorkerScript.prl \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6Qml.prl \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6Network.prl \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6SerialPort.prl \
-		../../../Qt/6.8.3/gcc_64/lib/libQt6Core.prl
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Quick.prl \
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6OpenGL.prl \
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Gui.prl \
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6QmlMeta.prl \
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6QmlModels.prl \
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6QmlWorkerScript.prl \
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Qml.prl \
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Network.prl \
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6SerialPort.prl \
+		/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Core.prl
 	$(QMAKE) -o Makefile ../../Lab07_ModelView.pro -spec linux-g++ CONFIG+=debug CONFIG+=qml_debug
-../../../Qt/6.8.3/gcc_64/mkspecs/features/spec_pre.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/common/unix.conf:
-../../../Qt/6.8.3/gcc_64/mkspecs/common/linux.conf:
-../../../Qt/6.8.3/gcc_64/mkspecs/common/sanitize.conf:
-../../../Qt/6.8.3/gcc_64/mkspecs/common/gcc-base.conf:
-../../../Qt/6.8.3/gcc_64/mkspecs/common/gcc-base-unix.conf:
-../../../Qt/6.8.3/gcc_64/mkspecs/common/g++-base.conf:
-../../../Qt/6.8.3/gcc_64/mkspecs/common/g++-unix.conf:
-../../../Qt/6.8.3/gcc_64/mkspecs/qconfig.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libjpeg.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libpng.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_openxr_loader.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bodymovin_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designercomponents_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_devicediscovery_support_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_gbm_support_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_support_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfsdeviceintegration_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_example_icons_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_fb_support_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_harfbuzz_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_input_support_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jpeg_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jsonrpc_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_kms_support_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_languageserver_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_linguist.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediaquick_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_packetprotocol_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_png_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatch_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldebug_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldom_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlls_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dglslparser_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickeffects_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickparticles_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickshapes_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testinternals_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_tools_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uiplugin.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_client_hw_integration_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_compositor_hw_integration_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandglobal_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wl_shell_integration_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xcb_qpa_lib_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml_private.pri:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/qt_functions.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/qt_config.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/linux-g++/qmake.conf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/spec_post.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/spec_pre.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/unix.conf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/linux.conf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/sanitize.conf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/gcc-base.conf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/gcc-base-unix.conf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/g++-base.conf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/common/g++-unix.conf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/qconfig.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libjpeg.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_libpng.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_ext_openxr_loader.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3danimation_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dcore_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dextras_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dinput_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dlogic_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquick_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickanimation_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickextras_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickinput_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickrender_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene2d_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3dquickscene3d_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_3drender_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bluetooth_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_bodymovin_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_charts_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_chartsqml_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_concurrent_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core5compat_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_core_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualization_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_datavisualizationqml_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_dbus_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designer_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_designercomponents_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_devicediscovery_support_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_gbm_support_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfs_kms_support_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_eglfsdeviceintegration_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_example_icons_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_examples_asset_downloader_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_fb_support_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_ffmpegmediapluginimpl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphs_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_graphswidgets_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpc_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_grpcquick_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_gui_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_harfbuzz_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_help_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_httpserver_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_input_support_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jpeg_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_jsonrpc_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_kms_support_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsanimation_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsfolderlistmodel_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsplatform_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labsqmlmodels_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssettings_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labssharedimage_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_labswavefrontmesh_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_languageserver_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_linguist.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_location_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimedia_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediaquick_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediatestlibprivate_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_multimediawidgets_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_network_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_networkauth_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_nfc_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_opengl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_openglwidgets_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_packetprotocol_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_png_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioning_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_positioningquick_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_printsupport_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobuf_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtcoretypes_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufqtguitypes_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufquick_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_protobufwellknowntypes_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatch_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchconversions_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qdoccatchgenerators_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qml_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlassetdownloader_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcompiler_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlcore_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldebug_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmldom_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlintegration_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmllocalstorage_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlls_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmeta_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlmodels_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlnetwork_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltest_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltoolingsettings_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmltyperegistrar_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlworkerscript_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_qmlxmllistmodel_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3d_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetimport_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dassetutils_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3deffects_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dglslparser_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpers_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dhelpersimpl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3diblbaker_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticleeffects_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dparticles_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysics_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dphysicshelpers_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3druntimerender_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dspatialaudio_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dutils_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick3dxr_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quick_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basic_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2basicstyleimpl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fluentwinui3styleimpl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusion_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2fusionstyleimpl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imagine_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2imaginestyleimpl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2impl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2material_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2materialstyleimpl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universal_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrols2universalstyleimpl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickcontrolstestutilsprivate_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2quickimpl_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickdialogs2utils_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickeffects_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicklayouts_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickparticles_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickshapes_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktemplates2_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktestutilsprivate_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimeline_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quicktimelineblendtrees_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimage_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickvectorimagegenerator_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_quickwidgets_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjects_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_remoteobjectsqml_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_repparser_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxml_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_scxmlqml_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensors_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sensorsquick_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialbus_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_serialport_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_shadertools_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_spatialaudio_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_sql_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachine_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_statemachineqml_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svg_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_svgwidgets_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testinternals_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_testlib_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_texttospeech_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_tools_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uiplugin.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_uitools_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboard_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_virtualkeyboardsettings_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_client_hw_integration_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wayland_egl_compositor_hw_integration_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandclient_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositor_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositoriviapplication_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorpresentationtime_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorwlshell_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandcompositorxdgshell_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_waylandglobal_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannel_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webchannelquick_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_websockets_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webview_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_webviewquick_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_widgets_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_wl_shell_integration_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xcb_qpa_lib_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/modules/qt_lib_xml_private.pri:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qt_functions.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qt_config.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/linux-g++/qmake.conf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/spec_post.prf:
 .qmake.stash:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/exclusive_builds.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/toolchain.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/default_pre.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/resolve_config.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/default_post.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/qml_debug.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/warn_on.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/permissions.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/qt.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/resources_functions.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/resources.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/moc.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/unix/opengl.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/unix/thread.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/qmake_use.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/file_copies.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/testcase_targets.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/exceptions.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/yacc.prf:
-../../../Qt/6.8.3/gcc_64/mkspecs/features/lex.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/exclusive_builds.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/toolchain.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/default_pre.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/resolve_config.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/default_post.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qml_debug.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/warn_on.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/permissions.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qt.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/resources_functions.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/resources.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/moc.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/unix/opengl.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/unix/thread.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/qmake_use.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/file_copies.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/testcase_targets.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/exceptions.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/yacc.prf:
+/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/lex.prf:
 ../../Lab07_ModelView.pro:
 ../../qml.qrc:
-../../../Qt/6.8.3/gcc_64/lib/libQt6Quick.prl:
-../../../Qt/6.8.3/gcc_64/lib/libQt6OpenGL.prl:
-../../../Qt/6.8.3/gcc_64/lib/libQt6Gui.prl:
-../../../Qt/6.8.3/gcc_64/lib/libQt6QmlMeta.prl:
-../../../Qt/6.8.3/gcc_64/lib/libQt6QmlModels.prl:
-../../../Qt/6.8.3/gcc_64/lib/libQt6QmlWorkerScript.prl:
-../../../Qt/6.8.3/gcc_64/lib/libQt6Qml.prl:
-../../../Qt/6.8.3/gcc_64/lib/libQt6Network.prl:
-../../../Qt/6.8.3/gcc_64/lib/libQt6SerialPort.prl:
-../../../Qt/6.8.3/gcc_64/lib/libQt6Core.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Quick.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6OpenGL.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Gui.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6QmlMeta.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6QmlModels.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6QmlWorkerScript.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Qml.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Network.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6SerialPort.prl:
+/home/thinhvv/Qt/6.8.3/gcc_64/lib/libQt6Core.prl:
 qmake: FORCE
 	@$(QMAKE) -o Makefile ../../Lab07_ModelView.pro -spec linux-g++ CONFIG+=debug CONFIG+=qml_debug
 
@@ -1174,7 +1174,7 @@ distdir: FORCE
 	@test -d $(DISTDIR) || mkdir -p $(DISTDIR)
 	$(COPY_FILE) --parents $(DIST) $(DISTDIR)/
 	$(COPY_FILE) --parents ../../qml.qrc $(DISTDIR)/
-	$(COPY_FILE) --parents ../../../Qt/6.8.3/gcc_64/mkspecs/features/data/dummy.cpp $(DISTDIR)/
+	$(COPY_FILE) --parents /home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/data/dummy.cpp $(DISTDIR)/
 	$(COPY_FILE) --parents ../../bluetoothmodel.h $(DISTDIR)/
 	$(COPY_FILE) --parents ../../main.cpp ../../bluetoothmodel.cpp $(DISTDIR)/
 
@@ -1204,7 +1204,7 @@ compiler_rcc_make_all: qrc_qml.cpp
 compiler_rcc_clean:
 	-$(DEL_FILE) qrc_qml.cpp
 qrc_qml.cpp: ../../qml.qrc \
-		../../../Qt/6.8.3/gcc_64/libexec/rcc \
+		/home/thinhvv/Qt/6.8.3/gcc_64/libexec/rcc \
 		../../main.qml \
 		../../Data_Lab07/Img/top_light.png \
 		../../Data_Lab07/Img/darkBg.png \
@@ -1220,134 +1220,134 @@ qrc_qml.cpp: ../../qml.qrc \
 compiler_moc_predefs_make_all: moc_predefs.h
 compiler_moc_predefs_clean:
 	-$(DEL_FILE) moc_predefs.h
-moc_predefs.h: ../../../Qt/6.8.3/gcc_64/mkspecs/features/data/dummy.cpp
-	g++ -pipe -g -Wall -Wextra -fPIC -dM -E -o moc_predefs.h ../../../Qt/6.8.3/gcc_64/mkspecs/features/data/dummy.cpp
+moc_predefs.h: /home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/data/dummy.cpp
+	g++ -pipe -g -Wall -Wextra -fPIC -dM -E -o moc_predefs.h /home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/features/data/dummy.cpp
 
 compiler_moc_header_make_all: moc_bluetoothmodel.cpp
 compiler_moc_header_clean:
 	-$(DEL_FILE) moc_bluetoothmodel.cpp
 moc_bluetoothmodel.cpp: ../../bluetoothmodel.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/QAbstractListModel \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qabstractitemmodel.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcompare.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qglobal.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtversionchecks.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtconfiginclude.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qconfig.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtcore-config.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtconfigmacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtcoreexports.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcompilerdetection.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qprocessordetection.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsystemdetection.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qassert.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtnoop.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtypes.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtversion.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtypeinfo.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontainerfwd.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsysinfo.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlogging.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qflags.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcompare_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qatomic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbasicatomic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qatomic_cxx11.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qgenericatomic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qyieldcpu.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qconstructormacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdarwinhelpers.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qexceptionhandling.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qforeach.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qttypetraits.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfunctionpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qglobalstatic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmalloc.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qminmax.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qnumeric.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qoverload.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qswap.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtresource.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qttranslation.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qversiontagging.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcomparehelpers.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20type_traits.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qhash.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qalgorithms.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontainertools_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qxptype_traits.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qhashfunctions.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstring.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qchar.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearray.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qrefcount.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qnamespace.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtmetamacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qarraydata.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qpair.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qarraydatapointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qarraydataops.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20functional.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20memory.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearrayview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringfwd.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringliteral.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringalgorithms.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlatin1stringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qanystringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qutf8stringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringtokenizer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringbuilder.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringconverter.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringconverter_base.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qiterator.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearraylist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringlist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringmatcher.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobject.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfunctionaltools_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcoreevent.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qscopedpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmetatype.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdatastream.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qiodevicebase.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfloat16.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmath.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qiterable.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmetacontainer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontainerinfo.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtaggedpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qscopeguard.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobject_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbindingstorage.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qvariant.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdebug.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtextstream.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontiguouscache.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qshareddata.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmap.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qshareddata_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qset.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qvarlengtharray.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q23utility.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20utility.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/QVector \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qvector.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/QAbstractListModel \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcompare.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qglobal.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtversionchecks.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtconfiginclude.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qconfig.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtcore-config.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtconfigmacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtcoreexports.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcompilerdetection.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qprocessordetection.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsystemdetection.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qassert.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtnoop.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtypes.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtversion.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtypeinfo.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontainerfwd.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsysinfo.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlogging.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qflags.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcompare_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qatomic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbasicatomic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qgenericatomic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qyieldcpu.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qconstructormacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qexceptionhandling.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qforeach.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qttypetraits.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfunctionpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qglobalstatic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmalloc.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qminmax.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qnumeric.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qoverload.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qswap.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtresource.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qttranslation.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qversiontagging.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcomparehelpers.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20type_traits.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qhash.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qalgorithms.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qxptype_traits.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qhashfunctions.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstring.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qchar.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearray.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qrefcount.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qnamespace.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtmetamacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qarraydata.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qpair.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qarraydatapointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qarraydataops.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20functional.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20memory.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearrayview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringfwd.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringliteral.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringalgorithms.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlatin1stringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qanystringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qutf8stringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringtokenizer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringbuilder.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringconverter.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringconverter_base.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qiterator.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearraylist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringlist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringmatcher.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobject.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfunctionaltools_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcoreevent.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qscopedpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmetatype.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdatastream.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qiodevicebase.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfloat16.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmath.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qiterable.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmetacontainer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontainerinfo.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtaggedpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qscopeguard.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobject_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbindingstorage.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qvariant.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdebug.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtextstream.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontiguouscache.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qshareddata.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmap.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qshareddata_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qset.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qvarlengtharray.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q23utility.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20utility.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/QVector \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qvector.h \
 		moc_predefs.h \
-		../../../Qt/6.8.3/gcc_64/libexec/moc
-	/home/thinhvv/Qt/6.8.3/gcc_64/libexec/moc $(DEFINES) --include /home/thinhvv/Lab07_ModelView/build/Desktop_Qt_6_8_3-Debug/moc_predefs.h -I/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/linux-g++ -I/home/thinhvv/Lab07_ModelView -I/home/thinhvv/Qt/6.8.3/gcc_64/include -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQuick -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtOpenGL -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlMeta -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlModels -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlWorkerScript -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlIntegration -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtNetwork -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtSerialPort -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore -I. -I/usr/include/c++/11 -I/usr/include/x86_64-linux-gnu/c++/11 -I/usr/include/c++/11/backward -I/usr/lib/gcc/x86_64-linux-gnu/11/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include ../../bluetoothmodel.h -o moc_bluetoothmodel.cpp
+		/home/thinhvv/Qt/6.8.3/gcc_64/libexec/moc
+	/home/thinhvv/Qt/6.8.3/gcc_64/libexec/moc $(DEFINES) --include /home/thinhvv/WorkSpace/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView/build/Desktop_Qt_6_8_3-Debug/moc_predefs.h -I/home/thinhvv/Qt/6.8.3/gcc_64/mkspecs/linux-g++ -I/home/thinhvv/WorkSpace/ChuyenDe4_IR_2025_2026/Qt/Lab07_ModelView -I/home/thinhvv/Qt/6.8.3/gcc_64/include -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQuick -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtOpenGL -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlMeta -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlModels -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlWorkerScript -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlIntegration -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtNetwork -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtSerialPort -I/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore -I. -I/usr/include/c++/11 -I/usr/include/x86_64-linux-gnu/c++/11 -I/usr/include/c++/11/backward -I/usr/lib/gcc/x86_64-linux-gnu/11/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include ../../bluetoothmodel.h -o moc_bluetoothmodel.cpp
 
 compiler_moc_objc_header_make_all:
 compiler_moc_objc_header_clean:
@@ -1363,311 +1363,311 @@ compiler_clean: compiler_rcc_clean compiler_moc_predefs_clean compiler_moc_heade
 
 ####### Compile
 
-main.o: ../../main.cpp ../../../Qt/6.8.3/gcc_64/include/QtGui/QGuiApplication \
-		../../../Qt/6.8.3/gcc_64/include/QtGui/qguiapplication.h \
-		../../../Qt/6.8.3/gcc_64/include/QtGui/qtguiglobal.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qglobal.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtversionchecks.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtconfiginclude.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qconfig.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtcore-config.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtconfigmacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtcoreexports.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcompilerdetection.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qprocessordetection.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsystemdetection.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qassert.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtnoop.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtypes.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtversion.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtypeinfo.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontainerfwd.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsysinfo.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlogging.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qflags.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcompare_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qatomic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbasicatomic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qatomic_cxx11.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qgenericatomic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qyieldcpu.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qconstructormacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdarwinhelpers.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qexceptionhandling.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qforeach.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qttypetraits.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfunctionpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qglobalstatic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmalloc.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qminmax.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qnumeric.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qoverload.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qswap.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtresource.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qttranslation.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qversiontagging.h \
-		../../../Qt/6.8.3/gcc_64/include/QtGui/qtgui-config.h \
-		../../../Qt/6.8.3/gcc_64/include/QtGui/qtguiexports.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcoreapplication.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstring.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qchar.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcompare.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcomparehelpers.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20type_traits.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearray.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qrefcount.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qnamespace.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtmetamacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qarraydata.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qpair.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qarraydatapointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qarraydataops.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontainertools_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qxptype_traits.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20functional.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20memory.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearrayview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringfwd.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringliteral.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringalgorithms.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlatin1stringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qanystringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qutf8stringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringtokenizer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringbuilder.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringconverter.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringconverter_base.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcoreevent.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfunctionaltools_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdeadlinetimer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qelapsedtimer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmetatype.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdatastream.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qscopedpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qiodevicebase.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfloat16.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qhashfunctions.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmath.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qalgorithms.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qiterable.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmetacontainer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontainerinfo.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtaggedpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qscopeguard.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qeventloop.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobject.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qiterator.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearraylist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringlist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringmatcher.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobject_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbindingstorage.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qnativeinterface.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdebug.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtextstream.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontiguouscache.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qshareddata.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmap.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qshareddata_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qset.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qhash.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qvarlengtharray.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcoreapplication_platform.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfuture.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfutureinterface.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmutex.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtsan_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qresultstore.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfuture_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qthreadpool.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qthread.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qrunnable.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qexception.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qpromise.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qvariant.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q23utility.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20utility.h \
-		../../../Qt/6.8.3/gcc_64/include/QtGui/qwindowdefs.h \
-		../../../Qt/6.8.3/gcc_64/include/QtGui/qinputmethod.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlocale.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qpoint.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsize.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmargins.h \
-		../../../Qt/6.8.3/gcc_64/include/QtGui/qguiapplication_platform.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/QQmlApplicationEngine \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmlapplicationengine.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmlengine.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qurl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qjsengine.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtimezone.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdatetime.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcalendar.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qjsvalue.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qtqmlglobal.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qtqml-config.h \
-		../../../Qt/6.8.3/gcc_64/include/QtNetwork/qtnetworkglobal.h \
-		../../../Qt/6.8.3/gcc_64/include/QtNetwork/qtnetwork-config.h \
-		../../../Qt/6.8.3/gcc_64/include/QtNetwork/qtnetworkexports.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qtqmlexports.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qjsmanagedvalue.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qjsprimitivevalue.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qjsnumbercoercion.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmldebug.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqml.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmlprivate.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmllist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmlparserstatus.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmlpropertyvaluesource.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmetaobject.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qversionnumber.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qspan.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20iterator.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtyperevision.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmlregistration.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQmlIntegration/qqmlintegration.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmlerror.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmlabstracturlinterceptor.h \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/QQmlContext \
-		../../../Qt/6.8.3/gcc_64/include/QtQml/qqmlcontext.h \
+main.o: ../../main.cpp /home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui/QGuiApplication \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui/qguiapplication.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui/qtguiglobal.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qglobal.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtversionchecks.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtconfiginclude.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qconfig.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtcore-config.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtconfigmacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtcoreexports.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcompilerdetection.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qprocessordetection.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsystemdetection.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qassert.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtnoop.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtypes.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtversion.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtypeinfo.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontainerfwd.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsysinfo.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlogging.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qflags.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcompare_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qatomic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbasicatomic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qgenericatomic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qyieldcpu.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qconstructormacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qexceptionhandling.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qforeach.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qttypetraits.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfunctionpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qglobalstatic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmalloc.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qminmax.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qnumeric.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qoverload.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qswap.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtresource.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qttranslation.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qversiontagging.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui/qtgui-config.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui/qtguiexports.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcoreapplication.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstring.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qchar.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcompare.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcomparehelpers.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20type_traits.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearray.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qrefcount.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qnamespace.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtmetamacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qarraydata.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qpair.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qarraydatapointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qarraydataops.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qxptype_traits.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20functional.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20memory.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearrayview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringfwd.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringliteral.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringalgorithms.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlatin1stringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qanystringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qutf8stringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringtokenizer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringbuilder.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringconverter.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringconverter_base.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcoreevent.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfunctionaltools_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdeadlinetimer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qelapsedtimer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmetatype.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdatastream.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qscopedpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qiodevicebase.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfloat16.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qhashfunctions.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmath.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qalgorithms.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qiterable.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmetacontainer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontainerinfo.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtaggedpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qscopeguard.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qeventloop.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobject.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qiterator.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearraylist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringlist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringmatcher.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobject_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbindingstorage.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qnativeinterface.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdebug.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtextstream.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontiguouscache.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qshareddata.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmap.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qshareddata_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qset.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qhash.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qvarlengtharray.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcoreapplication_platform.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfuture.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfutureinterface.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmutex.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtsan_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qresultstore.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfuture_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qthreadpool.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qthread.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qrunnable.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qexception.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qpromise.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qvariant.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q23utility.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20utility.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui/qwindowdefs.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui/qinputmethod.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlocale.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qpoint.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsize.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmargins.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtGui/qguiapplication_platform.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/QQmlApplicationEngine \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmlapplicationengine.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmlengine.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qurl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qjsengine.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtimezone.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdatetime.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcalendar.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qjsvalue.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qtqmlglobal.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qtqml-config.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtNetwork/qtnetworkglobal.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtNetwork/qtnetwork-config.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtNetwork/qtnetworkexports.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qtqmlexports.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qjsmanagedvalue.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qjsprimitivevalue.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qjsnumbercoercion.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmldebug.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqml.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmlprivate.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmllist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmlparserstatus.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmlpropertyvaluesource.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmetaobject.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qversionnumber.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qspan.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20iterator.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtyperevision.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmlregistration.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQmlIntegration/qqmlintegration.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmlerror.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmlabstracturlinterceptor.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/QQmlContext \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtQml/qqmlcontext.h \
 		../../bluetoothmodel.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/QAbstractListModel \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qabstractitemmodel.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/QVector \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qvector.h
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/QAbstractListModel \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/QVector \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qvector.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o main.o ../../main.cpp
 
 bluetoothmodel.o: ../../bluetoothmodel.cpp ../../bluetoothmodel.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/QAbstractListModel \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qabstractitemmodel.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcompare.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qglobal.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtversionchecks.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtconfiginclude.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qconfig.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtcore-config.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtconfigmacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtcoreexports.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcompilerdetection.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qprocessordetection.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsystemdetection.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qassert.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtnoop.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtypes.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtversion.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtypeinfo.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontainerfwd.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsysinfo.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlogging.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qflags.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcompare_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qatomic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbasicatomic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qatomic_cxx11.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qgenericatomic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qyieldcpu.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qconstructormacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdarwinhelpers.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qexceptionhandling.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qforeach.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qttypetraits.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfunctionpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qglobalstatic.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmalloc.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qminmax.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qnumeric.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qoverload.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qswap.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtresource.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qttranslation.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qversiontagging.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcomparehelpers.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20type_traits.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qhash.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qalgorithms.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontainertools_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qxptype_traits.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qhashfunctions.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstring.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qchar.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearray.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qrefcount.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qnamespace.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtmetamacros.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qarraydata.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qpair.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qarraydatapointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qarraydataops.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20functional.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20memory.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearrayview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringfwd.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringliteral.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringalgorithms.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlatin1stringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qanystringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qutf8stringview.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringtokenizer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringbuilder.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringconverter.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringconverter_base.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qiterator.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qlist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbytearraylist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringlist.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qstringmatcher.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobject.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfunctionaltools_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcoreevent.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qscopedpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmetatype.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdatastream.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qiodevicebase.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qfloat16.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmath.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qiterable.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmetacontainer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontainerinfo.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtaggedpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qscopeguard.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qobject_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qbindingstorage.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qvariant.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qdebug.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qtextstream.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qcontiguouscache.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qshareddata.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qmap.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qshareddata_impl.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qset.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qvarlengtharray.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q23utility.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/q20utility.h \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/QVector \
-		../../../Qt/6.8.3/gcc_64/include/QtCore/qvector.h
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/QAbstractListModel \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qabstractitemmodel.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcompare.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qglobal.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtversionchecks.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtconfiginclude.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qconfig.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtcore-config.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtconfigmacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtcoreexports.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcompilerdetection.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qprocessordetection.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsystemdetection.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtclasshelpermacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtpreprocessorsupport.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qassert.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtnoop.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtypes.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtversion.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtypeinfo.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontainerfwd.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsysinfo.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlogging.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qflags.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcompare_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qatomic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbasicatomic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qatomic_cxx11.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qgenericatomic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qyieldcpu.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qconstructormacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdarwinhelpers.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qexceptionhandling.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qforeach.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qttypetraits.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfunctionpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qglobalstatic.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmalloc.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qminmax.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qnumeric.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qoverload.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qswap.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtenvironmentvariables.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtresource.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qttranslation.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qversiontagging.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcomparehelpers.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20type_traits.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qhash.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qalgorithms.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontainertools_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qxptype_traits.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qhashfunctions.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstring.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qchar.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearray.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qrefcount.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qnamespace.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtmetamacros.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qarraydata.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qpair.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qarraydatapointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qarraydataops.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20functional.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20memory.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearrayalgorithms.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearrayview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringfwd.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringliteral.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringalgorithms.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlatin1stringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qanystringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qutf8stringview.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringtokenizer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringbuilder.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringconverter.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringconverter_base.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qiterator.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qlist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbytearraylist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringlist.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qstringmatcher.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobject.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobjectdefs_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfunctionaltools_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcoreevent.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qscopedpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmetatype.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdatastream.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qiodevicebase.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qfloat16.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmath.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qiterable.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmetacontainer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontainerinfo.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtaggedpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qscopeguard.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qobject_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qbindingstorage.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qvariant.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qdebug.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qtextstream.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qcontiguouscache.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qshareddata.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qsharedpointer_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qmap.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qshareddata_impl.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qset.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qvarlengtharray.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q23utility.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/q20utility.h \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/QVector \
+		/home/thinhvv/Qt/6.8.3/gcc_64/include/QtCore/qvector.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o bluetoothmodel.o ../../bluetoothmodel.cpp
 
 qrc_qml.o: qrc_qml.cpp 

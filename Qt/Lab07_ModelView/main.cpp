@@ -1,7 +1,7 @@
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
-#include <QQmlContext> // Thư viện bắt buộc để truyền C++ sang QML
-#include "bluetoothmodel.h" // Nhúng class Model của bạn vào
+#include <QQmlContext>
+#include "bluetoothmodel.h"
 
 int main(int argc, char *argv[])
 {
@@ -10,16 +10,13 @@ int main(int argc, char *argv[])
 #endif
     QGuiApplication app(argc, argv);
 
-    // 1. Khởi tạo model C++
     BluetoothModel myModel;
 
     QQmlApplicationEngine engine;
 
-    // 2. "Bơm" model này sang QML và đặt tên cho nó là "myBTModel"
-    // Phải làm BƯỚC NÀY TRƯỚC KHI load file main.qml
+
     engine.rootContext()->setContextProperty("myBTModel", &myModel);
 
-    // 3. Load giao diện QML
     const QUrl url(QStringLiteral("qrc:/main.qml"));
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreated,
                      &app, [url](QObject *obj, const QUrl &objUrl) {

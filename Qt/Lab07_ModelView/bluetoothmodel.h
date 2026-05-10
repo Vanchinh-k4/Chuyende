@@ -20,7 +20,6 @@ public:
 
     BluetoothModel(QObject *parent = nullptr);
 
-    // Hàm để QML gọi thêm dữ liệu
     Q_INVOKABLE void addDevice(const QString &mac, const QString &name);
 
     int rowCount(const QModelIndex &parent = QModelIndex()) const override;
@@ -33,4 +32,4 @@ private:
     QVector<BluetoothDevice> m_devices;
 };
 
-#endif // BLUETOOTHMODEL_H
+#endif

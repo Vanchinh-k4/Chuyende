@@ -1,21 +1,19 @@
 import QtQuick 2.15
 import QtQuick.Window 2.15
-import "Data_Lab07/Common" // Sửa lại dòng này
+import "Data_Lab07/Common"
 
 Window {
-    width: 1280   // Kích thước tổng thể của Window [cite: 242]
-    height: 800   // Kích thước tổng thể của Window [cite: 216]
+    width: 1280
+    height: 800
     visible: true
     title: qsTr("Lab 07 - Model View")
 
     Image {
         id: bgApp
         anchors.fill: parent
-        // toggleBtn.statusBtn = true -> light, false -> dark [cite: 213]
         source: toggleBtn.statusBtn ? "qrc:/Data_Lab07/Img/lightBg.png" : "qrc:/Data_Lab07/Img/darkBg.png"
     }
 
-    // 2. Ảnh Top Bar [cite: 207, 208]
     Image {
         id: topBar
         width: parent.width
@@ -34,7 +32,6 @@ Window {
         source: toggleBtn.statusBtn ? "qrc:/Data_Lab07/Img/iconBltBlack.png" : "qrc:/Data_Lab07/Img/iconBltWhite.png"
     }
 
-    // 4. Khu vực chọn Theme (cách mép trên 80px) [cite: 225]
     Row {
         id: themeRow
         anchors.top: parent.top
@@ -52,7 +49,6 @@ Window {
         QToggleButton {
             id: toggleBtn
             colorButton: "orange" [cite, 213]
-            // Thuộc tính statusBtn đã được định nghĩa sẵn trong QToggleButton.qml [cite: 251]
         }
 
         Text {
@@ -63,7 +59,6 @@ Window {
         }
     }
 
-    // 5. Khu vực nhập liệu (Cách hàng Theme 50px)
     Row {
         id: inputRow
         anchors.top: themeRow.bottom
@@ -79,7 +74,6 @@ Window {
             anchors.verticalCenter: parent.verticalCenter
         }
 
-        // TextBox nhập MAC (400x50) [cite: 217]
         QTextBox {
             id: txtMac
             widthBox: 400
@@ -96,7 +90,6 @@ Window {
             anchors.verticalCenter: parent.verticalCenter
         }
 
-        // TextBox nhập Name (400x50) [cite: 217]
         QTextBox {
             id: txtName
             widthBox: 400
@@ -105,7 +98,6 @@ Window {
             colorBox: "orange"
         }
 
-        // Nút ADD (60x50)
         Rectangle {
             width: 60
             height: 50

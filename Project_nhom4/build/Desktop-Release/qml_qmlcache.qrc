@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<RCC>
+    <qresource prefix="/">
+        <file alias="main.qml">../../main.qml</file>
+        <file alias="Common/CircularGauge.qml">../../Common/CircularGauge.qml</file>
+        <file alias="Common/QIndicator.qml">../../Common/QIndicator.qml</file>
+        <file alias="Common/Speedometer.qml">../../Common/Speedometer.qml</file>
+        <file alias="Common/Tachometer.qml">../../Common/Tachometer.qml</file>
+        <file alias="Common/IndicatorItem.qml">../../Common/IndicatorItem.qml</file>
+        <file alias="Common/DashboardScreen.qml">../../Common/DashboardScreen.qml</file>
+        <file alias="Common/TextInputScreen.qml">../../Common/TextInputScreen.qml</file>
+        <file alias="Common/VirtualKeyboard.qml">../../Common/VirtualKeyboard.qml</file>
+        <file alias="Img/Indicators/xinhan/A16L_Left_turn_signal.svg">../../Img/Indicators/xinhan/A16L_Left_turn_signal.svg</file>
+        <file alias="Img/Indicators/xinhan/A16R_Right_turn_signal.svg">../../Img/Indicators/xinhan/A16R_Right_turn_signal.svg</file>
+        <file alias="Img/Indicators/CosPha/A01_High_Beam_Indicator.svg">../../Img/Indicators/CosPha/A01_High_Beam_Indicator.svg</file>
+        <file alias="Img/Indicators/CosPha/A02_Low_Beam_Indicator.svg">../../Img/Indicators/CosPha/A02_Low_Beam_Indicator.svg</file>
+        <file alias="Img/Indicators/ABS/Antilock_Braking_System_black.svg">../../Img/Indicators/ABS/Antilock_Braking_System_black.svg</file>
+    </qresource>
+</RCC>

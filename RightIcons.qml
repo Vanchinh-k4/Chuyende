@@ -3,14 +3,27 @@ import QtQuick 2.15
 Item {
     width: 120
     height: 440
-    Image {
-        source: "qrc:/icons-right/right-two.svg"
-        width: 30; height: 30; fillMode: Image.PreserveAspectFit
-        anchors.right: parent.right
-        anchors.rightMargin: 330
-        anchors.top: parent.top
 
-    }
+    Timer {
+            id: rightBlinkTimer
+            interval: 500 // Tốc độ nháy 0.5s
+            running: myController.turnRight
+            repeat: true
+            property bool flash: false
+            onTriggered: flash = !flash
+            onRunningChanged: if (!running) flash = false
+        }
+
+    Image {
+            source: (myController.turnRight && rightBlinkTimer.flash)
+                    ? "qrc:/icons-right-checked/right-two.svg"
+                    : "qrc:/icons-right/right-two.svg"
+
+            width: 30; height: 30; fillMode: Image.PreserveAspectFit
+            anchors.right: parent.right
+            anchors.rightMargin: 330
+            anchors.top: parent.top
+        }
     Image {
         source: "qrc:/icons-right/seatbelt.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
@@ -37,18 +50,16 @@ Item {
         anchors.top: parent.top
         anchors.topMargin: 60
     }
-
-
-    // Icon 4 - Giảm tiếp 20px
     Image {
-        source: "qrc:/icons-right/light-high.svg"
+        source: myController.hiBeam
+                        ? "qrc:/icons-right-checked/light-high.svg"
+                        : "qrc:/icons-right/light-high.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
         anchors.right: parent.right
         anchors.rightMargin: 170
         anchors.top: parent.top
         anchors.topMargin: 80
     }
-    // Icon 3 (Giữa) - Giảm tiếp 20px
     Image {
         source: "qrc:/icons-right/light-fog.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit

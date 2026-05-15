@@ -1,6 +1,6 @@
 <RCC>
     <qresource prefix="/">
-        <file>Main.qml</file>
+    <file>Main.qml</file>
         <file>BottomBar.qml</file>
         <file>LeftClock.qml</file>
         <file>RightClock.qml</file>
@@ -8,6 +8,9 @@
         <file>RightIcons.qml</file>
         <file>Road.qml</file>
         <file>SideGauge.qml</file>
+        <file>QButton.qml</file>
+        <file>QIndicator.qml</file>
+        <file>QSlider.qml</file>
         <file>TopBar.qml</file>
         <file alias="Panel.png">Data_Lab05/Qt/img_Lab05/Panel.png</file>
         <file alias="Speedometer.png">Data_Lab05/Qt/img_Lab05/Speedometer.png</file>

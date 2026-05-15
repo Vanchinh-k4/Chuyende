@@ -8,18 +8,12 @@ Item {
         fillMode: Image.PreserveAspectFit
     }
 
-       Rectangle {
-        id: needle
-        width: 4
-        height: parent.height * 0.35
-        color: "red"
+    QIndicator {
+            id: speedNeedle
+            anchors.horizontalCenter: parent.horizontalCenter
+            anchors.bottom: parent.verticalCenter
+            rotation: myController.speedAngle
 
-        anchors.bottom: parent.verticalCenter
-        anchors.horizontalCenter: parent.horizontalCenter
-
-        transformOrigin: Item.Bottom
-        rotation: -120
-
-        Behavior on rotation { NumberAnimation { duration: 300 } }
+            Behavior on rotation { NumberAnimation { duration: 200 } }
+        }
     }
-}

@@ -7,21 +7,11 @@ Item {
         source: "qrc:/Tacometer.png"
         fillMode: Image.PreserveAspectFit
     }
-
-    Rectangle {
-        id: needle
-        width: 4
-        height: parent.height * 0.35
-        color: "red"
-
-
-        anchors.bottom: parent.verticalCenter
-        anchors.horizontalCenter: parent.horizontalCenter
-
-
-        transformOrigin: Item.Bottom
-        rotation: -120
-
-        Behavior on rotation { NumberAnimation { duration: 300 } }
-    }
+    QIndicator {
+            id: tachoNeedle
+            anchors.horizontalCenter: parent.horizontalCenter
+            anchors.bottom: parent.verticalCenter
+            rotation: myController.tachoAngle
+            Behavior on rotation { NumberAnimation { duration: 200 } }
+        }
 }

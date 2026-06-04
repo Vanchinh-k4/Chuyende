@@ -4,24 +4,24 @@ Item {
     height: 440
 
     Timer {
-            id: leftBlinkTimer
-            interval: 500 // Tốc độ nháy 0.5s
-            running: myController.turnLeft
-            repeat: true
-            property bool flash: false
-            onTriggered: flash = !flash
-            onRunningChanged: if (!running) flash = false
-        }
+        id: leftBlinkTimer
+        interval: 500 // Tốc độ nháy 0.5s
+        running: myController.turnLeft
+        repeat: true
+        property bool flash: false
+        onTriggered: flash = !flash
+        onRunningChanged: if (!running) flash = false
+    }
     Image {
-            source: (myController.turnLeft && leftBlinkTimer.flash)
-                    ? "qrc:/icons-left-checked/right-two.svg"
-                    : "qrc:/icons-left/right-two.svg"
+        source: (myController.turnLeft && leftBlinkTimer.flash)
+                ? "qrc:/icons-left-checked/right-two.svg"
+                : "qrc:/icons-left/right-two.svg"
 
-            width: 30; height: 30; fillMode: Image.PreserveAspectFit
-            anchors.left: parent.left
-            anchors.leftMargin: 330
-            anchors.top: parent.top
-        }
+        width: 30; height: 30; fillMode: Image.PreserveAspectFit
+        anchors.left: parent.left
+        anchors.leftMargin: 330
+        anchors.top: parent.top
+    }
     Image {
         source: "qrc:/icons-left/handbrake.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
@@ -33,8 +33,8 @@ Item {
 
     Image {
         source: myController.battery
-                        ? "qrc:/icons-left-checked/battery.svg"
-                        : "qrc:/icons-left/battery.svg"
+                ? "qrc:/icons-left-checked/battery.svg"
+                : "qrc:/icons-left/battery.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
         anchors.left: parent.left
         anchors.leftMargin: 250
@@ -51,8 +51,8 @@ Item {
     }
     Image {
         source: myController.engineOil
-                        ? "qrc:/icons-left-checked/oil.svg"
-                        : "qrc:/icons-left/oil.svg"
+                ? "qrc:/icons-left-checked/oil.svg"
+                : "qrc:/icons-left/oil.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
         anchors.left: parent.left
         anchors.leftMargin: 170

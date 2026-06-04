@@ -11,17 +11,19 @@ Item {
 
     ColumnLayout {
         anchors.fill: parent
-        anchors.margins: 30
-        spacing: 20
+        // THU NHỎ LỀ KHI MÀN HÌNH HẸP
+        anchors.margins: hubRoot.width < 900 ? 15 : 30
+        spacing: hubRoot.width < 900 ? 10 : 20
 
         RowLayout {
             Layout.fillWidth: true
             Layout.fillHeight: true
-            spacing: 30
+            spacing: hubRoot.width < 900 ? 15 : 30
 
-            // --- CỘT TRÁI (SIDEBAR) ---
+            // --- CỘT TRÁI (SIDEBAR) RESPONSIVE ---
             Rectangle {
-                Layout.preferredWidth: 320
+                // TỰ THU HẸP SIDEBAR XUỐNG 220PX KHI BỊ CHIA ĐÔI MÀN HÌNH
+                Layout.preferredWidth: hubRoot.width < 900 ? 220 : 320
                 Layout.fillHeight: true
                 color: "#151925"
                 radius: 20
@@ -29,13 +31,14 @@ Item {
 
                 ColumnLayout {
                     anchors.fill: parent
-                    anchors.margins: 25
+                    anchors.margins: hubRoot.width < 900 ? 15 : 25
                     spacing: 15
 
                     Text {
                         text: "Thư viện của Lực"
                         color: "white"
-                        font.pixelSize: 22
+                        // TỰ GIẢM SIZE CHỮ
+                        font.pixelSize: hubRoot.width < 900 ? 18 : 22
                         font.bold: true
                         Layout.bottomMargin: 10
                     }
@@ -46,11 +49,7 @@ Item {
                         radius: 8
                         color: favMouse.containsMouse ? "#1e293b" : "transparent"
 
-                        Behavior on color {
-                            ColorAnimation {
-                                duration: 150
-                            }
-                        }
+                        Behavior on color { ColorAnimation { duration: 150 } }
 
                         RowLayout {
                             anchors.fill: parent
@@ -83,11 +82,7 @@ Item {
                         radius: 8
                         color: recMouse.containsMouse ? "#1e293b" : "transparent"
 
-                        Behavior on color {
-                            ColorAnimation {
-                                duration: 150
-                            }
-                        }
+                        Behavior on color { ColorAnimation { duration: 150 } }
 
                         RowLayout {
                             anchors.fill: parent
@@ -120,11 +115,7 @@ Item {
                         radius: 8
                         color: usbMouse.containsMouse ? "#1e293b" : "transparent"
 
-                        Behavior on color {
-                            ColorAnimation {
-                                duration: 150
-                            }
-                        }
+                        Behavior on color { ColorAnimation { duration: 150 } }
 
                         RowLayout {
                             anchors.fill: parent
@@ -157,11 +148,7 @@ Item {
                         radius: 8
                         color: playMouse.containsMouse ? "#1e293b" : "transparent"
 
-                        Behavior on color {
-                            ColorAnimation {
-                                duration: 150
-                            }
-                        }
+                        Behavior on color { ColorAnimation { duration: 150 } }
 
                         RowLayout {
                             anchors.fill: parent
@@ -184,7 +171,10 @@ Item {
                             id: playMouse
                             anchors.fill: parent
                             hoverEnabled: true
-                            onClicked: contentLoader.setSource("NowPlaying.qml")
+                            onClicked: {
+                                MusicApp.loadPlayingPlaylist() // TỰ ĐỘNG LOAD LẠI LIST ĐANG CHẠY
+                                contentLoader.setSource("NowPlaying.qml")
+                            }
                         }
                     }
 
@@ -202,11 +192,7 @@ Item {
                         radius: 8
                         color: addMouse.containsMouse ? "#1e293b" : "transparent"
 
-                        Behavior on color {
-                            ColorAnimation {
-                                duration: 150
-                            }
-                        }
+                        Behavior on color { ColorAnimation { duration: 150 } }
 
                         RowLayout {
                             anchors.fill: parent
@@ -248,11 +234,7 @@ Item {
                             radius: 8
                             color: plMouse.containsMouse ? "#1e293b" : "transparent"
 
-                            Behavior on color {
-                                ColorAnimation {
-                                    duration: 150
-                                }
-                            }
+                            Behavior on color { ColorAnimation { duration: 150 } }
 
                             RowLayout {
                                 anchors.fill: parent
@@ -287,19 +269,14 @@ Item {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
 
-                Behavior on opacity {
-                    NumberAnimation {
-                        duration: 200
-                    }
-                }
-
+                Behavior on opacity { NumberAnimation { duration: 200 } }
                 onSourceChanged: opacity = 0
                 onLoaded: opacity = 1
             }
         }
 
         // ==========================================
-        // MINI PLAYER ĐÃ FIX LỖI TẠI ĐÂY
+        // MINI PLAYER RESPONSIVE
         // ==========================================
         Rectangle {
             id: miniPlayer
@@ -311,34 +288,31 @@ Item {
             border.width: 1
             visible: MusicApp.playlist.length > 0 && MusicApp.hasStartedPlaying
 
-            // BIẾN BẢO VỆ MẢNG (CHỐNG LỖI UNDEFINED)
+            property var playingSong: MusicApp.playingSongInfo
             property bool hasValidSong: MusicApp.playlist.length > 0 && MusicApp.currentSongIndex >= 0 && MusicApp.currentSongIndex < MusicApp.playlist.length
 
             MouseArea {
                 anchors.fill: parent
-                onClicked: contentLoader.setSource("NowPlaying.qml")
+                onClicked: {
+                    MusicApp.loadPlayingPlaylist() // TỰ ĐỘNG LOAD LẠI LIST ĐANG CHẠY
+                    contentLoader.setSource("NowPlaying.qml")
+                }
             }
 
             RowLayout {
                 anchors.fill: parent
                 anchors.margins: 15
-                anchors.leftMargin: 20
-                anchors.rightMargin: 20
-                spacing: 25
+                anchors.leftMargin: hubRoot.width < 900 ? 10 : 20
+                anchors.rightMargin: hubRoot.width < 900 ? 10 : 20
+                spacing: hubRoot.width < 900 ? 15 : 25
 
                 Rectangle {
                     width: 60
                     height: 60
                     radius: 15
                     gradient: Gradient {
-                        GradientStop {
-                            position: 0.0
-                            color: "#c084fc"
-                        }
-                        GradientStop {
-                            position: 1.0
-                            color: "#db2777"
-                        }
+                        GradientStop { position: 0.0; color: "#c084fc" }
+                        GradientStop { position: 1.0; color: "#db2777" }
                     }
                     Image {
                         source: "qrc:/image_icons/music.png"
@@ -360,17 +334,19 @@ Item {
                     Layout.alignment: Qt.AlignVCenter
                     spacing: 5
                     Text {
-                        // SỬ DỤNG BIẾN BẢO VỆ ĐỂ KIỂM TRA TRƯỚC KHI TRÍCH XUẤT .title
                         text: miniPlayer.hasValidSong ? MusicApp.playlist[MusicApp.currentSongIndex].title : ""
                         color: "white"
                         font.bold: true
                         font.pixelSize: 18
+                        elide: Text.ElideRight
+                        width: parent.width
                     }
                     Text {
-                        // SỬ DỤNG BIẾN BẢO VỆ ĐỂ KIỂM TRA TRƯỚC KHI TRÍCH XUẤT .artist
                         text: miniPlayer.hasValidSong ? MusicApp.playlist[MusicApp.currentSongIndex].artist : ""
                         color: "#94a3b8"
                         font.pixelSize: 14
+                        elide: Text.ElideRight
+                        width: parent.width
                     }
                     Item {
                         width: parent.width * 0.8
@@ -386,14 +362,8 @@ Item {
                                 height: parent.height
                                 radius: 2
                                 gradient: Gradient {
-                                    GradientStop {
-                                        position: 0.0
-                                        color: "#c084fc"
-                                    }
-                                    GradientStop {
-                                        position: 1.0
-                                        color: "#db2777"
-                                    }
+                                    GradientStop { position: 0.0; color: "#c084fc" }
+                                    GradientStop { position: 1.0; color: "#db2777" }
                                 }
                             }
                         }
@@ -401,24 +371,14 @@ Item {
                 }
 
                 Row {
-                    spacing: 20
+                    spacing: hubRoot.width < 900 ? 10 : 20
                     Layout.alignment: Qt.AlignVCenter
 
                     Item {
-                        width: 40
-                        height: 40
+                        width: 40; height: 40
                         scale: mousePrevMini.pressed ? 0.8 : (mousePrevMini.containsMouse ? 1.1 : 1.0)
-
-                        Behavior on scale {
-                            NumberAnimation {
-                                duration: 100
-                            }
-                        }
-
-                        Image {
-                            source: "qrc:/image_icons/previous.png"
-                            anchors.fill: parent
-                        }
+                        Behavior on scale { NumberAnimation { duration: 100 } }
+                        Image { source: "qrc:/image_icons/previous.png"; anchors.fill: parent }
                         MouseArea {
                             id: mousePrevMini
                             anchors.fill: parent
@@ -428,20 +388,10 @@ Item {
                     }
 
                     Item {
-                        width: 40
-                        height: 40
+                        width: 40; height: 40
                         scale: mousePlayMini.pressed ? 0.8 : (mousePlayMini.containsMouse ? 1.1 : 1.0)
-
-                        Behavior on scale {
-                            NumberAnimation {
-                                duration: 100
-                            }
-                        }
-
-                        Image {
-                            source: MusicApp.isPlaying ? "qrc:/image_icons/pause.png" : "qrc:/image_icons/play.png"
-                            anchors.fill: parent
-                        }
+                        Behavior on scale { NumberAnimation { duration: 100 } }
+                        Image { source: MusicApp.isPlaying ? "qrc:/image_icons/pause.png" : "qrc:/image_icons/play.png"; anchors.fill: parent }
                         MouseArea {
                             id: mousePlayMini
                             anchors.fill: parent
@@ -451,20 +401,10 @@ Item {
                     }
 
                     Item {
-                        width: 40
-                        height: 40
+                        width: 40; height: 40
                         scale: mouseNextMini.pressed ? 0.8 : (mouseNextMini.containsMouse ? 1.1 : 1.0)
-
-                        Behavior on scale {
-                            NumberAnimation {
-                                duration: 100
-                            }
-                        }
-
-                        Image {
-                            source: "qrc:/image_icons/next.png"
-                            anchors.fill: parent
-                        }
+                        Behavior on scale { NumberAnimation { duration: 100 } }
+                        Image { source: "qrc:/image_icons/next.png"; anchors.fill: parent }
                         MouseArea {
                             id: mouseNextMini
                             anchors.fill: parent
@@ -483,72 +423,34 @@ Item {
         height: 200
         anchors.centerIn: parent
         modal: true
-        background: Rectangle {
-            color: "#0f111a"
-            radius: 15
-            border.color: "#334155"
-        }
+        background: Rectangle { color: "#0f111a"; radius: 15; border.color: "#334155" }
 
         ColumnLayout {
             anchors.fill: parent
             anchors.margins: 20
             spacing: 15
-
-            Text {
-                text: "Tạo Playlist Mới"
-                color: "white"
-                font.bold: true
-                font.pixelSize: 18
-            }
-
+            Text { text: "Tạo Playlist Mới"; color: "white"; font.bold: true; font.pixelSize: 18 }
             TextField {
                 id: playlistNameInput
                 Layout.fillWidth: true
                 color: "white"
                 placeholderText: "Nhập tên playlist..."
                 placeholderTextColor: "#64748b"
-                background: Rectangle {
-                    color: "#1e293b"
-                    radius: 8
-                }
+                background: Rectangle { color: "#1e293b"; radius: 8 }
             }
-
             RowLayout {
                 Layout.alignment: Qt.AlignRight
                 spacing: 10
-
                 Button {
                     text: "Hủy"
-                    contentItem: Text {
-                        text: parent.text
-                        color: "white"
-                        horizontalAlignment: Text.AlignHCenter
-                    }
-                    background: Rectangle {
-                        color: "#334155"
-                        radius: 8
-                        implicitWidth: 80
-                        implicitHeight: 35
-                    }
-                    onClicked: {
-                        playlistNameInput.text = ""
-                        createPlaylistPopup.close()
-                    }
+                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter }
+                    background: Rectangle { color: "#334155"; radius: 8; implicitWidth: 80; implicitHeight: 35 }
+                    onClicked: { playlistNameInput.text = ""; createPlaylistPopup.close() }
                 }
-
                 Button {
                     text: "Tạo mới"
-                    contentItem: Text {
-                        text: parent.text
-                        color: "white"
-                        horizontalAlignment: Text.AlignHCenter
-                    }
-                    background: Rectangle {
-                        color: "#c084fc"
-                        radius: 8
-                        implicitWidth: 80
-                        implicitHeight: 35
-                    }
+                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter }
+                    background: Rectangle { color: "#c084fc"; radius: 8; implicitWidth: 80; implicitHeight: 35 }
                     onClicked: {
                         if (playlistNameInput.text.trim() !== "") {
                             MusicApp.createCustomPlaylist(playlistNameInput.text)
@@ -567,14 +469,7 @@ Item {
         x: Math.round((parent.width - width) / 2)
         y: Math.round(parent.height - height - 100)
         height: 45
-
-        background: Rectangle {
-            color: "#1e293b"
-            radius: 22.5
-            border.color: "#c084fc"
-            border.width: 1
-        }
-
+        background: Rectangle { color: "#1e293b"; radius: 22.5; border.color: "#c084fc"; border.width: 1 }
         contentItem: Text {
             id: toastText
             color: "white"
@@ -583,12 +478,7 @@ Item {
             verticalAlignment: Text.AlignVCenter
             padding: 15
         }
-
-        Timer {
-            id: toastTimer
-            interval: 2000
-            onTriggered: toastPopup.close()
-        }
+        Timer { id: toastTimer; interval: 2000; onTriggered: toastPopup.close() }
     }
 
     Connections {

@@ -7,11 +7,38 @@ Window {
     id: root
     width: 1280
     height: 800
+
+    minimumWidth: 1280
+    maximumWidth: 1280
+    minimumHeight: 800
+    maximumHeight: 800
+
     visible: true
-    title: "Nhóm 3"
+    title: "Nhóm 3 - Màn Hình Giải Trí"
     color: "#0b0f19"
 
     property string activePage: "home"
+
+    // --- BIẾN REAL-TIME CHO ĐỒNG HỒ ---
+    property string currentTimeStr: "00:00"
+
+    // Timer cập nhật Giờ mỗi giây
+    Timer {
+        interval: 1000
+        running: true
+        repeat: true
+        onTriggered: {
+            var date = new Date()
+            root.currentTimeStr = Qt.formatDateTime(date, "HH:mm")
+        }
+    }
+
+    Component.onCompleted: {
+        // Khởi tạo giờ ngay khi mở app
+        var date = new Date()
+        root.currentTimeStr = Qt.formatDateTime(date, "HH:mm")
+        showCarWindow()
+    }
 
     function navigateTo(pageId, pageUrl) {
         if (root.activePage !== pageId) {
@@ -29,7 +56,12 @@ Window {
         anchors.right: rightBar.left
         color: "#151925"
 
-        Rectangle { width: parent.width; height: 1; color: "#1e293b"; anchors.bottom: parent.bottom }
+        Rectangle {
+            width: parent.width
+            height: 1
+            color: "#1e293b"
+            anchors.bottom: parent.bottom
+        }
 
         Text {
             text: {
@@ -51,10 +83,32 @@ Window {
             anchors.rightMargin: 40
             anchors.verticalCenter: parent.verticalCenter
             spacing: 20
-            Text { text: "25°C"; color: "#C3C3C3"; font.pixelSize: 14 }
-            Text { text: "15:30"; color: "#C3C3C3"; font.pixelSize: 14 }
-            Image { source: "qrc:/image_icons/wifi.png"; width: 25; height: 25; fillMode: Image.PreserveAspectFit }
-            Image { source: "qrc:/image_icons/bluetooth.png"; width: 25; height: 25; fillMode: Image.PreserveAspectFit }
+
+            // NHIỆT ĐỘ TĨNH
+            Text {
+                text: "25°C"
+                color: "#C3C3C3"
+                font.pixelSize: 14
+            }
+            // GIỜ REAL-TIME
+            Text {
+                text: root.currentTimeStr
+                color: "#C3C3C3"
+                font.pixelSize: 14
+            }
+
+            Image {
+                source: "qrc:/image_icons/wifi.png"
+                width: 25
+                height: 25
+                fillMode: Image.PreserveAspectFit
+            }
+            Image {
+                source: "qrc:/image_icons/bluetooth.png"
+                width: 25
+                height: 25
+                fillMode: Image.PreserveAspectFit
+            }
         }
     }
 
@@ -67,7 +121,13 @@ Window {
         anchors.bottom: parent.bottom
         color: "#151925"
 
-        Rectangle { width: 1; color: "#1e293b"; anchors.left: parent.left; anchors.top: parent.top; anchors.bottom: parent.bottom }
+        Rectangle {
+            width: 1
+            color: "#1e293b"
+            anchors.left: parent.left
+            anchors.top: parent.top
+            anchors.bottom: parent.bottom
+        }
 
         Column {
             anchors.top: parent.top
@@ -128,22 +188,47 @@ Window {
         }
     }
 
-    Window {
-        id: carWindow
-        width: 1280
-        height: 480
-        title: " Nhóm 3"
-        visible: true
-        color: "#0f111a"
+    // ==========================================
+    // WINDOW MÀN HÌNH ĐIỀU KHIỂN Ô TÔ (ĐỘC LẬP)
+    // ==========================================
+    Component {
+        id: carWindowComponent
+        Window {
+            id: innerCarWindow
+            width: 1280
+            height: 480
 
-        DashboardCar {
-            anchors.fill: parent
+            minimumWidth: 1280
+            maximumWidth: 1280
+            minimumHeight: 480
+            maximumHeight: 480
+
+            title: "Nhóm 3 - Bảng Điều Khiển Xe"
+            color: "#0f111a"
+
+            DashboardCar {
+                anchors.fill: parent
+            }
+
+            // FIX TRIỆT ĐỂ LỖI ĐỎ BẰNG CONNECTIONS
+            Connections {
+                target: innerCarWindow
+                function onClosing(closeEvent) {
+                    closeEvent.accepted = false
+                    innerCarWindow.hide()
+                }
+            }
         }
     }
 
+    property var carWindowInstance: null
+
     function showCarWindow() {
-        carWindow.show()
-        carWindow.raise()
-        carWindow.requestActivate()
+        if (carWindowInstance === null) {
+            carWindowInstance = carWindowComponent.createObject(null)
+        }
+        carWindowInstance.show()
+        carWindowInstance.raise()
+        carWindowInstance.requestActivate()
     }
 }

@@ -58,6 +58,7 @@
         <file alias="three-dots.png">image_icons/three-dots.png</file>
         <file alias="search.png">image_icons/search.png</file>
         <file alias="addplaylist.png">image_icons/addplaylist.png</file>
+        <file alias="logo_nhom3.png">image_icons/logo_nhom3.png</file>
     </qresource>
     <qresource prefix="/icons">
         <file alias="bottom.png">Data_Lab05/Qt/img_Lab05/icons/bottom.png</file>

@@ -3,6 +3,7 @@ import QtQuick.Layouts 1.15
 import QtQuick.Controls 2.15
 
 Item {
+    id: nowPlayingRoot
     width: parent ? parent.width : 800
     height: parent ? parent.height : 480
 
@@ -10,24 +11,27 @@ Item {
 
     ColumnLayout {
         anchors.fill: parent
-        // ĐÃ XÓA KHỐI CODE ITEM NÚT BACK CŨ ĐỂ KHÔNG BÁO LỖI LAYOUT[cite: 12]
-        anchors.margins: 40
-        spacing: 30
+        // LỀ SẼ TỰ THU HẸP
+        anchors.margins: nowPlayingRoot.width < 600 ? 20 : 40
+        spacing: nowPlayingRoot.width < 600 ? 15 : 30
 
         Column {
             Layout.alignment: Qt.AlignHCenter
-            spacing: 20
+            spacing: nowPlayingRoot.width < 600 ? 10 : 20
 
+            // --- ĐĨA THAN RESPONSIVE ---
             Item {
-                width: 260
-                height: 260
+                // TỰ TÍNH TOÁN KÍCH THƯỚC: Nếu màn hình hẹp thì dĩa than nhỏ lại 180px, bình thường là 260px
+                property int artSize: nowPlayingRoot.width < 600 ? 180 : 260
+                width: artSize
+                height: artSize
                 anchors.horizontalCenter: parent.horizontalCenter
 
                 Rectangle {
                     anchors.centerIn: parent
-                    width: 280
-                    height: 280
-                    radius: 140
+                    width: parent.width + 20
+                    height: parent.height + 20
+                    radius: width / 2
                     color: "#a855f7"
                     opacity: 0.2
                 }
@@ -35,22 +39,16 @@ Item {
                 Rectangle {
                     id: albumArt
                     anchors.fill: parent
-                    radius: 130
+                    radius: width / 2
                     gradient: Gradient {
-                        GradientStop {
-                            position: 0.0
-                            color: "#a855f7"
-                        }
-                        GradientStop {
-                            position: 1.0
-                            color: "#f97316"
-                        }
+                        GradientStop { position: 0.0; color: "#a855f7" }
+                        GradientStop { position: 1.0; color: "#f97316" }
                     }
 
                     Image {
                         source: "qrc:/image_icons/music.png"
-                        width: 60
-                        height: 60
+                        width: parent.width * 0.25
+                        height: parent.height * 0.25
                         fillMode: Image.PreserveAspectFit
                         anchors.centerIn: parent
                     }
@@ -76,14 +74,14 @@ Item {
                     Text {
                         text: hasValidSong ? MusicApp.playlist[MusicApp.currentSongIndex].title : "Chưa có dữ liệu"
                         color: "white"
-                        font.pixelSize: 22
+                        font.pixelSize: nowPlayingRoot.width < 600 ? 18 : 22
                         font.bold: true
                         anchors.horizontalCenter: parent.horizontalCenter
                     }
                     Text {
                         text: hasValidSong ? MusicApp.playlist[MusicApp.currentSongIndex].artist : ""
                         color: "#94a3b8"
-                        font.pixelSize: 16
+                        font.pixelSize: nowPlayingRoot.width < 600 ? 14 : 16
                         anchors.horizontalCenter: parent.horizontalCenter
                     }
                 }
@@ -98,12 +96,7 @@ Item {
                         source: (hasValidSong && MusicApp.playlist[MusicApp.currentSongIndex].isFavorite) ? "qrc:/image_icons/hearted.png" : "qrc:/image_icons/heart.png"
                         anchors.fill: parent
                         fillMode: Image.PreserveAspectFit
-
-                        Behavior on scale {
-                            NumberAnimation {
-                                duration: 100
-                            }
-                        }
+                        Behavior on scale { NumberAnimation { duration: 100 } }
                     }
 
                     MouseArea {
@@ -119,8 +112,11 @@ Item {
                 }
             }
 
+            // --- THANH THỜI GIAN RESPONSIVE ---
             RowLayout {
-                width: 500
+                // THAY VÌ WIDTH 500 CỨNG, NÓ SẼ TRÀN THEO CHIỀU RỘNG TỐI ĐA 600
+                Layout.fillWidth: true
+                Layout.maximumWidth: 600
                 anchors.horizontalCenter: parent.horizontalCenter
                 spacing: 15
 
@@ -146,36 +142,18 @@ Item {
                         radius: progressMouseArea.containsMouse ? 5 : 3
                         color: "#1e293b"
 
-                        Behavior on height {
-                            NumberAnimation {
-                                duration: 150
-                            }
-                        }
-                        Behavior on radius {
-                            NumberAnimation {
-                                duration: 150
-                            }
-                        }
+                        Behavior on height { NumberAnimation { duration: 150 } }
+                        Behavior on radius { NumberAnimation { duration: 150 } }
 
                         Rectangle {
                             width: parent.width * MusicApp.songProgress
                             height: parent.height
                             radius: parent.radius
                             gradient: Gradient {
-                                GradientStop {
-                                    position: 0.0
-                                    color: "#a855f7"
-                                }
-                                GradientStop {
-                                    position: 1.0
-                                    color: "#ec4899"
-                                }
+                                GradientStop { position: 0.0; color: "#a855f7" }
+                                GradientStop { position: 1.0; color: "#ec4899" }
                             }
-                            Behavior on width {
-                                NumberAnimation {
-                                    duration: 50
-                                }
-                            }
+                            Behavior on width { NumberAnimation { duration: 50 } }
                         }
 
                         MouseArea {
@@ -206,32 +184,25 @@ Item {
                 }
             }
 
+            // --- HÀNG NÚT BẤM ---
             Row {
                 anchors.horizontalCenter: parent.horizontalCenter
-                spacing: 15
+                spacing: nowPlayingRoot.width < 600 ? 10 : 15
 
                 Rectangle {
-                    width: 50
-                    height: 50
-                    radius: 25
+                    width: nowPlayingRoot.width < 600 ? 40 : 50
+                    height: nowPlayingRoot.width < 600 ? 40 : 50
+                    radius: width / 2
                     color: MusicApp.isShuffle ? "#a855f7" : (mouseShuffle.containsMouse ? "#2a324a" : "#161b26")
                     scale: mouseShuffle.pressed ? 0.9 : 1.0
 
-                    Behavior on color {
-                        ColorAnimation {
-                            duration: 150
-                        }
-                    }
-                    Behavior on scale {
-                        NumberAnimation {
-                            duration: 100
-                        }
-                    }
+                    Behavior on color { ColorAnimation { duration: 150 } }
+                    Behavior on scale { NumberAnimation { duration: 100 } }
 
                     Image {
                         source: "qrc:/image_icons/shuffle.png"
-                        width: 22
-                        height: 22
+                        width: parent.width * 0.45
+                        height: parent.height * 0.45
                         fillMode: Image.PreserveAspectFit
                         anchors.centerIn: parent
                         opacity: MusicApp.isShuffle ? 1.0 : 0.6
@@ -242,24 +213,22 @@ Item {
                         hoverEnabled: true
                         onClicked: {
                             MusicApp.isShuffle = !MusicApp.isShuffle
-                            if (MusicApp.isShuffle) {
-                                MusicApp.isRepeat = false
-                            }
+                            if (MusicApp.isShuffle) MusicApp.isRepeat = false
                         }
                     }
                 }
 
                 Rectangle {
-                    width: 50
-                    height: 50
-                    radius: 25
+                    width: nowPlayingRoot.width < 600 ? 40 : 50
+                    height: nowPlayingRoot.width < 600 ? 40 : 50
+                    radius: width / 2
                     color: mousePrev.containsMouse ? "#2a324a" : "#161b26"
                     scale: mousePrev.pressed ? 0.9 : 1.0
 
                     Image {
                         source: "qrc:/image_icons/previous.png"
-                        width: 22
-                        height: 22
+                        width: parent.width * 0.45
+                        height: parent.height * 0.45
                         fillMode: Image.PreserveAspectFit
                         anchors.centerIn: parent
                     }
@@ -272,16 +241,16 @@ Item {
                 }
 
                 Rectangle {
-                    width: 50
-                    height: 50
-                    radius: 25
+                    width: nowPlayingRoot.width < 600 ? 40 : 50
+                    height: nowPlayingRoot.width < 600 ? 40 : 50
+                    radius: width / 2
                     color: mouseRewind.containsMouse ? "#2a324a" : "#161b26"
                     scale: mouseRewind.pressed ? 0.9 : 1.0
 
                     Image {
                         source: "qrc:/image_icons/backward.png"
-                        width: 22
-                        height: 22
+                        width: parent.width * 0.45
+                        height: parent.height * 0.45
                         fillMode: Image.PreserveAspectFit
                         anchors.centerIn: parent
                     }
@@ -294,35 +263,29 @@ Item {
                 }
 
                 Item {
-                    width: 70
-                    height: 70
+                    width: nowPlayingRoot.width < 600 ? 55 : 70
+                    height: nowPlayingRoot.width < 600 ? 55 : 70
                     scale: mousePlay.pressed ? 0.9 : 1.0
 
                     Rectangle {
                         anchors.centerIn: parent
-                        width: 85
-                        height: 85
-                        radius: 42.5
+                        width: parent.width * 1.2
+                        height: parent.height * 1.2
+                        radius: width / 2
                         color: "#c084fc"
                         opacity: 0.2
                     }
                     Rectangle {
                         anchors.fill: parent
-                        radius: 35
+                        radius: width / 2
                         gradient: Gradient {
-                            GradientStop {
-                                position: 0.0
-                                color: mousePlay.containsMouse ? "#d8b4fe" : "#c084fc"
-                            }
-                            GradientStop {
-                                position: 1.0
-                                color: mousePlay.containsMouse ? "#f17eb8" : "#db2777"
-                            }
+                            GradientStop { position: 0.0; color: mousePlay.containsMouse ? "#d8b4fe" : "#c084fc" }
+                            GradientStop { position: 1.0; color: mousePlay.containsMouse ? "#f17eb8" : "#db2777" }
                         }
                         Image {
                             source: MusicApp.isPlaying ? "qrc:/image_icons/pause.png" : "qrc:/image_icons/play.png"
-                            width: 30
-                            height: 30
+                            width: parent.width * 0.45
+                            height: parent.height * 0.45
                             fillMode: Image.PreserveAspectFit
                             anchors.centerIn: parent
                         }
@@ -336,16 +299,16 @@ Item {
                 }
 
                 Rectangle {
-                    width: 50
-                    height: 50
-                    radius: 25
+                    width: nowPlayingRoot.width < 600 ? 40 : 50
+                    height: nowPlayingRoot.width < 600 ? 40 : 50
+                    radius: width / 2
                     color: mouseForward.containsMouse ? "#2a324a" : "#161b26"
                     scale: mouseForward.pressed ? 0.9 : 1.0
 
                     Image {
                         source: "qrc:/image_icons/forward.png"
-                        width: 22
-                        height: 22
+                        width: parent.width * 0.45
+                        height: parent.height * 0.45
                         fillMode: Image.PreserveAspectFit
                         anchors.centerIn: parent
                     }
@@ -358,16 +321,16 @@ Item {
                 }
 
                 Rectangle {
-                    width: 50
-                    height: 50
-                    radius: 25
+                    width: nowPlayingRoot.width < 600 ? 40 : 50
+                    height: nowPlayingRoot.width < 600 ? 40 : 50
+                    radius: width / 2
                     color: mouseNext.containsMouse ? "#2a324a" : "#161b26"
                     scale: mouseNext.pressed ? 0.9 : 1.0
 
                     Image {
                         source: "qrc:/image_icons/next.png"
-                        width: 22
-                        height: 22
+                        width: parent.width * 0.45
+                        height: parent.height * 0.45
                         fillMode: Image.PreserveAspectFit
                         anchors.centerIn: parent
                     }
@@ -380,16 +343,16 @@ Item {
                 }
 
                 Rectangle {
-                    width: 50
-                    height: 50
-                    radius: 25
+                    width: nowPlayingRoot.width < 600 ? 40 : 50
+                    height: nowPlayingRoot.width < 600 ? 40 : 50
+                    radius: width / 2
                     color: MusicApp.isRepeat ? "#a855f7" : (mouseRepeat.containsMouse ? "#2a324a" : "#161b26")
                     scale: mouseRepeat.pressed ? 0.9 : 1.0
 
                     Image {
                         source: "qrc:/image_icons/repeat.png"
-                        width: 22
-                        height: 22
+                        width: parent.width * 0.45
+                        height: parent.height * 0.45
                         fillMode: Image.PreserveAspectFit
                         anchors.centerIn: parent
                         opacity: MusicApp.isRepeat ? 1.0 : 0.6
@@ -400,9 +363,7 @@ Item {
                         hoverEnabled: true
                         onClicked: {
                             MusicApp.isRepeat = !MusicApp.isRepeat
-                            if (MusicApp.isRepeat) {
-                                MusicApp.isShuffle = false
-                            }
+                            if (MusicApp.isRepeat) MusicApp.isShuffle = false
                         }
                     }
                 }
@@ -460,7 +421,7 @@ Item {
 
                     RowLayout {
                         anchors.fill: parent
-                        anchors.margins: 20
+                        anchors.margins: nowPlayingRoot.width < 600 ? 10 : 20
                         spacing: 15
 
                         Text {
@@ -480,16 +441,21 @@ Item {
                                 color: "white"
                                 font.bold: true
                                 font.pixelSize: 16
+                                elide: Text.ElideRight
+                                width: parent.width
                             }
                             Text {
                                 text: modelData.artist
                                 color: "#64748b"
                                 font.pixelSize: 14
+                                elide: Text.ElideRight
+                                width: parent.width
                             }
                         }
 
                         Item {
-                            Layout.preferredWidth: 210
+                            // TỰ ĐỘNG THU HẸP KHU VỰC CHỨA CÁC NÚT BẤM PHỤ
+                            Layout.preferredWidth: nowPlayingRoot.width < 600 ? 150 : 210
                             Layout.fillHeight: true
 
                             Text {
@@ -504,24 +470,14 @@ Item {
                             Row {
                                 anchors.right: parent.right
                                 anchors.verticalCenter: parent.verticalCenter
-                                spacing: 18
+                                spacing: nowPlayingRoot.width < 600 ? 8 : 18
                                 visible: songRow.showIcons
 
                                 Item {
-                                    width: 28
-                                    height: 28
+                                    width: 28; height: 28
                                     scale: addMouse.pressed ? 0.8 : (addMouse.containsMouse ? 1.2 : 1.0)
-
-                                    Behavior on scale {
-                                        NumberAnimation {
-                                            duration: 100
-                                        }
-                                    }
-
-                                    Image {
-                                        source: "qrc:/image_icons/add.png"
-                                        anchors.fill: parent
-                                    }
+                                    Behavior on scale { NumberAnimation { duration: 100 } }
+                                    Image { source: "qrc:/image_icons/add.png"; anchors.fill: parent }
                                     MouseArea {
                                         id: addMouse
                                         anchors.fill: parent
@@ -534,20 +490,10 @@ Item {
                                 }
 
                                 Item {
-                                    width: 28
-                                    height: 28
+                                    width: 28; height: 28
                                     scale: favMouse.pressed ? 0.8 : (favMouse.containsMouse ? 1.2 : 1.0)
-
-                                    Behavior on scale {
-                                        NumberAnimation {
-                                            duration: 100
-                                        }
-                                    }
-
-                                    Image {
-                                        source: modelData.isFavorite ? "qrc:/image_icons/hearted.png" : "qrc:/image_icons/heart.png"
-                                        anchors.fill: parent
-                                    }
+                                    Behavior on scale { NumberAnimation { duration: 100 } }
+                                    Image { source: modelData.isFavorite ? "qrc:/image_icons/hearted.png" : "qrc:/image_icons/heart.png"; anchors.fill: parent }
                                     MouseArea {
                                         id: favMouse
                                         anchors.fill: parent
@@ -557,49 +503,26 @@ Item {
                                 }
 
                                 Item {
-                                    width: 28
-                                    height: 28
+                                    width: 28; height: 28
                                     scale: plMouse.pressed ? 0.8 : (plMouse.containsMouse ? 1.2 : 1.0)
-
-                                    Behavior on scale {
-                                        NumberAnimation {
-                                            duration: 100
-                                        }
-                                    }
-
-                                    Image {
-                                        source: (modelData.isPlaying && MusicApp.isPlaying) ? "qrc:/image_icons/pause.png" : "qrc:/image_icons/play.png"
-                                        anchors.fill: parent
-                                    }
+                                    Behavior on scale { NumberAnimation { duration: 100 } }
+                                    Image { source: (modelData.isPlaying && MusicApp.isPlaying) ? "qrc:/image_icons/pause.png" : "qrc:/image_icons/play.png"; anchors.fill: parent }
                                     MouseArea {
                                         id: plMouse
                                         anchors.fill: parent
                                         hoverEnabled: true
                                         onClicked: {
-                                            if (modelData.isPlaying) {
-                                                MusicApp.isPlaying = !MusicApp.isPlaying
-                                            } else {
-                                                MusicApp.playSong(index)
-                                            }
+                                            if (modelData.isPlaying) MusicApp.isPlaying = !MusicApp.isPlaying
+                                            else MusicApp.playSong(index)
                                         }
                                     }
                                 }
 
                                 Item {
-                                    width: 28
-                                    height: 28
+                                    width: 28; height: 28
                                     scale: dotMouse.pressed ? 0.8 : (dotMouse.containsMouse ? 1.2 : 1.0)
-
-                                    Behavior on scale {
-                                        NumberAnimation {
-                                            duration: 100
-                                        }
-                                    }
-
-                                    Image {
-                                        source: "qrc:/image_icons/three-dots.png"
-                                        anchors.fill: parent
-                                    }
+                                    Behavior on scale { NumberAnimation { duration: 100 } }
+                                    Image { source: "qrc:/image_icons/three-dots.png"; anchors.fill: parent }
                                     MouseArea {
                                         id: dotMouse
                                         anchors.fill: parent
@@ -622,48 +545,26 @@ Item {
         id: addToPlaylistMenu
         property int targetSongIndex: -1
         width: 220
-        background: Rectangle {
-            color: "#1e293b"
-            radius: 8
-            border.color: "#334155"
-            border.width: 1
-        }
+        background: Rectangle { color: "#1e293b"; radius: 8; border.color: "#334155"; border.width: 1 }
 
         MenuItem {
             text: "Thêm vào..."
             enabled: false
-            contentItem: Text {
-                text: parent.text
-                color: "#94a3b8"
-                font.pixelSize: 13
-                font.bold: true
-            }
+            contentItem: Text { text: parent.text; color: "#94a3b8"; font.pixelSize: 13; font.bold: true }
         }
-
         Repeater {
             model: MusicApp.customPlaylists
             MenuItem {
                 text: modelData.name
-                contentItem: Text {
-                    text: parent.text
-                    color: "white"
-                    font.pixelSize: 15
-                    verticalAlignment: Text.AlignVCenter
-                }
+                contentItem: Text { text: parent.text; color: "white"; font.pixelSize: 15; verticalAlignment: Text.AlignVCenter }
                 onTriggered: MusicApp.addSongToCustomPlaylist(addToPlaylistMenu.targetSongIndex, index)
             }
         }
-
         MenuItem {
             visible: MusicApp.customPlaylists.length === 0
             text: "Chưa có Playlist nào"
             enabled: false
-            contentItem: Text {
-                text: parent.text
-                color: "#ef4444"
-                font.pixelSize: 14
-                font.italic: true
-            }
+            contentItem: Text { text: parent.text; color: "#ef4444"; font.pixelSize: 14; font.italic: true }
         }
     }
 
@@ -671,32 +572,16 @@ Item {
         id: songMenu
         property int targetIndex: -1
         width: 220
-        background: Rectangle {
-            color: "#1e293b"
-            radius: 8
-            border.color: "#334155"
-            border.width: 1
-        }
+        background: Rectangle { color: "#1e293b"; radius: 8; border.color: "#334155"; border.width: 1 }
 
         MenuItem {
             text: "Sửa thông tin"
-            contentItem: Text {
-                text: parent.text
-                color: "white"
-                font.pixelSize: 15
-                verticalAlignment: Text.AlignVCenter
-            }
+            contentItem: Text { text: parent.text; color: "white"; font.pixelSize: 15; verticalAlignment: Text.AlignVCenter }
             onTriggered: editPopup.openEdit(songMenu.targetIndex)
         }
-
         MenuItem {
             text: "Xóa khỏi danh sách"
-            contentItem: Text {
-                text: parent.text
-                color: "#ef4444"
-                font.pixelSize: 15
-                verticalAlignment: Text.AlignVCenter
-            }
+            contentItem: Text { text: parent.text; color: "#ef4444"; font.pixelSize: 15; verticalAlignment: Text.AlignVCenter }
             onTriggered: MusicApp.deleteSong(songMenu.targetIndex)
         }
     }
@@ -707,12 +592,7 @@ Item {
         height: 250
         anchors.centerIn: parent
         modal: true
-        background: Rectangle {
-            color: "#0f111a"
-            radius: 15
-            border.color: "#334155"
-        }
-
+        background: Rectangle { color: "#0f111a"; radius: 15; border.color: "#334155" }
         property int editingIndex: -1
 
         function openEdit(index) {
@@ -727,67 +607,32 @@ Item {
             anchors.fill: parent
             anchors.margins: 20
             spacing: 15
-
-            Text {
-                text: "Sửa thông tin bài hát"
-                color: "white"
-                font.bold: true
-                font.pixelSize: 18
-            }
-
+            Text { text: "Sửa thông tin bài hát"; color: "white"; font.bold: true; font.pixelSize: 18 }
             TextField {
                 id: titleInput
                 Layout.fillWidth: true
                 color: "white"
-                background: Rectangle {
-                    color: "#1e293b"
-                    radius: 8
-                }
+                background: Rectangle { color: "#1e293b"; radius: 8 }
             }
-
             TextField {
                 id: artistInput
                 Layout.fillWidth: true
                 color: "white"
-                background: Rectangle {
-                    color: "#1e293b"
-                    radius: 8
-                }
+                background: Rectangle { color: "#1e293b"; radius: 8 }
             }
-
             RowLayout {
                 Layout.alignment: Qt.AlignRight
                 spacing: 10
-
                 Button {
                     text: "Hủy"
-                    contentItem: Text {
-                        text: parent.text
-                        color: "white"
-                        horizontalAlignment: Text.AlignHCenter
-                    }
-                    background: Rectangle {
-                        color: "#334155"
-                        radius: 8
-                        implicitWidth: 80
-                        implicitHeight: 35
-                    }
+                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter }
+                    background: Rectangle { color: "#334155"; radius: 8; implicitWidth: 80; implicitHeight: 35 }
                     onClicked: editPopup.close()
                 }
-
                 Button {
                     text: "Lưu"
-                    contentItem: Text {
-                        text: parent.text
-                        color: "white"
-                        horizontalAlignment: Text.AlignHCenter
-                    }
-                    background: Rectangle {
-                        color: "#c084fc"
-                        radius: 8
-                        implicitWidth: 80
-                        implicitHeight: 35
-                    }
+                    contentItem: Text { text: parent.text; color: "white"; horizontalAlignment: Text.AlignHCenter }
+                    background: Rectangle { color: "#c084fc"; radius: 8; implicitWidth: 80; implicitHeight: 35 }
                     onClicked: {
                         MusicApp.editSong(editPopup.editingIndex, titleInput.text, artistInput.text)
                         editPopup.close()

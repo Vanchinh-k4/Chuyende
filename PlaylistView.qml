@@ -3,6 +3,7 @@ import QtQuick.Layouts 1.15
 import QtQuick.Controls 2.15
 
 Item {
+    id: playlistRoot
     anchors.fill: parent
     property string pageTitle: "Danh sách phát"
     property string playlistType: ""
@@ -25,9 +26,10 @@ Item {
             Text {
                 text: pageTitle
                 color: "white"
-                font.pixelSize: 28
+                font.pixelSize: playlistRoot.width < 600 ? 22 : 28
                 font.bold: true
-                Layout.preferredWidth: 300
+                Layout.preferredWidth: playlistRoot.width < 600 ? 150 : 300
+                elide: Text.ElideRight
             }
 
             Rectangle {
@@ -78,7 +80,6 @@ Item {
                 property string searchText: searchInput.text.trim().toLowerCase()
                 property string songTitle: modelData.title.toLowerCase()
                 property string songArtist: modelData.artist.toLowerCase()
-
                 property bool isMatch: searchText === "" || songTitle.indexOf(searchText) !== -1 || songArtist.indexOf(searchText) !== -1
 
                 visible: isMatch
@@ -104,7 +105,6 @@ Item {
                         hoverEnabled: true
                         z: -1
                         onClicked: {
-                            // SỬ DỤNG LOADER THAY VÌ STACKVIEW[cite: 11]
                             contentLoader.setSource("NowPlaying.qml")
                             MusicApp.playSong(index)
                         }
@@ -112,7 +112,7 @@ Item {
 
                     RowLayout {
                         anchors.fill: parent
-                        anchors.margins: 20
+                        anchors.margins: playlistRoot.width < 600 ? 10 : 20
                         spacing: 15
 
                         Text {
@@ -132,16 +132,20 @@ Item {
                                 color: "white"
                                 font.bold: true
                                 font.pixelSize: 16
+                                elide: Text.ElideRight
+                                width: parent.width
                             }
                             Text {
                                 text: modelData.artist
                                 color: "#64748b"
                                 font.pixelSize: 14
+                                elide: Text.ElideRight
+                                width: parent.width
                             }
                         }
 
                         Item {
-                            Layout.preferredWidth: 210
+                            Layout.preferredWidth: playlistRoot.width < 600 ? 150 : 210
                             Layout.fillHeight: true
 
                             Text {
@@ -156,7 +160,7 @@ Item {
                             Row {
                                 anchors.right: parent.right
                                 anchors.verticalCenter: parent.verticalCenter
-                                spacing: 18
+                                spacing: playlistRoot.width < 600 ? 8 : 18
                                 visible: songRow.showIcons
 
                                 Item {
@@ -174,6 +178,7 @@ Item {
                                         source: "qrc:/image_icons/add.png"
                                         anchors.fill: parent
                                     }
+
                                     MouseArea {
                                         id: addMouse
                                         anchors.fill: parent
@@ -200,6 +205,7 @@ Item {
                                         source: modelData.isFavorite ? "qrc:/image_icons/hearted.png" : "qrc:/image_icons/heart.png"
                                         anchors.fill: parent
                                     }
+
                                     MouseArea {
                                         id: favMouse
                                         anchors.fill: parent
@@ -223,6 +229,7 @@ Item {
                                         source: (modelData.isPlaying && MusicApp.isPlaying) ? "qrc:/image_icons/pause.png" : "qrc:/image_icons/play.png"
                                         anchors.fill: parent
                                     }
+
                                     MouseArea {
                                         id: plMouse
                                         anchors.fill: parent
@@ -252,6 +259,7 @@ Item {
                                         source: "qrc:/image_icons/three-dots.png"
                                         anchors.fill: parent
                                     }
+
                                     MouseArea {
                                         id: dotMouse
                                         anchors.fill: parent
@@ -268,182 +276,182 @@ Item {
                 }
             }
         }
-    }
 
-    Menu {
-        id: addToPlaylistMenu
-        property int targetSongIndex: -1
-        width: 220
-        background: Rectangle {
-            color: "#1e293b"
-            radius: 8
-            border.color: "#334155"
-            border.width: 1
-        }
+        Menu {
+            id: addToPlaylistMenu
+            property int targetSongIndex: -1
+            width: 220
+            background: Rectangle {
+                color: "#1e293b"
+                radius: 8
+                border.color: "#334155"
+                border.width: 1
+            }
 
-        MenuItem {
-            text: "Thêm vào..."
-            enabled: false
-            contentItem: Text {
-                text: parent.text
-                color: "#94a3b8"
-                font.pixelSize: 13
-                font.bold: true
+            MenuItem {
+                text: "Thêm vào..."
+                enabled: false
+                contentItem: Text {
+                    text: parent.text
+                    color: "#94a3b8"
+                    font.pixelSize: 13
+                    font.bold: true
+                }
+            }
+
+            Repeater {
+                model: MusicApp.customPlaylists
+                MenuItem {
+                    text: modelData.name
+                    contentItem: Text {
+                        text: parent.text
+                        color: "white"
+                        font.pixelSize: 15
+                        verticalAlignment: Text.AlignVCenter
+                    }
+                    onTriggered: MusicApp.addSongToCustomPlaylist(addToPlaylistMenu.targetSongIndex, index)
+                }
+            }
+
+            MenuItem {
+                visible: MusicApp.customPlaylists.length === 0
+                text: "Chưa có Playlist nào"
+                enabled: false
+                contentItem: Text {
+                    text: parent.text
+                    color: "#ef4444"
+                    font.pixelSize: 14
+                    font.italic: true
+                }
             }
         }
 
-        Repeater {
-            model: MusicApp.customPlaylists
+        Menu {
+            id: songMenu
+            property int targetIndex: -1
+            width: 220
+            background: Rectangle {
+                color: "#1e293b"
+                radius: 8
+                border.color: "#334155"
+                border.width: 1
+            }
+
             MenuItem {
-                text: modelData.name
+                text: "Sửa thông tin"
+                visible: playlistType !== "usb" && playlistType !== "all"
                 contentItem: Text {
                     text: parent.text
                     color: "white"
                     font.pixelSize: 15
                     verticalAlignment: Text.AlignVCenter
                 }
-                onTriggered: MusicApp.addSongToCustomPlaylist(addToPlaylistMenu.targetSongIndex, index)
-            }
-        }
-
-        MenuItem {
-            visible: MusicApp.customPlaylists.length === 0
-            text: "Chưa có Playlist nào"
-            enabled: false
-            contentItem: Text {
-                text: parent.text
-                color: "#ef4444"
-                font.pixelSize: 14
-                font.italic: true
-            }
-        }
-    }
-
-    Menu {
-        id: songMenu
-        property int targetIndex: -1
-        width: 220
-        background: Rectangle {
-            color: "#1e293b"
-            radius: 8
-            border.color: "#334155"
-            border.width: 1
-        }
-
-        MenuItem {
-            text: "Sửa thông tin"
-            visible: playlistType !== "usb" && playlistType !== "all"
-            contentItem: Text {
-                text: parent.text
-                color: "white"
-                font.pixelSize: 15
-                verticalAlignment: Text.AlignVCenter
-            }
-            onTriggered: editPopup.openEdit(songMenu.targetIndex)
-        }
-
-        MenuItem {
-            text: "Xóa khỏi danh sách"
-            contentItem: Text {
-                text: parent.text
-                color: "#ef4444"
-                font.pixelSize: 15
-                verticalAlignment: Text.AlignVCenter
-            }
-            onTriggered: MusicApp.deleteSong(songMenu.targetIndex)
-        }
-    }
-
-    Popup {
-        id: editPopup
-        width: 400
-        height: 250
-        anchors.centerIn: parent
-        modal: true
-        background: Rectangle {
-            color: "#0f111a"
-            radius: 15
-            border.color: "#334155"
-        }
-
-        property int editingIndex: -1
-
-        function openEdit(index) {
-            editingIndex = index
-            var song = MusicApp.playlist[index]
-            titleInput.text = song.title
-            artistInput.text = song.artist
-            open()
-        }
-
-        ColumnLayout {
-            anchors.fill: parent
-            anchors.margins: 20
-            spacing: 15
-
-            Text {
-                text: "Sửa thông tin bài hát"
-                color: "white"
-                font.bold: true
-                font.pixelSize: 18
+                onTriggered: editPopup.openEdit(songMenu.targetIndex)
             }
 
-            TextField {
-                id: titleInput
-                Layout.fillWidth: true
-                color: "white"
-                background: Rectangle {
-                    color: "#1e293b"
-                    radius: 8
+            MenuItem {
+                text: "Xóa khỏi danh sách"
+                contentItem: Text {
+                    text: parent.text
+                    color: "#ef4444"
+                    font.pixelSize: 15
+                    verticalAlignment: Text.AlignVCenter
                 }
+                onTriggered: MusicApp.deleteSong(songMenu.targetIndex)
+            }
+        }
+
+        Popup {
+            id: editPopup
+            width: 400
+            height: 250
+            anchors.centerIn: parent
+            modal: true
+            background: Rectangle {
+                color: "#0f111a"
+                radius: 15
+                border.color: "#334155"
             }
 
-            TextField {
-                id: artistInput
-                Layout.fillWidth: true
-                color: "white"
-                background: Rectangle {
-                    color: "#1e293b"
-                    radius: 8
+            property int editingIndex: -1
+
+            function openEdit(index) {
+                editingIndex = index
+                var song = MusicApp.playlist[index]
+                titleInput.text = song.title
+                artistInput.text = song.artist
+                open()
+            }
+
+            ColumnLayout {
+                anchors.fill: parent
+                anchors.margins: 20
+                spacing: 15
+
+                Text {
+                    text: "Sửa thông tin bài hát"
+                    color: "white"
+                    font.bold: true
+                    font.pixelSize: 18
                 }
-            }
 
-            RowLayout {
-                Layout.alignment: Qt.AlignRight
-                spacing: 10
-
-                Button {
-                    text: "Hủy"
-                    contentItem: Text {
-                        text: parent.text
-                        color: "white"
-                        horizontalAlignment: Text.AlignHCenter
-                    }
+                TextField {
+                    id: titleInput
+                    Layout.fillWidth: true
+                    color: "white"
                     background: Rectangle {
-                        color: "#334155"
+                        color: "#1e293b"
                         radius: 8
-                        implicitWidth: 80
-                        implicitHeight: 35
                     }
-                    onClicked: editPopup.close()
                 }
 
-                Button {
-                    text: "Lưu"
-                    contentItem: Text {
-                        text: parent.text
-                        color: "white"
-                        horizontalAlignment: Text.AlignHCenter
-                    }
+                TextField {
+                    id: artistInput
+                    Layout.fillWidth: true
+                    color: "white"
                     background: Rectangle {
-                        color: "#c084fc"
+                        color: "#1e293b"
                         radius: 8
-                        implicitWidth: 80
-                        implicitHeight: 35
                     }
-                    onClicked: {
-                        MusicApp.editSong(editPopup.editingIndex, titleInput.text, artistInput.text)
-                        editPopup.close()
+                }
+
+                RowLayout {
+                    Layout.alignment: Qt.AlignRight
+                    spacing: 10
+
+                    Button {
+                        text: "Hủy"
+                        contentItem: Text {
+                            text: parent.text
+                            color: "white"
+                            horizontalAlignment: Text.AlignHCenter
+                        }
+                        background: Rectangle {
+                            color: "#334155"
+                            radius: 8
+                            implicitWidth: 80
+                            implicitHeight: 35
+                        }
+                        onClicked: editPopup.close()
+                    }
+
+                    Button {
+                        text: "Lưu"
+                        contentItem: Text {
+                            text: parent.text
+                            color: "white"
+                            horizontalAlignment: Text.AlignHCenter
+                        }
+                        background: Rectangle {
+                            color: "#c084fc"
+                            radius: 8
+                            implicitWidth: 80
+                            implicitHeight: 35
+                        }
+                        onClicked: {
+                            MusicApp.editSong(editPopup.editingIndex, titleInput.text, artistInput.text)
+                            editPopup.close()
+                        }
                     }
                 }
             }

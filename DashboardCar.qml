@@ -1,8 +1,23 @@
 import QtQuick 2.15
 import QtQuick.Window 2.15
 
+
 Item {
     anchors.fill: parent
+
+    // Trong DashboardCar.qml
+    property real remainingDistance: 25.4
+    property int remainingTime: 11
+
+    Timer {
+        interval: 1000
+        running: true
+        repeat: true
+        onTriggered: {
+            if (remainingDistance > 0) remainingDistance -= 0.01
+            if (remainingTime > 0 && Math.random() > 0.8) remainingTime -= 1
+        }
+    }
     Item {
         id: mainContainer
         width: 1280; height: 480

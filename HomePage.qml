@@ -76,6 +76,7 @@ Item {
         // MINI PLAYER
         // ==========================================
         Rectangle {
+            id: miniPlayerHome
             Layout.fillWidth: true
             Layout.preferredHeight: 110
             color: "#181425"
@@ -85,8 +86,13 @@ Item {
 
             // ĐÃ THÊM DÒNG NÀY: CHỈ HIỂN THỊ KHI ĐÃ CÓ NHẠC VÀ ĐÃ BẤM PHÁT
             visible: MusicApp.playlist.length > 0 && MusicApp.hasStartedPlaying
-
+            property var playingSong: MusicApp.playingSongInfo
             property bool hasValidSong: MusicApp.playlist.length > 0 && MusicApp.currentSongIndex >= 0 && MusicApp.currentSongIndex < MusicApp.playlist.length
+
+            MouseArea {
+                anchors.fill: parent
+                onClicked: root.navigateTo("music", "MusicHub.qml")
+            }
 
             RowLayout {
                 anchors.fill: parent
@@ -169,15 +175,15 @@ Item {
                         MouseArea {
                             anchors.fill: parent
                             onClicked: (mouse) => {
-                                var newProgress = mouse.x / width
-                                MusicApp.seekToProgress(Math.min(Math.max(newProgress, 0), 1))
-                            }
+                                           var newProgress = mouse.x / width
+                                           MusicApp.seekToProgress(Math.min(Math.max(newProgress, 0), 1))
+                                       }
                             onPositionChanged: (mouse) => {
-                                if (pressed) {
-                                    var dragProgress = mouse.x / width
-                                    MusicApp.seekToProgress(Math.min(Math.max(dragProgress, 0), 1))
-                                }
-                            }
+                                                   if (pressed) {
+                                                       var dragProgress = mouse.x / width
+                                                       MusicApp.seekToProgress(Math.min(Math.max(dragProgress, 0), 1))
+                                                   }
+                                               }
                         }
                     }
                 }

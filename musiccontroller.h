@@ -18,6 +18,7 @@ class MusicController : public QObject
     Q_PROPERTY(bool isShuffle READ isShuffle WRITE setIsShuffle NOTIFY isShuffleChanged)
     Q_PROPERTY(bool isRepeat READ isRepeat WRITE setIsRepeat NOTIFY isRepeatChanged)
     Q_PROPERTY(bool hasStartedPlaying READ hasStartedPlaying NOTIFY hasStartedPlayingChanged)
+    Q_PROPERTY(QVariantMap playingSongInfo READ playingSongInfo NOTIFY playingSongInfoChanged)
 
 public:
     explicit MusicController(QObject *parent = nullptr);
@@ -30,6 +31,9 @@ public:
     bool isShuffle() const;
     bool isRepeat() const;
     bool hasStartedPlaying() const;
+
+    // ĐÂY LÀ DÒNG BỊ THIẾU MÌNH VỪA THÊM VÀO ĐỂ FIX LỖI
+    QVariantMap playingSongInfo() const;
 
     void setIsPlaying(bool playing);
     void setCurrentSongIndex(int index);
@@ -44,6 +48,7 @@ public:
     Q_INVOKABLE void seekToProgress(double progress);
 
     Q_INVOKABLE void loadPlaylist(QString type);
+    Q_INVOKABLE void loadPlayingPlaylist();
     Q_INVOKABLE void createCustomPlaylist(QString name);
 
     Q_INVOKABLE void addSong(QString title, QString artist, QString duration);
@@ -64,7 +69,8 @@ signals:
     void isShuffleChanged();
     void isRepeatChanged();
     void hasStartedPlayingChanged();
-    void showNotification(QString message); // SIGNAL MỚI ĐỂ GỌI POPUP
+    void showNotification(QString message);
+    void playingSongInfoChanged();
 
 private slots:
     void onTimerTick();
@@ -79,6 +85,7 @@ private:
     QVariantList m_customPlaylistsInfo;
 
     QString m_currentPlaylistType;
+    QString m_playingPlaylistType;
 
     bool m_isPlaying;
     int m_currentSongIndex;

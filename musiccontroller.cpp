@@ -2,9 +2,15 @@
 #include <QRandomGenerator>
 
 MusicController::MusicController(QObject *parent)
-    : QObject(parent), m_isPlaying(false), m_currentSongIndex(0),
-    m_songProgress(0.0), m_isShuffle(false), m_isRepeat(false),
-    m_hasStartedPlaying(false), m_currentSongDuration(0)
+    : QObject(parent),
+    m_playingPlaylistType(""), // FIX CẢNH BÁO: Đã sắp xếp lại đúng thứ tự khai báo
+    m_isPlaying(false),
+    m_currentSongIndex(0),
+    m_songProgress(0.0),
+    m_isShuffle(false),
+    m_isRepeat(false),
+    m_hasStartedPlaying(false),
+    m_currentSongDuration(0)
 {
     loadInitialData();
     m_timer = new QTimer(this);
@@ -53,6 +59,13 @@ void MusicController::loadPlaylist(QString type)
     updatePlaylistState();
 }
 
+void MusicController::loadPlayingPlaylist()
+{
+    if (!m_playingPlaylistType.isEmpty() && m_currentPlaylistType != m_playingPlaylistType) {
+        loadPlaylist(m_playingPlaylistType);
+    }
+}
+
 void MusicController::syncActivePlaylist()
 {
     if (m_currentPlaylistType == "usb" || m_currentPlaylistType == "all") m_usbPlaylist = m_playlist;
@@ -62,6 +75,23 @@ void MusicController::syncActivePlaylist()
         int index = m_currentPlaylistType.split("_")[1].toInt();
         if (index >= 0 && index < m_allCustomPlaylists.size()) m_allCustomPlaylists[index] = m_playlist;
     }
+}
+
+QVariantMap MusicController::playingSongInfo() const
+{
+    if (m_playingPlaylistType == "usb" || m_playingPlaylistType == "all") {
+        if (m_currentSongIndex >= 0 && m_currentSongIndex < m_usbPlaylist.count()) return m_usbPlaylist[m_currentSongIndex].toMap();
+    } else if (m_playingPlaylistType == "favorite") {
+        if (m_currentSongIndex >= 0 && m_currentSongIndex < m_favPlaylist.count()) return m_favPlaylist[m_currentSongIndex].toMap();
+    } else if (m_playingPlaylistType == "recent") {
+        if (m_currentSongIndex >= 0 && m_currentSongIndex < m_recentPlaylist.count()) return m_recentPlaylist[m_currentSongIndex].toMap();
+    } else if (m_playingPlaylistType.startsWith("custom_")) {
+        int idx = m_playingPlaylistType.split("_")[1].toInt();
+        if (idx >= 0 && idx < m_allCustomPlaylists.size()) {
+            if (m_currentSongIndex >= 0 && m_currentSongIndex < m_allCustomPlaylists[idx].count()) return m_allCustomPlaylists[idx][m_currentSongIndex].toMap();
+        }
+    }
+    return QVariantMap();
 }
 
 void MusicController::createCustomPlaylist(QString name)
@@ -84,10 +114,8 @@ void MusicController::toggleFavorite(int index)
         QString title = song["title"].toString();
         QString artist = song["artist"].toString();
 
-        // Cập nhật lên màn hình
         m_playlist[index] = song;
 
-        // BẢO VỆ CHỐNG LỖI BÓNG MA: Không bao giờ được dùng syncActivePlaylist() ghi đè m_favPlaylist
         if (m_currentPlaylistType == "usb" || m_currentPlaylistType == "all") m_usbPlaylist = m_playlist;
         else if (m_currentPlaylistType == "recent") m_recentPlaylist = m_playlist;
         else if (m_currentPlaylistType.startsWith("custom_")) {
@@ -95,7 +123,6 @@ void MusicController::toggleFavorite(int index)
             m_allCustomPlaylists[idx] = m_playlist;
         }
 
-        // ĐỒNG BỘ TIM CHO TẤT CẢ DANH SÁCH
         for (int i = 0; i < m_usbPlaylist.count(); i++) {
             QVariantMap s = m_usbPlaylist[i].toMap();
             if (s["title"] == title && s["artist"] == artist) { s["isFavorite"] = isFav; m_usbPlaylist[i] = s; }
@@ -113,7 +140,6 @@ void MusicController::toggleFavorite(int index)
             m_allCustomPlaylists[i] = cl;
         }
 
-        // Xử lý list Yêu Thích ngầm
         if (isFav) {
             bool alreadyInFav = false;
             for (const QVariant& item : m_favPlaylist) {
@@ -132,6 +158,7 @@ void MusicController::toggleFavorite(int index)
         }
 
         emit playlistChanged();
+        emit playingSongInfoChanged();
     }
 }
 
@@ -189,6 +216,7 @@ void MusicController::editSong(int index, QString title, QString artist)
         syncActivePlaylist();
         emit playlistChanged();
         emit showNotification("Đã cập nhật thông tin");
+        emit playingSongInfoChanged();
     }
 }
 
@@ -227,6 +255,7 @@ void MusicController::deleteSong(int index)
         syncActivePlaylist();
         emit playlistChanged();
         emit showNotification("Đã xóa khỏi danh sách");
+        emit playingSongInfoChanged();
     }
 }
 
@@ -239,7 +268,9 @@ void MusicController::playSong(int index)
     m_isPlaying = true;
     m_currentSongDuration = timeToSeconds(m_playlist[index].toMap()["duration"].toString());
 
-    // --- LƯU VÀO LỊCH SỬ NGHE GẦN ĐÂY ---
+    // ĐÁNH DẤU CHÍNH XÁC DANH SÁCH ĐANG ĐƯỢC PHÁT
+    m_playingPlaylistType = m_currentPlaylistType;
+
     QVariantMap playingSong = m_playlist[index].toMap();
     QString title = playingSong["title"].toString();
     QString artist = playingSong["artist"].toString();
@@ -251,7 +282,6 @@ void MusicController::playSong(int index)
         }
     }
     m_recentPlaylist.insert(0, playingSong);
-    // -----------------------------------
 
     if (!m_hasStartedPlaying) {
         m_hasStartedPlaying = true;
@@ -264,6 +294,7 @@ void MusicController::playSong(int index)
     emit currentSongIndexChanged();
     emit songProgressChanged();
     emit isPlayingChanged();
+    emit playingSongInfoChanged(); // THÔNG BÁO CHO GIAO DIỆN CẬP NHẬT
 }
 
 void MusicController::nextSong()
@@ -354,6 +385,7 @@ void MusicController::setCurrentSongIndex(int index) {
     if (m_currentSongIndex != index) {
         m_currentSongIndex = index;
         emit currentSongIndexChanged();
+        emit playingSongInfoChanged();
     }
 }
 double MusicController::songProgress() const { return m_songProgress; }

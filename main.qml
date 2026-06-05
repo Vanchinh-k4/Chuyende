@@ -32,12 +32,19 @@ Window {
         root.x = screenW * 0.02
         root.y = (screenH - root.height) / 2 // Căn giữa theo chiều dọc
 
+        // ---> THÊM ĐOẠN NÀY ĐỂ KHÓA MÀN HÌNH CHÍNH (MUSIC) <---
+        root.minimumWidth = root.width
+        root.maximumWidth = root.width
+        root.minimumHeight = root.height
+        root.maximumHeight = root.height
+
         var date = new Date()
         root.currentTimeStr = Qt.formatDateTime(date, "HH:mm")
 
         // Gọi màn hình Ô tô
         showCarWindow()
     }
+
     function navigateTo(pageId, pageUrl) {
         if (root.activePage !== pageId) {
             root.activePage = pageId
@@ -84,10 +91,8 @@ Window {
             anchors.verticalCenter: parent.verticalCenter
             spacing: 20
 
-
             Text { text: "25°C"; color: "#C3C3C3"; font.pixelSize: 14 }
             Text { text: root.currentTimeStr; color: "#C3C3C3"; font.pixelSize: 14 }
-
 
             Image { source: "qrc:/image_icons/wifi.png"; width: 25; height: 25; fillMode: Image.PreserveAspectFit }
             Image { source: "qrc:/image_icons/bluetooth.png"; width: 25; height: 25; fillMode: Image.PreserveAspectFit }
@@ -179,9 +184,7 @@ Window {
             color: "#0f111a"
             flags: Qt.Window
 
-
             DashboardCar { anchors.fill: parent }
-
 
             Connections {
                 target: innerCarWindow
@@ -202,14 +205,18 @@ Window {
 
         var screenW = Screen.desktopAvailableWidth
 
-
         // Setup khối Car: Chiếm 58% màn hình, chừa lại khe hở 1% ở giữa 2 màn hình
-        carWindowInstance.width = screenW * 0.58
+        carWindowInstance.width = screenW * 0.50
         carWindowInstance.height = root.height // Ép bằng chiều cao màn Music (520)
 
         carWindowInstance.x = root.x + root.width + (screenW * 0.01) // Xếp ngay sát bên phải
         carWindowInstance.y = root.y // Phẳng hàng tuyệt đối với màn Music
 
+        // ---> THÊM ĐOẠN NÀY ĐỂ KHÓA MÀN HÌNH CHỤP Ô TÔ <---
+        carWindowInstance.minimumWidth = carWindowInstance.width
+        carWindowInstance.maximumWidth = carWindowInstance.width
+        carWindowInstance.minimumHeight = carWindowInstance.height
+        carWindowInstance.maximumHeight = carWindowInstance.height
 
         carWindowInstance.show()
         carWindowInstance.raise()

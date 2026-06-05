@@ -78,7 +78,6 @@ qt6_add_resources(appLab06_QTInteraction "resources"
         img_Lab05/SportCarFloorShadow.png
         img_Lab05/Tacometer.png
         img_Lab05/Top_Bar.png
-
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

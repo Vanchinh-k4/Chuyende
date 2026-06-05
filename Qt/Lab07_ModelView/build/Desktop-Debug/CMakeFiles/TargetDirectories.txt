@@ -1,9 +1,0 @@
-/home/lannguyen/LapTrinhOTo/Qt/Lab07_ModelView/build/Desktop-Debug/CMakeFiles/Lab07_ModelView.dir
-/home/lannguyen/LapTrinhOTo/Qt/Lab07_ModelView/build/Desktop-Debug/CMakeFiles/edit_cache.dir
-/home/lannguyen/LapTrinhOTo/Qt/Lab07_ModelView/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
-/home/lannguyen/LapTrinhOTo/Qt/Lab07_ModelView/build/Desktop-Debug/CMakeFiles/list_install_components.dir
-/home/lannguyen/LapTrinhOTo/Qt/Lab07_ModelView/build/Desktop-Debug/CMakeFiles/install.dir
-/home/lannguyen/LapTrinhOTo/Qt/Lab07_ModelView/build/Desktop-Debug/CMakeFiles/install/local.dir
-/home/lannguyen/LapTrinhOTo/Qt/Lab07_ModelView/build/Desktop-Debug/CMakeFiles/install/strip.dir
-/home/lannguyen/LapTrinhOTo/Qt/Lab07_ModelView/build/Desktop-Debug/CMakeFiles/Lab07_ModelView_autogen_timestamp_deps.dir
-/home/lannguyen/LapTrinhOTo/Qt/Lab07_ModelView/build/Desktop-Debug/CMakeFiles/Lab07_ModelView_autogen.dir

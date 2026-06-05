@@ -1,4 +1,0 @@
-# Hashes of file build rules.
-aec81628b96cd31060e0f36b2f0b13eb CMakeFiles/Serial_demo_Lab7_autogen
-aec81628b96cd31060e0f36b2f0b13eb CMakeFiles/Serial_demo_Lab7_autogen_timestamp_deps
-fbd998958d8478942dc70563385d3156 Serial_demo_Lab7_autogen/timestamp

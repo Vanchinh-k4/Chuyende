@@ -17,6 +17,8 @@ int main(int argc, char *argv[])
     // 1. Khởi tạo các Controller
     DashboardController controller;
     MusicController musicCtrl; // THÊM DÒNG NÀY
+    QObject::connect(&musicCtrl, &MusicController::requestCommandESP,
+                     &controller, &DashboardController::sendCommandToESP);
 
     // 2. Bơm các Controller vào môi trường QML
     engine.rootContext()->setContextProperty("myController", &controller);

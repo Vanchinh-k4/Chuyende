@@ -299,6 +299,7 @@ void MusicController::playSong(int index)
 
 void MusicController::nextSong()
 {
+    emit requestCommandESP("next");
     if (m_playlist.isEmpty()) { setIsPlaying(false); return; }
     if (m_isRepeat) playSong(m_currentSongIndex);
     else if (m_isShuffle) {
@@ -315,6 +316,7 @@ void MusicController::nextSong()
 
 void MusicController::prevSong()
 {
+    emit requestCommandESP("prev");
     if (m_playlist.isEmpty()) { setIsPlaying(false); return; }
     int prevIdx = m_currentSongIndex - 1;
     if (prevIdx < 0) prevIdx = m_playlist.count() - 1;
@@ -354,6 +356,20 @@ void MusicController::updatePlaylistState()
     emit playlistChanged();
 }
 
+void MusicController::setIsPlaying(bool playing) {
+    if (m_isPlaying != playing) {
+        m_isPlaying = playing;
+        if (m_isPlaying) {
+            m_timer->start(1000);
+            emit requestCommandESP("play");  // <--- THÊM DÒNG NÀY
+        } else {
+            m_timer->stop();
+            emit requestCommandESP("pause"); // <--- THÊM DÒNG NÀY
+        }
+        emit isPlayingChanged();
+    }
+}
+
 int MusicController::timeToSeconds(QString timeStr)
 {
     QStringList parts = timeStr.split(":");
@@ -372,14 +388,14 @@ QVariantList MusicController::playlist() const { return m_playlist; }
 QVariantList MusicController::customPlaylists() const { return m_customPlaylistsInfo; }
 bool MusicController::isPlaying() const { return m_isPlaying; }
 bool MusicController::hasStartedPlaying() const { return m_hasStartedPlaying; }
-void MusicController::setIsPlaying(bool playing) {
-    if (m_isPlaying != playing) {
-        m_isPlaying = playing;
-        if (m_isPlaying) m_timer->start(1000);
-        else m_timer->stop();
-        emit isPlayingChanged();
-    }
-}
+// void MusicController::setIsPlaying(bool playing) {
+//     if (m_isPlaying != playing) {
+//         m_isPlaying = playing;
+//         if (m_isPlaying) m_timer->start(1000);
+//         else m_timer->stop();
+//         emit isPlayingChanged();
+//     }
+// }
 int MusicController::currentSongIndex() const { return m_currentSongIndex; }
 void MusicController::setCurrentSongIndex(int index) {
     if (m_currentSongIndex != index) {

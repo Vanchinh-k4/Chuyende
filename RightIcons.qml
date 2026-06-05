@@ -43,7 +43,9 @@ Item {
         anchors.topMargin: 40
     }
     Image {
-        source: "qrc:/icons-right/light-dimmed.svg"
+        source: myController.dimLight
+                        ?"qrc:/icons-right/light-dimmed.svg"
+                        :"qrc:/icons-right/light-dimmed2.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
         anchors.right: parent.right
         anchors.rightMargin: 210
@@ -61,7 +63,9 @@ Item {
         anchors.topMargin: 80
     }
     Image {
-        source: "qrc:/icons-right/light-fog.svg"
+        source: myController.fogLight
+                        ?"qrc:/icons-right/light-fog.svg"
+                        :"qrc:/icons-right/light-fog2.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
         anchors.right: parent.right
         anchors.rightMargin: 130

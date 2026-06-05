@@ -103,6 +103,7 @@ Testing/
 *.pch
 *.ipch
 *.dSYM/
+.o
 
 # C/C++ lab executable outputs (no extension)
 Cpp/Lab*/lab*

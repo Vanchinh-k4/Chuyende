@@ -1,0 +1,39 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>Common/QSlider.qml</file>
+        <file>Common/QIndicator.qml</file>
+        <file>Common/QButton.qml</file>
+        <file>img_RIO/IMG_RIO/Img/asl_stylized_off.png</file>
+        <file>img_RIO/IMG_RIO/Img/asl_stylized_on.png</file>
+        <file>img_RIO/IMG_RIO/Img/battery_bar_empty.png</file>
+        <file>img_RIO/IMG_RIO/Img/battery_bar_fill_only.png</file>
+        <file>img_RIO/IMG_RIO/Img/car_1.png</file>
+        <file>img_RIO/IMG_RIO/Img/car_1.png</file>
+        <file>img_RIO/IMG_RIO/Img/car_door_left.png</file>
+        <file>img_RIO/IMG_RIO/Img/car_door_right.png</file>
+        <file>img_RIO/IMG_RIO/Img/ev_energy_gauge.png</file>
+        <file>img_RIO/IMG_RIO/Img/ev_speedo.png</file>
+        <file>img_RIO/IMG_RIO/Img/ev_speedo_1.png</file>
+        <file>img_RIO/IMG_RIO/Img/hazard_stylized_off.png</file>
+        <file>img_RIO/IMG_RIO/Img/hazard_stylized_on.png</file>
+        <file>img_RIO/IMG_RIO/Img/light_cos_off.png</file>
+        <file>img_RIO/IMG_RIO/Img/light_cos_on.png</file>
+        <file>img_RIO/IMG_RIO/Img/light_fog_off.png</file>
+        <file>img_RIO/IMG_RIO/Img/light_fog_on.png</file>
+        <file>img_RIO/IMG_RIO/Img/light_pha_off.png</file>
+        <file>img_RIO/IMG_RIO/Img/light_pha_on.png</file>
+        <file>img_RIO/IMG_RIO/Img/modern_panel_2.png</file>
+        <file>img_RIO/IMG_RIO/Img/power_bar.png</file>
+        <file>img_RIO/IMG_RIO/Img/rio_logo.png</file>
+        <file>img_RIO/IMG_RIO/Img/seatbelt_black.png</file>
+        <file>img_RIO/IMG_RIO/Img/seatbelt_red.png</file>
+        <file>img_RIO/IMG_RIO/Img/tire_status_normal.png</file>
+        <file>img_RIO/IMG_RIO/Img/tire_status_warning.png</file>
+        <file>img_RIO/IMG_RIO/Img/turn_signal_left_black.png</file>
+        <file>img_RIO/IMG_RIO/Img/turn_signal_left_green.png</file>
+        <file>img_RIO/IMG_RIO/Img/turn_signal_right_black.png</file>
+        <file>img_RIO/IMG_RIO/Img/turn_signal_right_green.png</file>
+        <file>img_RIO/IMG_RIO/Img/warning_frame.png</file>
+    </qresource>
+</RCC>

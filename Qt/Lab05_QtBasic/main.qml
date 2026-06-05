@@ -180,7 +180,7 @@ import QtGraphicalEffects 1.15
                 width: panelImg.width * 0.2
                 height: panelImg.height * 0.6
                 color: "transparent"
-                property real baseSize: width * 0.12   // 🔥 đặt ở đây
+                property real baseSize: width * 0.12  
 
                 scale: 1.6   // Zoom without change layout
                 transformOrigin: Item.Center

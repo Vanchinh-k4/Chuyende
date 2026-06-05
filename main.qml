@@ -5,24 +5,13 @@ import QtQuick.Layouts 1.15
 
 Window {
     id: root
-    width: 1000
-    height: 550
-
-    minimumWidth: 1000
-    maximumWidth: 1000
-    minimumHeight: 550
-    maximumHeight: 550
-
     visible: true
     title: "Nhóm 3 - Màn Hình Giải Trí"
     color: "#0b0f19"
 
     property string activePage: "home"
-
-    // --- BIẾN REAL-TIME CHO ĐỒNG HỒ ---
     property string currentTimeStr: "00:00"
 
-    // Timer cập nhật Giờ mỗi giây
     Timer {
         interval: 1000
         running: true
@@ -33,8 +22,19 @@ Window {
         }
     }
 
+    // =========================================================
+    // 1. TỰ ĐỘNG CĂN CHỈNH MÀN MUSIC (BÊN TRÁI)
+    // =========================================================
     Component.onCompleted: {
-        // Khởi tạo giờ ngay khi mở app
+        var screenW = Screen.desktopAvailableWidth
+        var screenH = Screen.desktopAvailableHeight
+
+        // Setup khối Music: Chiếm 38% màn hình, lùi vào lề 2%
+        root.width = screenW * 0.5
+        root.height = 900  // Chiều cao chuẩn ôm vừa khít giao diện
+        root.x = screenW * 0.02
+        root.y = (screenH - root.height) / 2 // Căn giữa theo chiều dọc
+
         var date = new Date()
         root.currentTimeStr = Qt.formatDateTime(date, "HH:mm")
         showCarWindow()
@@ -84,31 +84,11 @@ Window {
             anchors.verticalCenter: parent.verticalCenter
             spacing: 20
 
-            // NHIỆT ĐỘ TĨNH
-            Text {
-                text: "25°C"
-                color: "#C3C3C3"
-                font.pixelSize: 14
-            }
-            // GIỜ REAL-TIME
-            Text {
-                text: root.currentTimeStr
-                color: "#C3C3C3"
-                font.pixelSize: 14
-            }
+            Text { text: "25°C"; color: "#C3C3C3"; font.pixelSize: 14 }
+            Text { text: root.currentTimeStr; color: "#C3C3C3"; font.pixelSize: 14 }
 
-            Image {
-                source: "qrc:/image_icons/wifi.png"
-                width: 25
-                height: 25
-                fillMode: Image.PreserveAspectFit
-            }
-            Image {
-                source: "qrc:/image_icons/bluetooth.png"
-                width: 25
-                height: 25
-                fillMode: Image.PreserveAspectFit
-            }
+            Image { source: "qrc:/image_icons/wifi.png"; width: 25; height: 25; fillMode: Image.PreserveAspectFit }
+            Image { source: "qrc:/image_icons/bluetooth.png"; width: 25; height: 25; fillMode: Image.PreserveAspectFit }
         }
     }
 
@@ -180,39 +160,23 @@ Window {
         anchors.right: rightBar.left
         initialItem: "HomePage.qml"
 
-        replaceEnter: Transition {
-            PropertyAnimation { property: "opacity"; from: 0.0; to: 1.0; duration: 250 }
-        }
-        replaceExit: Transition {
-            PropertyAnimation { property: "opacity"; from: 1.0; to: 0.0; duration: 250 }
-        }
+        replaceEnter: Transition { PropertyAnimation { property: "opacity"; from: 0.0; to: 1.0; duration: 250 } }
+        replaceExit: Transition { PropertyAnimation { property: "opacity"; from: 1.0; to: 0.0; duration: 250 } }
     }
 
-    // ==========================================
-    // WINDOW MÀN HÌNH ĐIỀU KHIỂN Ô TÔ (ĐỘC LẬP)
-    // ==========================================
+    // =========================================================
+    // 2. WINDOW MÀN HÌNH ĐIỀU KHIỂN Ô TÔ (BÊN PHẢI)
+    // =========================================================
     Component {
         id: carWindowComponent
         Window {
             id: innerCarWindow
-            width: 1280
-            height: 480
-
-            minimumWidth: 1280
-            maximumWidth: 1280
-            minimumHeight: 480
-            maximumHeight: 480
-
             title: "Nhóm 3 - Bảng Điều Khiển Xe"
             color: "#0f111a"
+            flags: Qt.Window
 
-            flags: Qt.Window | Qt.WindowStaysOnTopHint
+            DashboardCar { anchors.fill: parent }
 
-            DashboardCar {
-                anchors.fill: parent
-            }
-
-            // FIX TRIỆT ĐỂ LỖI ĐỎ BẰNG CONNECTIONS
             Connections {
                 target: innerCarWindow
                 function onClosing(closeEvent) {
@@ -229,6 +193,16 @@ Window {
         if (carWindowInstance === null) {
             carWindowInstance = carWindowComponent.createObject(null)
         }
+
+        var screenW = Screen.desktopAvailableWidth
+
+        // Setup khối Car: Chiếm 58% màn hình, chừa lại khe hở 1% ở giữa 2 màn hình
+        carWindowInstance.width = screenW * 0.58
+        carWindowInstance.height = root.height // Ép bằng chiều cao màn Music (520)
+
+        carWindowInstance.x = root.x + root.width + (screenW * 0.01) // Xếp ngay sát bên phải
+        carWindowInstance.y = root.y // Phẳng hàng tuyệt đối với màn Music
+
         carWindowInstance.show()
         carWindowInstance.raise()
         carWindowInstance.requestActivate()

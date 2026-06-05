@@ -72,6 +72,17 @@ Item {
             model: MusicApp.playlist
             clip: true
             spacing: 0
+            ScrollBar.vertical: ScrollBar {
+                id: vbar
+                policy: ScrollBar.AsNeeded
+                width: 6
+                background: Item {}
+                contentItem: Rectangle {
+                    implicitWidth: 6
+                    radius: 3
+                    color: vbar.pressed ? "#c084fc" : (vbar.hovered ? "#475569" : "#1e293b")
+                }
+            }
 
             delegate: Item {
                 id: delegateWrapper

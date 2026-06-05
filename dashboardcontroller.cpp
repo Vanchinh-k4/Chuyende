@@ -19,6 +19,8 @@ void DashboardController::connectToESP() {
 
         if (serial->open(QIODevice::ReadWrite)) {
             qDebug() << "Đã kết nối ESP32 tại cổng:" << info.portName();
+            serial->write("pause\n");
+            serial->flush();
             return;
         }
     }
@@ -42,6 +44,21 @@ void DashboardController::readSerialData() {
             }
             if (obj.contains("tacho")) {
                 setTacho(obj["tacho"].toInt());
+            }
+            if (obj.contains("turnLeft")) {
+                setTurnLeft(obj["turnLeft"].toBool());
+            }
+            if (obj.contains("turnRight")) {
+                setTurnRight(obj["turnRight"].toBool());
+            }
+            if (obj.contains("hiBeam")) {
+                setHiBeam(obj["hiBeam"].toBool());
+            }
+            if (obj.contains("engineOil")) {
+                setEngineOil(obj["engineOil"].toBool());
+            }
+            if (obj.contains("battery")) {
+                setBattery(obj["battery"].toBool());
             }
         }
     }

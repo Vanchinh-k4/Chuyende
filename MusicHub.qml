@@ -35,7 +35,7 @@ Item {
                     spacing: 15
 
                     Text {
-                        text: "Thư viện của Lực"
+                        text: "Trung Tâm Âm Nhạc"
                         color: "white"
                         // TỰ GIẢM SIZE CHỮ
                         font.pixelSize: hubRoot.width < 900 ? 18 : 22
@@ -228,6 +228,22 @@ Item {
                         clip: true
                         spacing: 5
 
+                        ScrollBar.vertical: ScrollBar {
+                            id: vbar
+                            policy: ScrollBar.AsNeeded
+                            width: 6 // Làm thanh cuộn mỏng lại cho thanh lịch
+
+                            // QUAN TRỌNG NHẤT: Xóa cái nền (track) mặc định của Qt
+                            background: Item {}
+
+                            contentItem: Rectangle {
+                                implicitWidth: 6
+                                radius: 3
+                                // Bình thường màu xám tối chìm vào nền. Hover/Kéo sẽ sáng lên.
+                                color: vbar.pressed ? "#c084fc" : (vbar.hovered ? "#475569" : "#1e293b")
+                            }
+                        }
+
                         delegate: Rectangle {
                             width: customPlaylistsView.width
                             height: 45
@@ -281,9 +297,9 @@ Item {
         Rectangle {
             id: miniPlayer
             Layout.fillWidth: true
-            Layout.preferredHeight: 90
+            Layout.preferredHeight: 70 // THU NHỎ CHIỀU CAO (Từ 90 -> 70)
             color: "#181425"
-            radius: 25
+            radius: 20 // Bo góc nhẹ lại cho hợp với chiều cao mới
             border.color: "#1e293b"
             border.width: 1
             visible: MusicApp.playlist.length > 0 && MusicApp.hasStartedPlaying
@@ -301,23 +317,24 @@ Item {
 
             RowLayout {
                 anchors.fill: parent
-                anchors.margins: 15
-                anchors.leftMargin: hubRoot.width < 900 ? 10 : 20
-                anchors.rightMargin: hubRoot.width < 900 ? 10 : 20
-                spacing: hubRoot.width < 900 ? 15 : 25
+                anchors.margins: 10 // Bóp margin lại cho đỡ tốn diện tích
+                anchors.leftMargin: hubRoot.width < 900 ? 10 : 15
+                anchors.rightMargin: hubRoot.width < 900 ? 10 : 15
+                spacing: hubRoot.width < 900 ? 10 : 20
 
+                // 1. THU NHỎ KHỐI ICON MUSIC
                 Rectangle {
-                    width: 60
-                    height: 60
-                    radius: 15
+                    width: 45 // Từ 60 -> 45
+                    height: 45 // Từ 60 -> 45
+                    radius: 12
                     gradient: Gradient {
                         GradientStop { position: 0.0; color: "#c084fc" }
                         GradientStop { position: 1.0; color: "#db2777" }
                     }
                     Image {
                         source: "qrc:/image_icons/music.png"
-                        width: 30
-                        height: 30
+                        width: 24 // Từ 30 -> 24
+                        height: 24 // Từ 30 -> 24
                         anchors.centerIn: parent
                         RotationAnimator on rotation {
                             running: MusicApp.isPlaying
@@ -329,32 +346,33 @@ Item {
                     }
                 }
 
+                // 2. THU NHỎ FONT CHỮ
                 Column {
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignVCenter
-                    spacing: 5
+                    spacing: 3 // Kéo 2 dòng chữ lại gần nhau
                     Text {
                         text: miniPlayer.hasValidSong ? MusicApp.playlist[MusicApp.currentSongIndex].title : ""
                         color: "white"
                         font.bold: true
-                        font.pixelSize: 18
+                        font.pixelSize: 15 // Từ 18 -> 15
                         elide: Text.ElideRight
                         width: parent.width
                     }
                     Text {
                         text: miniPlayer.hasValidSong ? MusicApp.playlist[MusicApp.currentSongIndex].artist : ""
                         color: "#94a3b8"
-                        font.pixelSize: 14
+                        font.pixelSize: 12 // Từ 14 -> 12
                         elide: Text.ElideRight
                         width: parent.width
                     }
                     Item {
                         width: parent.width * 0.8
-                        height: 10
+                        height: 8
                         Rectangle {
                             anchors.centerIn: parent
                             width: parent.width
-                            height: 4
+                            height: 3 // Thanh chạy mỏng lại một chút
                             color: "#334155"
                             radius: 2
                             Rectangle {
@@ -370,12 +388,13 @@ Item {
                     }
                 }
 
+                // 3. THU NHỎ CÁC NÚT ĐIỀU KHIỂN
                 Row {
-                    spacing: hubRoot.width < 900 ? 10 : 20
+                    spacing: hubRoot.width < 900 ? 10 : 15
                     Layout.alignment: Qt.AlignVCenter
 
                     Item {
-                        width: 40; height: 40
+                        width: 30; height: 30 // Từ 40 -> 30
                         scale: mousePrevMini.pressed ? 0.8 : (mousePrevMini.containsMouse ? 1.1 : 1.0)
                         Behavior on scale { NumberAnimation { duration: 100 } }
                         Image { source: "qrc:/image_icons/previous.png"; anchors.fill: parent }
@@ -388,7 +407,7 @@ Item {
                     }
 
                     Item {
-                        width: 40; height: 40
+                        width: 30; height: 30 // Từ 40 -> 30
                         scale: mousePlayMini.pressed ? 0.8 : (mousePlayMini.containsMouse ? 1.1 : 1.0)
                         Behavior on scale { NumberAnimation { duration: 100 } }
                         Image { source: MusicApp.isPlaying ? "qrc:/image_icons/pause.png" : "qrc:/image_icons/play.png"; anchors.fill: parent }
@@ -401,7 +420,7 @@ Item {
                     }
 
                     Item {
-                        width: 40; height: 40
+                        width: 30; height: 30 // Từ 40 -> 30
                         scale: mouseNextMini.pressed ? 0.8 : (mouseNextMini.containsMouse ? 1.1 : 1.0)
                         Behavior on scale { NumberAnimation { duration: 100 } }
                         Image { source: "qrc:/image_icons/next.png"; anchors.fill: parent }
@@ -416,7 +435,6 @@ Item {
             }
         }
     }
-
     Popup {
         id: createPlaylistPopup
         width: 400

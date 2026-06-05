@@ -77,7 +77,7 @@ Item {
                 anchors.fill: parent
                 anchors.leftMargin: 32
                 anchors.rightMargin: 16
-                placeholderText: "我爱你"
+                placeholderText: ""
                 color: "white"
                 font.pixelSize: 16
                 placeholderTextColor: "#ffffff"

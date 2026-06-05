@@ -14,10 +14,10 @@ EQ            = =
 
 CC            = gcc
 CXX           = g++
-DEFINES       = -DQT_QML_DEBUG -DQT_LOCATION_LIB -DQT_POSITIONINGQUICK_LIB -DQT_QUICK_LIB -DQT_OPENGL_LIB -DQT_WIDGETS_LIB -DQT_GUI_LIB -DQT_QML_LIB -DQT_QMLINTEGRATION_LIB -DQT_NETWORK_LIB -DQT_POSITIONING_LIB -DQT_CORE_LIB
+DEFINES       = -DQT_QML_DEBUG -DQT_LOCATION_LIB -DQT_POSITIONINGQUICK_LIB -DQT_QUICK_LIB -DQT_OPENGL_LIB -DQT_WIDGETS_LIB -DQT_GUI_LIB -DQT_QML_LIB -DQT_QMLINTEGRATION_LIB -DQT_NETWORK_LIB -DQT_POSITIONING_LIB -DQT_SERIALPORT_LIB -DQT_CORE_LIB
 CFLAGS        = -pipe -g -Wall -Wextra -fPIC -D_REENTRANT $(DEFINES)
 CXXFLAGS      = -pipe -g -Wall -Wextra -fPIC -D_REENTRANT $(DEFINES)
-INCPATH       = -I../../../Navigation_HMI -I. -I/home/nhat/Qt/6.11.1/gcc_64/include -I/home/nhat/Qt/6.11.1/gcc_64/include/QtLocation -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioningQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtOpenGL -I/home/nhat/Qt/6.11.1/gcc_64/include/QtWidgets -I/home/nhat/Qt/6.11.1/gcc_64/include/QtGui -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQml -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQmlIntegration -I/home/nhat/Qt/6.11.1/gcc_64/include/QtNetwork -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioning -I/home/nhat/Qt/6.11.1/gcc_64/include/QtCore -I. -I/home/nhat/Qt/6.11.1/gcc_64/mkspecs/linux-g++
+INCPATH       = -I../../../Navigation_HMI -I. -I/home/nhat/Qt/6.11.1/gcc_64/include -I/home/nhat/Qt/6.11.1/gcc_64/include/QtLocation -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioningQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtOpenGL -I/home/nhat/Qt/6.11.1/gcc_64/include/QtWidgets -I/home/nhat/Qt/6.11.1/gcc_64/include/QtGui -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQml -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQmlIntegration -I/home/nhat/Qt/6.11.1/gcc_64/include/QtNetwork -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioning -I/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort -I/home/nhat/Qt/6.11.1/gcc_64/include/QtCore -I. -I/home/nhat/Qt/6.11.1/gcc_64/mkspecs/linux-g++
 QMAKE         = /home/nhat/Qt/6.11.1/gcc_64/bin/qmake
 DEL_FILE      = rm -f
 CHK_DIR_EXISTS= test -d
@@ -37,10 +37,10 @@ MOVE          = mv -f
 TAR           = tar -cf
 COMPRESS      = gzip -9f
 DISTNAME      = Navigation_HMI1.0.0
-DISTDIR = /home/nhat/projects/qt/Navigation_HMI/build/Desktop_Qt_6_11_1-Debug/.tmp/Navigation_HMI1.0.0
+DISTDIR = /home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Navigation_HMI/build/Desktop_Qt_6_11_1-Debug/.tmp/Navigation_HMI1.0.0
 LINK          = g++
 LFLAGS        = -Wl,-rpath,/home/nhat/Qt/6.11.1/gcc_64/lib -Wl,-rpath-link,/home/nhat/Qt/6.11.1/gcc_64/lib
-LIBS          = $(SUBLIBS) /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Location.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6PositioningQuick.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Quick.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6OpenGL.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Widgets.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Gui.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Qml.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Network.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Positioning.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Core.so -lpthread -lGL   
+LIBS          = $(SUBLIBS) /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Location.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6PositioningQuick.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Quick.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6OpenGL.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Widgets.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Gui.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Qml.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Network.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Positioning.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6SerialPort.so /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Core.so -lpthread -lGL   
 AR            = ar cqs
 RANLIB        = 
 SED           = sed
@@ -53,20 +53,12 @@ OBJECTS_DIR   = ./
 ####### Files
 
 SOURCES       = ../../backend/Controller.cpp \
-		../../backend/gpsmanager.cpp \
-		../../backend/navigationmanager.cpp \
 		../../main.cpp qrc_qml.cpp \
-		moc_Controller.cpp \
-		moc_gpsmanager.cpp \
-		moc_navigationmanager.cpp
+		moc_Controller.cpp
 OBJECTS       = Controller.o \
-		gpsmanager.o \
-		navigationmanager.o \
 		main.o \
 		qrc_qml.o \
-		moc_Controller.o \
-		moc_gpsmanager.o \
-		moc_navigationmanager.o
+		moc_Controller.o
 DIST          = /home/nhat/Qt/6.11.1/gcc_64/mkspecs/features/spec_pre.prf \
 		/home/nhat/Qt/6.11.1/gcc_64/mkspecs/common/unix.conf \
 		/home/nhat/Qt/6.11.1/gcc_64/mkspecs/common/linux.conf \
@@ -272,11 +264,7 @@ DIST          = /home/nhat/Qt/6.11.1/gcc_64/mkspecs/features/spec_pre.prf \
 		/home/nhat/Qt/6.11.1/gcc_64/mkspecs/features/exceptions.prf \
 		/home/nhat/Qt/6.11.1/gcc_64/mkspecs/features/yacc.prf \
 		/home/nhat/Qt/6.11.1/gcc_64/mkspecs/features/lex.prf \
-		../../../../Navigation_HMI.pro ../../backend/Controller.h \
-		../../backend/gpsmanager.h \
-		../../backend/navigationmanager.h ../../backend/Controller.cpp \
-		../../backend/gpsmanager.cpp \
-		../../backend/navigationmanager.cpp \
+		../../../../Navigation_HMI.pro ../../backend/Controller.h ../../backend/Controller.cpp \
 		../../main.cpp
 QMAKE_TARGET  = Navigation_HMI
 DESTDIR       = 
@@ -505,6 +493,7 @@ Makefile: ../../Navigation_HMI.pro /home/nhat/Qt/6.11.1/gcc_64/mkspecs/linux-g++
 		/home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Qml.prl \
 		/home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Network.prl \
 		/home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Positioning.prl \
+		/home/nhat/Qt/6.11.1/gcc_64/lib/libQt6SerialPort.prl \
 		/home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Core.prl
 	$(QMAKE) -o Makefile ../../Navigation_HMI.pro -spec linux-g++ CONFIG+=debug CONFIG+=qml_debug
 /home/nhat/Qt/6.11.1/gcc_64/mkspecs/features/spec_pre.prf:
@@ -723,6 +712,7 @@ Makefile: ../../Navigation_HMI.pro /home/nhat/Qt/6.11.1/gcc_64/mkspecs/linux-g++
 /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Qml.prl:
 /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Network.prl:
 /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Positioning.prl:
+/home/nhat/Qt/6.11.1/gcc_64/lib/libQt6SerialPort.prl:
 /home/nhat/Qt/6.11.1/gcc_64/lib/libQt6Core.prl:
 qmake: FORCE
 	@$(QMAKE) -o Makefile ../../Navigation_HMI.pro -spec linux-g++ CONFIG+=debug CONFIG+=qml_debug
@@ -740,8 +730,8 @@ distdir: FORCE
 	$(COPY_FILE) --parents $(DIST) $(DISTDIR)/
 	$(COPY_FILE) --parents ../../qml.qrc $(DISTDIR)/
 	$(COPY_FILE) --parents /home/nhat/Qt/6.11.1/gcc_64/mkspecs/features/data/dummy.cpp $(DISTDIR)/
-	$(COPY_FILE) --parents ../../backend/Controller.h ../../backend/gpsmanager.h ../../backend/navigationmanager.h $(DISTDIR)/
-	$(COPY_FILE) --parents ../../backend/Controller.cpp ../../backend/gpsmanager.cpp ../../backend/navigationmanager.cpp ../../main.cpp $(DISTDIR)/
+	$(COPY_FILE) --parents ../../backend/Controller.h $(DISTDIR)/
+	$(COPY_FILE) --parents ../../backend/Controller.cpp ../../main.cpp $(DISTDIR)/
 
 
 clean: compiler_clean 
@@ -852,9 +842,9 @@ compiler_moc_predefs_clean:
 moc_predefs.h: /home/nhat/Qt/6.11.1/gcc_64/mkspecs/features/data/dummy.cpp
 	g++ -pipe -g -Wall -Wextra -fPIC -dM -E -o moc_predefs.h /home/nhat/Qt/6.11.1/gcc_64/mkspecs/features/data/dummy.cpp
 
-compiler_moc_header_make_all: moc_Controller.cpp moc_gpsmanager.cpp moc_navigationmanager.cpp
+compiler_moc_header_make_all: moc_Controller.cpp
 compiler_moc_header_clean:
-	-$(DEL_FILE) moc_Controller.cpp moc_gpsmanager.cpp moc_navigationmanager.cpp
+	-$(DEL_FILE) moc_Controller.cpp
 moc_Controller.cpp: ../../backend/Controller.h \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QObject \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject.h \
@@ -969,241 +959,19 @@ moc_Controller.cpp: ../../backend/Controller.h \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbindingstorage.h \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QTimer \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtimer.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/QSerialPort \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/qserialport.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiodevice.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qspan.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20iterator.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qproperty.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qshareddata.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qpropertyprivate.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/qserialportglobal.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/qtserialportexports.h \
 		moc_predefs.h \
 		/home/nhat/Qt/6.11.1/gcc_64/libexec/moc
-	/home/nhat/Qt/6.11.1/gcc_64/libexec/moc $(DEFINES) --include /home/nhat/projects/qt/Navigation_HMI/build/Desktop_Qt_6_11_1-Debug/moc_predefs.h -I/home/nhat/Qt/6.11.1/gcc_64/mkspecs/linux-g++ -I/home/nhat/projects/qt/Navigation_HMI -I/home/nhat/Qt/6.11.1/gcc_64/include -I/home/nhat/Qt/6.11.1/gcc_64/include/QtLocation -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioningQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtOpenGL -I/home/nhat/Qt/6.11.1/gcc_64/include/QtWidgets -I/home/nhat/Qt/6.11.1/gcc_64/include/QtGui -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQml -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQmlIntegration -I/home/nhat/Qt/6.11.1/gcc_64/include/QtNetwork -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioning -I/home/nhat/Qt/6.11.1/gcc_64/include/QtCore -I. -I/usr/include/c++/12 -I/usr/include/x86_64-linux-gnu/c++/12 -I/usr/include/c++/12/backward -I/usr/lib/gcc/x86_64-linux-gnu/12/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include ../../backend/Controller.h -o moc_Controller.cpp
-
-moc_gpsmanager.cpp: ../../backend/gpsmanager.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QObject \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qnamespace.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qglobal.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcoreglobal.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtversionchecks.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtconfiginclude.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qconfig.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcore-config.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtconfigmacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompilerdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qprocessordetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsystemdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcoreexports.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationmarkers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtclasshelpermacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtpreprocessorsupport.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qassert.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtnoop.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtypes.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtversion.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtypeinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainerfwd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsysinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlogging.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qflags.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompare_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbasicatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qatomic_cxx11.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qgenericatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qyieldcpu.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qconstructormacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdarwinhelpers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qexceptionhandling.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qforeach.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qttypetraits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfunctionpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qglobalstatic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmalloc.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qminmax.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qnumeric.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20type_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qoverload.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qswap.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtenvironmentvariables.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtresource.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qttranslation.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qversiontagging.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompare.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstdlibdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcomparehelpers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtmetamacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfunctionaltools_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstring.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qchar.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearray.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qrefcount.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydata.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qpair.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydatapointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydataops.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainertools_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qxptype_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q23type_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20functional.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20memory.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringfwd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlatin1stringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qanystringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qutf8stringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringtokenizer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringbuilder.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter_base.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qhashfunctions.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiterator.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearraylist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringlist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20bit.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsimd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringmatcher.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcoreevent.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbasictimer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qabstracteventdispatcher.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qeventloop.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdeadlinetimer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmetatype.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdatastream.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiodevicebase.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qscopedpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfloat16.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmath.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtformat_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiterable.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtaggedpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmetacontainer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainerinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qscopeguard.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbindingstorage.h \
-		moc_predefs.h \
-		/home/nhat/Qt/6.11.1/gcc_64/libexec/moc
-	/home/nhat/Qt/6.11.1/gcc_64/libexec/moc $(DEFINES) --include /home/nhat/projects/qt/Navigation_HMI/build/Desktop_Qt_6_11_1-Debug/moc_predefs.h -I/home/nhat/Qt/6.11.1/gcc_64/mkspecs/linux-g++ -I/home/nhat/projects/qt/Navigation_HMI -I/home/nhat/Qt/6.11.1/gcc_64/include -I/home/nhat/Qt/6.11.1/gcc_64/include/QtLocation -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioningQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtOpenGL -I/home/nhat/Qt/6.11.1/gcc_64/include/QtWidgets -I/home/nhat/Qt/6.11.1/gcc_64/include/QtGui -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQml -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQmlIntegration -I/home/nhat/Qt/6.11.1/gcc_64/include/QtNetwork -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioning -I/home/nhat/Qt/6.11.1/gcc_64/include/QtCore -I. -I/usr/include/c++/12 -I/usr/include/x86_64-linux-gnu/c++/12 -I/usr/include/c++/12/backward -I/usr/lib/gcc/x86_64-linux-gnu/12/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include ../../backend/gpsmanager.h -o moc_gpsmanager.cpp
-
-moc_navigationmanager.cpp: ../../backend/navigationmanager.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QObject \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qnamespace.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qglobal.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcoreglobal.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtversionchecks.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtconfiginclude.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qconfig.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcore-config.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtconfigmacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompilerdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qprocessordetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsystemdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcoreexports.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationmarkers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtclasshelpermacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtpreprocessorsupport.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qassert.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtnoop.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtypes.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtversion.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtypeinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainerfwd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsysinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlogging.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qflags.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompare_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbasicatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qatomic_cxx11.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qgenericatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qyieldcpu.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qconstructormacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdarwinhelpers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qexceptionhandling.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qforeach.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qttypetraits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfunctionpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qglobalstatic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmalloc.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qminmax.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qnumeric.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20type_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qoverload.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qswap.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtenvironmentvariables.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtresource.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qttranslation.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qversiontagging.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompare.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstdlibdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcomparehelpers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtmetamacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfunctionaltools_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstring.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qchar.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearray.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qrefcount.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydata.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qpair.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydatapointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydataops.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainertools_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qxptype_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q23type_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20functional.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20memory.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringfwd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlatin1stringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qanystringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qutf8stringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringtokenizer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringbuilder.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter_base.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qhashfunctions.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiterator.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearraylist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringlist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20bit.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsimd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringmatcher.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcoreevent.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbasictimer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qabstracteventdispatcher.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qeventloop.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdeadlinetimer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmetatype.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdatastream.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiodevicebase.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qscopedpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfloat16.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmath.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtformat_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiterable.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtaggedpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmetacontainer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainerinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qscopeguard.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbindingstorage.h \
-		moc_predefs.h \
-		/home/nhat/Qt/6.11.1/gcc_64/libexec/moc
-	/home/nhat/Qt/6.11.1/gcc_64/libexec/moc $(DEFINES) --include /home/nhat/projects/qt/Navigation_HMI/build/Desktop_Qt_6_11_1-Debug/moc_predefs.h -I/home/nhat/Qt/6.11.1/gcc_64/mkspecs/linux-g++ -I/home/nhat/projects/qt/Navigation_HMI -I/home/nhat/Qt/6.11.1/gcc_64/include -I/home/nhat/Qt/6.11.1/gcc_64/include/QtLocation -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioningQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtOpenGL -I/home/nhat/Qt/6.11.1/gcc_64/include/QtWidgets -I/home/nhat/Qt/6.11.1/gcc_64/include/QtGui -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQml -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQmlIntegration -I/home/nhat/Qt/6.11.1/gcc_64/include/QtNetwork -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioning -I/home/nhat/Qt/6.11.1/gcc_64/include/QtCore -I. -I/usr/include/c++/12 -I/usr/include/x86_64-linux-gnu/c++/12 -I/usr/include/c++/12/backward -I/usr/lib/gcc/x86_64-linux-gnu/12/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include ../../backend/navigationmanager.h -o moc_navigationmanager.cpp
+	/home/nhat/Qt/6.11.1/gcc_64/libexec/moc $(DEFINES) --include /home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Navigation_HMI/build/Desktop_Qt_6_11_1-Debug/moc_predefs.h -I/home/nhat/Qt/6.11.1/gcc_64/mkspecs/linux-g++ -I/home/nhat/projects/qt/ChuyenDe4_IR_2025_2026/Navigation_HMI -I/home/nhat/Qt/6.11.1/gcc_64/include -I/home/nhat/Qt/6.11.1/gcc_64/include/QtLocation -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioningQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQuick -I/home/nhat/Qt/6.11.1/gcc_64/include/QtOpenGL -I/home/nhat/Qt/6.11.1/gcc_64/include/QtWidgets -I/home/nhat/Qt/6.11.1/gcc_64/include/QtGui -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQml -I/home/nhat/Qt/6.11.1/gcc_64/include/QtQmlIntegration -I/home/nhat/Qt/6.11.1/gcc_64/include/QtNetwork -I/home/nhat/Qt/6.11.1/gcc_64/include/QtPositioning -I/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort -I/home/nhat/Qt/6.11.1/gcc_64/include/QtCore -I. -I/usr/include/c++/12 -I/usr/include/x86_64-linux-gnu/c++/12 -I/usr/include/c++/12/backward -I/usr/lib/gcc/x86_64-linux-gnu/12/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include ../../backend/Controller.h -o moc_Controller.cpp
 
 compiler_moc_objc_header_make_all:
 compiler_moc_objc_header_clean:
@@ -1334,236 +1102,31 @@ Controller.o: ../../backend/Controller.cpp ../../backend/Controller.h \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject_impl.h \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbindingstorage.h \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QTimer \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtimer.h
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtimer.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/QSerialPort \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/qserialport.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiodevice.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qspan.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20iterator.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qproperty.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qshareddata.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qpropertyprivate.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/qserialportglobal.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/qtserialportexports.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QStringList \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QDebug \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdebug.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtextstream.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontiguouscache.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsharedpointer.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsharedpointer_impl.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmap.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qshareddata_impl.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qset.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qhash.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qvarlengtharray.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qalloc.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o Controller.o ../../backend/Controller.cpp
-
-gpsmanager.o: ../../backend/gpsmanager.cpp ../../backend/gpsmanager.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QObject \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qnamespace.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qglobal.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcoreglobal.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtversionchecks.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtconfiginclude.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qconfig.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcore-config.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtconfigmacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompilerdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qprocessordetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsystemdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcoreexports.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationmarkers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtclasshelpermacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtpreprocessorsupport.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qassert.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtnoop.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtypes.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtversion.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtypeinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainerfwd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsysinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlogging.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qflags.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompare_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbasicatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qatomic_cxx11.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qgenericatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qyieldcpu.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qconstructormacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdarwinhelpers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qexceptionhandling.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qforeach.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qttypetraits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfunctionpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qglobalstatic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmalloc.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qminmax.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qnumeric.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20type_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qoverload.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qswap.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtenvironmentvariables.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtresource.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qttranslation.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qversiontagging.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompare.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstdlibdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcomparehelpers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtmetamacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfunctionaltools_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstring.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qchar.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearray.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qrefcount.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydata.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qpair.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydatapointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydataops.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainertools_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qxptype_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q23type_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20functional.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20memory.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringfwd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlatin1stringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qanystringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qutf8stringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringtokenizer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringbuilder.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter_base.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qhashfunctions.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiterator.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearraylist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringlist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20bit.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsimd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringmatcher.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcoreevent.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbasictimer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qabstracteventdispatcher.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qeventloop.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdeadlinetimer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmetatype.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdatastream.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiodevicebase.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qscopedpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfloat16.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmath.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtformat_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiterable.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtaggedpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmetacontainer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainerinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qscopeguard.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbindingstorage.h
-	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o gpsmanager.o ../../backend/gpsmanager.cpp
-
-navigationmanager.o: ../../backend/navigationmanager.cpp ../../backend/navigationmanager.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QObject \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qnamespace.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qglobal.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcoreglobal.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtversionchecks.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtconfiginclude.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qconfig.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcore-config.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtconfigmacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompilerdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qprocessordetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsystemdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtcoreexports.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationmarkers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtclasshelpermacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtpreprocessorsupport.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qassert.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtnoop.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtypes.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtversion.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtypeinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainerfwd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsysinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlogging.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qflags.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompare_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbasicatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qatomic_cxx11.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qgenericatomic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qyieldcpu.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qconstructormacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdarwinhelpers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qexceptionhandling.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qforeach.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qttypetraits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfunctionpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qglobalstatic.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmalloc.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qminmax.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qnumeric.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20type_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qoverload.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qswap.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtenvironmentvariables.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtresource.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qttranslation.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qversiontagging.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcompare.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstdlibdetection.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcomparehelpers.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtmetamacros.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfunctionaltools_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstring.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qchar.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearray.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qrefcount.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydata.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qpair.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydatapointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qarraydataops.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainertools_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qxptype_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q23type_traits.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20functional.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20memory.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringfwd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlatin1stringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qanystringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qutf8stringview.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringtokenizer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringbuilder.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter_base.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qlist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qhashfunctions.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiterator.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbytearraylist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringlist.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qalgorithms.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/q20bit.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qsimd.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qstringmatcher.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcoreevent.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbasictimer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qabstracteventdispatcher.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qeventloop.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdeadlinetimer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmetatype.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qdatastream.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiodevicebase.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qscopedpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qfloat16.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmath.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtformat_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiterable.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtaggedpointer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qmetacontainer.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qcontainerinfo.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qscopeguard.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qobject_impl.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qbindingstorage.h
-	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o navigationmanager.o ../../backend/navigationmanager.cpp
 
 main.o: ../../main.cpp /home/nhat/Qt/6.11.1/gcc_64/include/QtGui/QGuiApplication \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtGui/qguiapplication.h \
@@ -1752,7 +1315,20 @@ main.o: ../../main.cpp /home/nhat/Qt/6.11.1/gcc_64/include/QtGui/QGuiApplication
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtQml/qqmlregistration.h \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtQmlIntegration/qqmlintegration.h \
 		/home/nhat/Qt/6.11.1/gcc_64/include/QtQml/qqmlerror.h \
-		/home/nhat/Qt/6.11.1/gcc_64/include/QtQml/qqmlabstracturlinterceptor.h
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtQml/qqmlabstracturlinterceptor.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtQml/QQmlContext \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtQml/qqmlcontext.h \
+		../../backend/Controller.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QObject \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/QTimer \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qtimer.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/QSerialPort \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/qserialport.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qiodevice.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qproperty.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtCore/qpropertyprivate.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/qserialportglobal.h \
+		/home/nhat/Qt/6.11.1/gcc_64/include/QtSerialPort/qtserialportexports.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o main.o ../../main.cpp
 
 qrc_qml.o: qrc_qml.cpp 
@@ -1760,12 +1336,6 @@ qrc_qml.o: qrc_qml.cpp
 
 moc_Controller.o: moc_Controller.cpp 
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o moc_Controller.o moc_Controller.cpp
-
-moc_gpsmanager.o: moc_gpsmanager.cpp 
-	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o moc_gpsmanager.o moc_gpsmanager.cpp
-
-moc_navigationmanager.o: moc_navigationmanager.cpp 
-	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o moc_navigationmanager.o moc_navigationmanager.cpp
 
 ####### Install
 

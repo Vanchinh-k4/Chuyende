@@ -39,83 +39,158 @@ template <> constexpr inline auto Controller::qt_create_metaobjectdata<qt_meta_t
     namespace QMC = QtMocConstants;
     QtMocHelpers::StringRefStorage qt_stringData {
         "Controller",
-        "tachoAngleChanged",
-        "",
         "speedAngleChanged",
+        "",
+        "tachoAngleChanged",
+        "speedValueChanged",
+        "rpmValueChanged",
+        "hiBeamChanged",
+        "lowBeamChanged",
+        "fogLightChanged",
+        "hiBeamBlinkChanged",
+        "lowBeamBlinkChanged",
+        "fogLightBlinkChanged",
         "turnLeftBlinkChanged",
         "turnRightBlinkChanged",
-        "hiBeamBlinkChanged",
-        "engineOilBlinkChanged",
-        "batteryBlinkChanged",
-        "setTachoValue",
-        "value",
-        "setSpeedValue",
+        "turnLeftOnChanged",
+        "turnRightOnChanged",
+        "setSpeed",
+        "kmh",
+        "setRpm",
+        "rpm",
+        "setHiBeam",
+        "on",
+        "setLowBeam",
+        "setFogLight",
+        "setTurnLeft",
+        "setTurnRight",
+        "toggleHiBeam",
+        "toggleLowBeam",
+        "toggleFogLight",
         "toggleTurnLeft",
         "toggleTurnRight",
-        "toggleHiBeam",
-        "toggleEngineOil",
-        "toggleBattery",
-        "onBlink",
-        "tachoAngle",
+        "onSerialData",
+        "onBlinkTick",
+        "updateBlinkTimer",
         "speedAngle",
+        "tachoAngle",
+        "speedValue",
+        "rpmValue",
+        "hiBeam",
+        "lowBeam",
+        "fogLight",
+        "hiBeamBlink",
+        "lowBeamBlink",
+        "fogLightBlink",
         "turnLeftBlink",
         "turnRightBlink",
-        "hiBeamBlink",
-        "engineOilBlink",
-        "batteryBlink"
+        "turnLeftOn",
+        "turnRightOn"
     };
 
     QtMocHelpers::UintData qt_methods {
-        // Signal 'tachoAngleChanged'
-        QtMocHelpers::SignalData<void()>(1, 2, QMC::AccessPublic, QMetaType::Void),
         // Signal 'speedAngleChanged'
+        QtMocHelpers::SignalData<void()>(1, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'tachoAngleChanged'
         QtMocHelpers::SignalData<void()>(3, 2, QMC::AccessPublic, QMetaType::Void),
-        // Signal 'turnLeftBlinkChanged'
+        // Signal 'speedValueChanged'
         QtMocHelpers::SignalData<void()>(4, 2, QMC::AccessPublic, QMetaType::Void),
-        // Signal 'turnRightBlinkChanged'
+        // Signal 'rpmValueChanged'
         QtMocHelpers::SignalData<void()>(5, 2, QMC::AccessPublic, QMetaType::Void),
-        // Signal 'hiBeamBlinkChanged'
+        // Signal 'hiBeamChanged'
         QtMocHelpers::SignalData<void()>(6, 2, QMC::AccessPublic, QMetaType::Void),
-        // Signal 'engineOilBlinkChanged'
+        // Signal 'lowBeamChanged'
         QtMocHelpers::SignalData<void()>(7, 2, QMC::AccessPublic, QMetaType::Void),
-        // Signal 'batteryBlinkChanged'
+        // Signal 'fogLightChanged'
         QtMocHelpers::SignalData<void()>(8, 2, QMC::AccessPublic, QMetaType::Void),
-        // Slot 'setTachoValue'
-        QtMocHelpers::SlotData<void(double)>(9, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Double, 10 },
+        // Signal 'hiBeamBlinkChanged'
+        QtMocHelpers::SignalData<void()>(9, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'lowBeamBlinkChanged'
+        QtMocHelpers::SignalData<void()>(10, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'fogLightBlinkChanged'
+        QtMocHelpers::SignalData<void()>(11, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'turnLeftBlinkChanged'
+        QtMocHelpers::SignalData<void()>(12, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'turnRightBlinkChanged'
+        QtMocHelpers::SignalData<void()>(13, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'turnLeftOnChanged'
+        QtMocHelpers::SignalData<void()>(14, 2, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'turnRightOnChanged'
+        QtMocHelpers::SignalData<void()>(15, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'setSpeed'
+        QtMocHelpers::SlotData<void(int)>(16, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 17 },
         }}),
-        // Slot 'setSpeedValue'
-        QtMocHelpers::SlotData<void(double)>(11, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Double, 10 },
+        // Slot 'setRpm'
+        QtMocHelpers::SlotData<void(int)>(18, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 19 },
         }}),
-        // Slot 'toggleTurnLeft'
-        QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPublic, QMetaType::Void),
-        // Slot 'toggleTurnRight'
-        QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'setHiBeam'
+        QtMocHelpers::SlotData<void(bool)>(20, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 21 },
+        }}),
+        // Slot 'setLowBeam'
+        QtMocHelpers::SlotData<void(bool)>(22, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 21 },
+        }}),
+        // Slot 'setFogLight'
+        QtMocHelpers::SlotData<void(bool)>(23, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 21 },
+        }}),
+        // Slot 'setTurnLeft'
+        QtMocHelpers::SlotData<void(bool)>(24, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 21 },
+        }}),
+        // Slot 'setTurnRight'
+        QtMocHelpers::SlotData<void(bool)>(25, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Bool, 21 },
+        }}),
         // Slot 'toggleHiBeam'
-        QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPublic, QMetaType::Void),
-        // Slot 'toggleEngineOil'
-        QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPublic, QMetaType::Void),
-        // Slot 'toggleBattery'
-        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPublic, QMetaType::Void),
-        // Slot 'onBlink'
-        QtMocHelpers::SlotData<void()>(17, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(26, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'toggleLowBeam'
+        QtMocHelpers::SlotData<void()>(27, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'toggleFogLight'
+        QtMocHelpers::SlotData<void()>(28, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'toggleTurnLeft'
+        QtMocHelpers::SlotData<void()>(29, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'toggleTurnRight'
+        QtMocHelpers::SlotData<void()>(30, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'onSerialData'
+        QtMocHelpers::SlotData<void()>(31, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onBlinkTick'
+        QtMocHelpers::SlotData<void()>(32, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'updateBlinkTimer'
+        QtMocHelpers::SlotData<void()>(33, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
-        // property 'tachoAngle'
-        QtMocHelpers::PropertyData<double>(18, QMetaType::Double, QMC::DefaultPropertyFlags, 0),
         // property 'speedAngle'
-        QtMocHelpers::PropertyData<double>(19, QMetaType::Double, QMC::DefaultPropertyFlags, 1),
-        // property 'turnLeftBlink'
-        QtMocHelpers::PropertyData<bool>(20, QMetaType::Bool, QMC::DefaultPropertyFlags, 2),
-        // property 'turnRightBlink'
-        QtMocHelpers::PropertyData<bool>(21, QMetaType::Bool, QMC::DefaultPropertyFlags, 3),
+        QtMocHelpers::PropertyData<double>(34, QMetaType::Double, QMC::DefaultPropertyFlags, 0),
+        // property 'tachoAngle'
+        QtMocHelpers::PropertyData<double>(35, QMetaType::Double, QMC::DefaultPropertyFlags, 1),
+        // property 'speedValue'
+        QtMocHelpers::PropertyData<int>(36, QMetaType::Int, QMC::DefaultPropertyFlags, 2),
+        // property 'rpmValue'
+        QtMocHelpers::PropertyData<int>(37, QMetaType::Int, QMC::DefaultPropertyFlags, 3),
+        // property 'hiBeam'
+        QtMocHelpers::PropertyData<bool>(38, QMetaType::Bool, QMC::DefaultPropertyFlags, 4),
+        // property 'lowBeam'
+        QtMocHelpers::PropertyData<bool>(39, QMetaType::Bool, QMC::DefaultPropertyFlags, 5),
+        // property 'fogLight'
+        QtMocHelpers::PropertyData<bool>(40, QMetaType::Bool, QMC::DefaultPropertyFlags, 6),
         // property 'hiBeamBlink'
-        QtMocHelpers::PropertyData<bool>(22, QMetaType::Bool, QMC::DefaultPropertyFlags, 4),
-        // property 'engineOilBlink'
-        QtMocHelpers::PropertyData<bool>(23, QMetaType::Bool, QMC::DefaultPropertyFlags, 5),
-        // property 'batteryBlink'
-        QtMocHelpers::PropertyData<bool>(24, QMetaType::Bool, QMC::DefaultPropertyFlags, 6),
+        QtMocHelpers::PropertyData<bool>(41, QMetaType::Bool, QMC::DefaultPropertyFlags, 7),
+        // property 'lowBeamBlink'
+        QtMocHelpers::PropertyData<bool>(42, QMetaType::Bool, QMC::DefaultPropertyFlags, 8),
+        // property 'fogLightBlink'
+        QtMocHelpers::PropertyData<bool>(43, QMetaType::Bool, QMC::DefaultPropertyFlags, 9),
+        // property 'turnLeftBlink'
+        QtMocHelpers::PropertyData<bool>(44, QMetaType::Bool, QMC::DefaultPropertyFlags, 10),
+        // property 'turnRightBlink'
+        QtMocHelpers::PropertyData<bool>(45, QMetaType::Bool, QMC::DefaultPropertyFlags, 11),
+        // property 'turnLeftOn'
+        QtMocHelpers::PropertyData<bool>(46, QMetaType::Bool, QMC::DefaultPropertyFlags, 12),
+        // property 'turnRightOn'
+        QtMocHelpers::PropertyData<bool>(47, QMetaType::Bool, QMC::DefaultPropertyFlags, 13),
     };
     QtMocHelpers::UintData qt_enums {
     };
@@ -137,50 +212,85 @@ void Controller::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
     auto *_t = static_cast<Controller *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
-        case 0: _t->tachoAngleChanged(); break;
-        case 1: _t->speedAngleChanged(); break;
-        case 2: _t->turnLeftBlinkChanged(); break;
-        case 3: _t->turnRightBlinkChanged(); break;
-        case 4: _t->hiBeamBlinkChanged(); break;
-        case 5: _t->engineOilBlinkChanged(); break;
-        case 6: _t->batteryBlinkChanged(); break;
-        case 7: _t->setTachoValue((*reinterpret_cast<std::add_pointer_t<double>>(_a[1]))); break;
-        case 8: _t->setSpeedValue((*reinterpret_cast<std::add_pointer_t<double>>(_a[1]))); break;
-        case 9: _t->toggleTurnLeft(); break;
-        case 10: _t->toggleTurnRight(); break;
-        case 11: _t->toggleHiBeam(); break;
-        case 12: _t->toggleEngineOil(); break;
-        case 13: _t->toggleBattery(); break;
-        case 14: _t->onBlink(); break;
+        case 0: _t->speedAngleChanged(); break;
+        case 1: _t->tachoAngleChanged(); break;
+        case 2: _t->speedValueChanged(); break;
+        case 3: _t->rpmValueChanged(); break;
+        case 4: _t->hiBeamChanged(); break;
+        case 5: _t->lowBeamChanged(); break;
+        case 6: _t->fogLightChanged(); break;
+        case 7: _t->hiBeamBlinkChanged(); break;
+        case 8: _t->lowBeamBlinkChanged(); break;
+        case 9: _t->fogLightBlinkChanged(); break;
+        case 10: _t->turnLeftBlinkChanged(); break;
+        case 11: _t->turnRightBlinkChanged(); break;
+        case 12: _t->turnLeftOnChanged(); break;
+        case 13: _t->turnRightOnChanged(); break;
+        case 14: _t->setSpeed((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 15: _t->setRpm((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 16: _t->setHiBeam((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 17: _t->setLowBeam((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 18: _t->setFogLight((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 19: _t->setTurnLeft((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 20: _t->setTurnRight((*reinterpret_cast<std::add_pointer_t<bool>>(_a[1]))); break;
+        case 21: _t->toggleHiBeam(); break;
+        case 22: _t->toggleLowBeam(); break;
+        case 23: _t->toggleFogLight(); break;
+        case 24: _t->toggleTurnLeft(); break;
+        case 25: _t->toggleTurnRight(); break;
+        case 26: _t->onSerialData(); break;
+        case 27: _t->onBlinkTick(); break;
+        case 28: _t->updateBlinkTimer(); break;
         default: ;
         }
     }
     if (_c == QMetaObject::IndexOfMethod) {
-        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::tachoAngleChanged, 0))
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::speedAngleChanged, 0))
             return;
-        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::speedAngleChanged, 1))
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::tachoAngleChanged, 1))
             return;
-        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::turnLeftBlinkChanged, 2))
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::speedValueChanged, 2))
             return;
-        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::turnRightBlinkChanged, 3))
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::rpmValueChanged, 3))
             return;
-        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::hiBeamBlinkChanged, 4))
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::hiBeamChanged, 4))
             return;
-        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::engineOilBlinkChanged, 5))
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::lowBeamChanged, 5))
             return;
-        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::batteryBlinkChanged, 6))
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::fogLightChanged, 6))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::hiBeamBlinkChanged, 7))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::lowBeamBlinkChanged, 8))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::fogLightBlinkChanged, 9))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::turnLeftBlinkChanged, 10))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::turnRightBlinkChanged, 11))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::turnLeftOnChanged, 12))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (Controller::*)()>(_a, &Controller::turnRightOnChanged, 13))
             return;
     }
     if (_c == QMetaObject::ReadProperty) {
         void *_v = _a[0];
         switch (_id) {
-        case 0: *reinterpret_cast<double*>(_v) = _t->tachoAngle(); break;
-        case 1: *reinterpret_cast<double*>(_v) = _t->speedAngle(); break;
-        case 2: *reinterpret_cast<bool*>(_v) = _t->turnLeftBlink(); break;
-        case 3: *reinterpret_cast<bool*>(_v) = _t->turnRightBlink(); break;
-        case 4: *reinterpret_cast<bool*>(_v) = _t->hiBeamBlink(); break;
-        case 5: *reinterpret_cast<bool*>(_v) = _t->engineOilBlink(); break;
-        case 6: *reinterpret_cast<bool*>(_v) = _t->batteryBlink(); break;
+        case 0: *reinterpret_cast<double*>(_v) = _t->speedAngle(); break;
+        case 1: *reinterpret_cast<double*>(_v) = _t->tachoAngle(); break;
+        case 2: *reinterpret_cast<int*>(_v) = _t->speedValue(); break;
+        case 3: *reinterpret_cast<int*>(_v) = _t->rpmValue(); break;
+        case 4: *reinterpret_cast<bool*>(_v) = _t->hiBeam(); break;
+        case 5: *reinterpret_cast<bool*>(_v) = _t->lowBeam(); break;
+        case 6: *reinterpret_cast<bool*>(_v) = _t->fogLight(); break;
+        case 7: *reinterpret_cast<bool*>(_v) = _t->hiBeamBlink(); break;
+        case 8: *reinterpret_cast<bool*>(_v) = _t->lowBeamBlink(); break;
+        case 9: *reinterpret_cast<bool*>(_v) = _t->fogLightBlink(); break;
+        case 10: *reinterpret_cast<bool*>(_v) = _t->turnLeftBlink(); break;
+        case 11: *reinterpret_cast<bool*>(_v) = _t->turnRightBlink(); break;
+        case 12: *reinterpret_cast<bool*>(_v) = _t->turnLeftOn(); break;
+        case 13: *reinterpret_cast<bool*>(_v) = _t->turnRightOn(); break;
         default: break;
         }
     }
@@ -205,63 +315,105 @@ int Controller::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 15)
+        if (_id < 29)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 15;
+        _id -= 29;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 15)
+        if (_id < 29)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 15;
+        _id -= 29;
     }
     if (_c == QMetaObject::ReadProperty || _c == QMetaObject::WriteProperty
             || _c == QMetaObject::ResetProperty || _c == QMetaObject::BindableProperty
             || _c == QMetaObject::RegisterPropertyMetaType) {
         qt_static_metacall(this, _c, _id, _a);
-        _id -= 7;
+        _id -= 14;
     }
     return _id;
 }
 
 // SIGNAL 0
-void Controller::tachoAngleChanged()
+void Controller::speedAngleChanged()
 {
     QMetaObject::activate(this, &staticMetaObject, 0, nullptr);
 }
 
 // SIGNAL 1
-void Controller::speedAngleChanged()
+void Controller::tachoAngleChanged()
 {
     QMetaObject::activate(this, &staticMetaObject, 1, nullptr);
 }
 
 // SIGNAL 2
-void Controller::turnLeftBlinkChanged()
+void Controller::speedValueChanged()
 {
     QMetaObject::activate(this, &staticMetaObject, 2, nullptr);
 }
 
 // SIGNAL 3
-void Controller::turnRightBlinkChanged()
+void Controller::rpmValueChanged()
 {
     QMetaObject::activate(this, &staticMetaObject, 3, nullptr);
 }
 
 // SIGNAL 4
-void Controller::hiBeamBlinkChanged()
+void Controller::hiBeamChanged()
 {
     QMetaObject::activate(this, &staticMetaObject, 4, nullptr);
 }
 
 // SIGNAL 5
-void Controller::engineOilBlinkChanged()
+void Controller::lowBeamChanged()
 {
     QMetaObject::activate(this, &staticMetaObject, 5, nullptr);
 }
 
 // SIGNAL 6
-void Controller::batteryBlinkChanged()
+void Controller::fogLightChanged()
 {
     QMetaObject::activate(this, &staticMetaObject, 6, nullptr);
+}
+
+// SIGNAL 7
+void Controller::hiBeamBlinkChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 7, nullptr);
+}
+
+// SIGNAL 8
+void Controller::lowBeamBlinkChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 8, nullptr);
+}
+
+// SIGNAL 9
+void Controller::fogLightBlinkChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 9, nullptr);
+}
+
+// SIGNAL 10
+void Controller::turnLeftBlinkChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 10, nullptr);
+}
+
+// SIGNAL 11
+void Controller::turnRightBlinkChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 11, nullptr);
+}
+
+// SIGNAL 12
+void Controller::turnLeftOnChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 12, nullptr);
+}
+
+// SIGNAL 13
+void Controller::turnRightOnChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 13, nullptr);
 }
 QT_WARNING_POP

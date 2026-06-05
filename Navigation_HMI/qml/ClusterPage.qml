@@ -13,7 +13,7 @@ Item {
 
             Item {
                 width: parent.width
-                height: parent.height * 0.8
+                height: parent.height
                 Image {
                     id: background
                     anchors.fill: parent
@@ -89,6 +89,7 @@ Item {
                             fillMode: Image.PreserveAspectFit
                         }
 
+                        // ── Warning icons left ────────────────────────────────
                         Image {
                             source: "qrc:/assets/img_Lab05/icons/icons-left/mdi_car-tire-alert.svg"
                             width: leftItem.width * 0.05
@@ -113,9 +114,7 @@ Item {
                             y: leftItem.height * 0.3 + 2 * (-leftItem.height * 0.05)
                             opacity: controller.engineOilBlink ? 1.0 : 0.3
                             Behavior on opacity {
-                                NumberAnimation {
-                                    duration: 100
-                                }
+                                NumberAnimation { duration: 100 }
                             }
                         }
 
@@ -127,9 +126,7 @@ Item {
                             y: leftItem.height * 0.3 + 3 * (-leftItem.height * 0.05)
                             opacity: controller.batteryBlink ? 1.0 : 0.3
                             Behavior on opacity {
-                                NumberAnimation {
-                                    duration: 100
-                                }
+                                NumberAnimation { duration: 100 }
                             }
                         }
 
@@ -141,6 +138,7 @@ Item {
                             y: leftItem.height * 0.3 + 4 * (-leftItem.height * 0.05)
                         }
 
+                        // Turn left blink
                         Image {
                             source: "qrc:/assets/img_Lab05/icons/icons-left-checked/icon-park-solid_right-two.svg"
                             width: leftItem.width * 0.05
@@ -149,13 +147,12 @@ Item {
                             y: leftItem.height * 0.3 + 5 * (-leftItem.height * 0.05)
                             opacity: controller.turnLeftBlink ? 1.0 : 0.3
                             Behavior on opacity {
-                                NumberAnimation {
-                                    duration: 100
-                                }
+                                NumberAnimation { duration: 100 }
                             }
                         }
                     }
 
+                    // ── Center ────────────────────────────────────────────────
                     Item {
                         width: parent.width * 0.3
                         height: parent.height
@@ -203,6 +200,7 @@ Item {
                             Row {
                                 width: parent.width * 0.34
                                 height: parent.height
+
                                 Image {
                                     width: parent.width * 0.5
                                     height: parent.height
@@ -329,6 +327,7 @@ Item {
                         }
                     }
 
+                    // ── Right ─────────────────────────────────────────────────
                     Item {
                         id: rightItem
                         width: parent.width * 0.35
@@ -393,14 +392,22 @@ Item {
                             fillMode: Image.PreserveAspectFit
                         }
 
+                        // ── Warning icons right ───────────────────────────────
+
+                        // Fog light (index 0)
                         Image {
                             source: "qrc:/assets/img_Lab05/icons/icons-right/mdi_car-light-fog.svg"
                             width: rightItem.width * 0.05
                             height: rightItem.height * 0.05
                             x: rightItem.width * 0.85 + 0 * (-rightItem.width * 0.1)
                             y: rightItem.height * 0.3 + 0 * (-rightItem.height * 0.05)
+                            opacity: controller.fogLightBlink ? 1.0 : 0.3
+                            Behavior on opacity {
+                                NumberAnimation { duration: 100 }
+                            }
                         }
 
+                        // Hi beam (index 1)
                         Image {
                             source: "qrc:/assets/img_Lab05/icons/icons-right-checked/mdi_car-light-high.svg"
                             width: rightItem.width * 0.05
@@ -409,20 +416,24 @@ Item {
                             y: rightItem.height * 0.3 + 1 * (-rightItem.height * 0.05)
                             opacity: controller.hiBeamBlink ? 1.0 : 0.3
                             Behavior on opacity {
-                                NumberAnimation {
-                                    duration: 100
-                                }
+                                NumberAnimation { duration: 100 }
                             }
                         }
 
+                        // Low beam (index 2)
                         Image {
                             source: "qrc:/assets/img_Lab05/icons/icons-right/mdi_car-light-dimmed.svg"
                             width: rightItem.width * 0.05
                             height: rightItem.height * 0.05
                             x: rightItem.width * 0.85 + 2 * (-rightItem.width * 0.1)
                             y: rightItem.height * 0.3 + 2 * (-rightItem.height * 0.05)
+                            opacity: controller.lowBeamBlink ? 1.0 : 0.3
+                            Behavior on opacity {
+                                NumberAnimation { duration: 100 }
+                            }
                         }
 
+                        // Parking brake (index 3) — static
                         Image {
                             source: "qrc:/assets/img_Lab05/icons/icons-right/mdi_car-brake-parking.svg"
                             width: rightItem.width * 0.05
@@ -431,6 +442,7 @@ Item {
                             y: rightItem.height * 0.3 + 3 * (-rightItem.height * 0.05)
                         }
 
+                        // Seatbelt (index 4) — static
                         Image {
                             source: "qrc:/assets/img_Lab05/icons/icons-right/mdi_seatbelt.svg"
                             width: rightItem.width * 0.05
@@ -439,6 +451,7 @@ Item {
                             y: rightItem.height * 0.3 + 4 * (-rightItem.height * 0.05)
                         }
 
+                        // Turn right blink (index 5)
                         Image {
                             source: "qrc:/assets/img_Lab05/icons/icons-right-checked/icon-park-solid_right-two.svg"
                             width: rightItem.width * 0.05
@@ -447,14 +460,13 @@ Item {
                             y: rightItem.height * 0.3 + 5 * (-rightItem.height * 0.05)
                             opacity: controller.turnRightBlink ? 1.0 : 0.3
                             Behavior on opacity {
-                                NumberAnimation {
-                                    duration: 100
-                                }
+                                NumberAnimation { duration: 100 }
                             }
                         }
                     }
                 }
 
+                // ── Top bar ───────────────────────────────────────────────────
                 Item {
                     width: parent.width * 0.5
                     height: parent.height * 0.15
@@ -507,6 +519,7 @@ Item {
                     }
                 }
 
+                // ── Bottom bar ────────────────────────────────────────────────
                 Image {
                     id: bottom
                     width: parent.width
@@ -515,127 +528,6 @@ Item {
                     anchors.horizontalCenter: parent.horizontalCenter
                     source: "qrc:/assets/img_Lab05/icons/bottom.png"
                     fillMode: Image.PreserveAspectFit
-                }
-            }
-
-            Row {
-                width: parent.width
-                height: parent.height * 0.1
-
-                Row {
-                    width: parent.width * 0.5
-                    height: parent.height
-
-                    Text {
-                        text: "Tacho"
-                        color: "#000"
-                        font.pixelSize: 16
-                        font.bold: true
-                        font.family: "Arial"
-                        width: parent.width * 0.2
-                        height: parent.height
-                        horizontalAlignment: Text.AlignHCenter
-                        verticalAlignment: Text.AlignVCenter
-                    }
-
-                    QSlider {
-                        width: parent.width * 0.6
-                        height: parent.height * 0.2
-                        widthProgressBar: parent.width * 0.6
-                        heightProgressBar: parent.height * 0.2
-                        sizePoint: parent.height * 0.4
-                        colorBackground: "#333333"
-                        colorTimeLine: "#00BFFF"
-                        colorPoint: "#999999"
-                        anchors.horizontalCenter: parent.horizontalCenter
-                        anchors.verticalCenter: parent.verticalCenter
-
-                        onPositionChanged: {
-                            let ratio = positionPoint / widthProgressBar;
-                            let value = ratio * 8;
-                            controller.setTachoValue(value);
-                        }
-                    }
-                }
-
-                Row {
-                    width: parent.width * 0.5
-                    height: parent.height
-
-                    Text {
-                        text: "Speed"
-                        color: "#000"
-                        font.pixelSize: 16
-                        font.bold: true
-                        font.family: "Arial"
-                        width: parent.width * 0.2
-                        height: parent.height
-                        horizontalAlignment: Text.AlignHCenter
-                        verticalAlignment: Text.AlignVCenter
-                    }
-
-                    QSlider {
-                        width: parent.width * 0.6
-                        height: parent.height * 0.2
-                        widthProgressBar: parent.width * 0.6
-                        heightProgressBar: parent.height * 0.2
-                        sizePoint: parent.height * 0.4
-                        colorBackground: "#333333"
-                        colorTimeLine: "#00BFFF"
-                        colorPoint: "#999999"
-                        anchors.horizontalCenter: parent.horizontalCenter
-                        anchors.verticalCenter: parent.verticalCenter
-
-                        onPositionChanged: {
-                            let ratio = positionPoint / widthProgressBar;
-                            controller.setSpeedValue(ratio * 220);
-                        }
-                    }
-                }
-            }
-
-            RowLayout {
-                anchors.left: parent.left
-                anchors.right: parent.right
-                anchors.leftMargin: parent.width * 0.05
-                anchors.rightMargin: parent.width * 0.05
-                height: parent.height * 0.1
-                spacing: parent.width * 0.05
-
-                QButton {
-                    text: "Turn-left"
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: parent.height * 0.6
-                    isOn: controller.turnLeftBlink
-                    onClicked: controller.toggleTurnLeft()
-                }
-                QButton {
-                    text: "Turn-right"
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: parent.height * 0.6
-                    isOn: controller.turnRightBlink
-                    onClicked: controller.toggleTurnRight()
-                }
-                QButton {
-                    text: "Hi-Beam"
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: parent.height * 0.6
-                    isOn: controller.hiBeamBlink
-                    onClicked: controller.toggleHiBeam()
-                }
-                QButton {
-                    text: "Engine Oil"
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: parent.height * 0.6
-                    isOn: controller.engineOilBlink
-                    onClicked: controller.toggleEngineOil()
-                }
-                QButton {
-                    text: "Battery"
-                    Layout.fillWidth: true
-                    Layout.preferredHeight: parent.height * 0.6
-                    isOn: controller.batteryBlink
-                    onClicked: controller.toggleBattery()
                 }
             }
         }

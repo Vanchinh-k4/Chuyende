@@ -3,7 +3,7 @@ import QtQuick.Controls
 import QtQuick.Layouts
 
 Window {
-    width: 1280
+    width: 800
     height: 480
 
     visible: true
@@ -11,7 +11,7 @@ Window {
 
     Rectangle {
         id: root
-        width: 1280
+        width: 800
         height: 480
         color: "#000000"
         border.color: "#ffffff"

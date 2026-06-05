@@ -1,4 +1,4 @@
-QT += quick positioning location \
+QT += quick positioning location serialport \
     widgets
 
 # You can make your code fail to compile if it uses deprecated APIs.
@@ -7,8 +7,6 @@ QT += quick positioning location \
 
 SOURCES += \
         backend/Controller.cpp \
-        backend/gpsmanager.cpp \
-        backend/navigationmanager.cpp \
         main.cpp
 
 RESOURCES += qml.qrc
@@ -25,7 +23,5 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
 
 HEADERS += \
-    backend/Controller.h \
-    backend/gpsmanager.h \
-    backend/navigationmanager.h
+    backend/Controller.h
 

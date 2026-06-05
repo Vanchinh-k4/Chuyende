@@ -47,6 +47,7 @@ public slots:
     void setHiBeam(bool hiBeam);
     void setEngineOil(bool engineOil);
     void setBattery(bool battery);
+    void sendCommandToESP(QString cmd);
 private slots:                     // <--- THÊM KHU VỰC NÀY
     void readSerialData();         // <--- THÊM DÒNG NÀY
 

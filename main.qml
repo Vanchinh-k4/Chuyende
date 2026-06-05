@@ -5,13 +5,13 @@ import QtQuick.Layouts 1.15
 
 Window {
     id: root
-    width: 1280
-    height: 800
+    width: 1000
+    height: 550
 
-    minimumWidth: 1280
-    maximumWidth: 1280
-    minimumHeight: 800
-    maximumHeight: 800
+    minimumWidth: 1000
+    maximumWidth: 1000
+    minimumHeight: 550
+    maximumHeight: 550
 
     visible: true
     title: "Nhóm 3 - Màn Hình Giải Trí"
@@ -205,6 +205,8 @@ Window {
 
             title: "Nhóm 3 - Bảng Điều Khiển Xe"
             color: "#0f111a"
+
+            flags: Qt.Window | Qt.WindowStaysOnTopHint
 
             DashboardCar {
                 anchors.fill: parent

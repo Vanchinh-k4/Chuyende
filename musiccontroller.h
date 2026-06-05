@@ -71,6 +71,7 @@ signals:
     void hasStartedPlayingChanged();
     void showNotification(QString message);
     void playingSongInfoChanged();
+    void requestCommandESP(QString cmd);
 
 private slots:
     void onTimerTick();

@@ -10,15 +10,15 @@ SerialManager::SerialManager(QObject *parent) : QObject(parent)
     connect(serial, &QSerialPort::readyRead, this, &SerialManager::readData);
 }
 
-void SerialManager::sendCommand(const QString &cmd) {
-    if (m_serial && m_serial->isOpen()) {
-        // Gắn thêm '\n' để ESP32 biết là đã kết thúc một câu lệnh
-        QString commandToSend = cmd + "\n";
-        m_serial->write(commandToSend.toUtf8());
-    } else {
-        qDebug() << "Cổng Serial chưa mở, không thể gửi lệnh!";
-    }
-}
+// void SerialManager::sendCommand(const QString &cmd) {
+//     if (m_serial && m_serial->isOpen()) {
+//         // Gắn thêm '\n' để ESP32 biết là đã kết thúc một câu lệnh
+//         QString commandToSend = cmd + "\n";
+//         m_serial->write(commandToSend.toUtf8());
+//     } else {
+//         qDebug() << "Cổng Serial chưa mở, không thể gửi lệnh!";
+//     }
+// }
 
 void SerialManager::connectToDevice()
 {

@@ -115,8 +115,7 @@ Item {
             // --- THANH THỜI GIAN RESPONSIVE ---
             RowLayout {
                 // THAY VÌ WIDTH 500 CỨNG, NÓ SẼ TRÀN THEO CHIỀU RỘNG TỐI ĐA 600
-                Layout.fillWidth: true
-                Layout.maximumWidth: 600
+                width: Math.min(nowPlayingRoot.width - 60, 600)
                 anchors.horizontalCenter: parent.horizontalCenter
                 spacing: 15
 

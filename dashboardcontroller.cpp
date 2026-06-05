@@ -26,7 +26,7 @@ void DashboardController::connectToESP() {
 }
 
 // THÊM MỚI: Xử lý dữ liệu bay từ cáp USB vào
-             void DashboardController::readSerialData() {
+void DashboardController::readSerialData() {
     while (serial->canReadLine()) {
         QByteArray data = serial->readLine().trimmed();
 
@@ -44,6 +44,18 @@ void DashboardController::connectToESP() {
                 setTacho(obj["tacho"].toInt());
             }
         }
+    }
+}
+
+void DashboardController::sendCommandToESP(QString cmd) {
+    if (serial && serial->isOpen()) {
+        // BẮT BUỘC có "\n" để ESP32 biết câu lệnh đã kết thúc
+        QString commandToSend = cmd + "\n";
+        serial->write(commandToSend.toUtf8());
+        serial->flush(); // Ép đẩy dữ liệu đi ngay lập tức
+        qDebug() << "Đã gửi lệnh xuống ESP32:" << cmd;
+    } else {
+        qDebug() << "LỖI: Cổng USB chưa mở, không thể gửi lệnh!";
     }
 }
 

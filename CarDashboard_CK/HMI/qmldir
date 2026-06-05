@@ -1,0 +1,6 @@
+module CarDashboard_CK.HMI
+HMIWindow 1.0 HMIWindow.qml
+CallPopup 1.0 CallPopup.qml
+ActiveCallOverlay 1.0 ActiveCallOverlay.qml
+MessagePopupStack 1.0 MessagePopupStack.qml
+HMISideButton 1.0 HMISideButton.qml

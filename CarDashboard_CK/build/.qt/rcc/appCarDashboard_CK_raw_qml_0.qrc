@@ -1,0 +1,18 @@
+<RCC>
+  <qresource prefix="/qt/qml/CarDashboard_CK/">
+    <file alias="Main.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/Main.qml</file>
+    <file alias="Common/QButton.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/Common/QButton.qml</file>
+    <file alias="Common/QIndicator.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/Common/QIndicator.qml</file>
+    <file alias="Common/QSlider.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/Common/QSlider.qml</file>
+    <file alias="Common/QPanel.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/Common/QPanel.qml</file>
+    <file alias="Common/QLedIndicator.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/Common/QLedIndicator.qml</file>
+    <file alias="Common/QBadge.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/Common/QBadge.qml</file>
+    <file alias="Cluster/ClusterWindow.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/Cluster/ClusterWindow.qml</file>
+    <file alias="HMI/HMIWindow.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/HMI/HMIWindow.qml</file>
+    <file alias="HMI/CallPopup.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/HMI/CallPopup.qml</file>
+    <file alias="HMI/ActiveCallOverlay.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/HMI/ActiveCallOverlay.qml</file>
+    <file alias="HMI/MessagePopupStack.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/HMI/MessagePopupStack.qml</file>
+    <file alias="HMI/HMISideButton.qml">/home/uy/LT_OTO_CK/CarDashboard_CK/HMI/HMISideButton.qml</file>
+  </qresource>
+</RCC>
+

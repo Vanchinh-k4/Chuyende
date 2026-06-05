@@ -1,0 +1,1268 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "appCarDashboard_CK"
+		}
+	],
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"_qt_internal_create_executable",
+			"qt6_add_executable",
+			"qt_add_executable",
+			"install",
+			"target_link_libraries",
+			"qt6_add_qml_module",
+			"qt_add_qml_module",
+			"add_dependencies",
+			"qt6_target_qml_sources",
+			"_qt_internal_scan_qml_imports",
+			"_qt_internal_generate_deploy_qml_imports_script",
+			"cmake_language",
+			"_qt_internal_finalize_executable",
+			"qt6_finalize_target",
+			"target_include_directories",
+			"_qt_internal_qml_type_registration",
+			"target_sources",
+			"qt6_extract_metatypes",
+			"__qt_propagate_generated_resource",
+			"_qt_internal_process_resource",
+			"qt6_add_resources",
+			"_qt_internal_target_enable_qmlcachegen",
+			"_qt_internal_expose_deferred_files_to_ide"
+		],
+		"files" : 
+		[
+			"/home/uy/Qt/6.8.1/gcc_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake",
+			"CMakeLists.txt",
+			"/home/uy/Qt/6.8.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake",
+			"/home/uy/Qt/6.8.1/gcc_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:792:EVAL"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 17,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 945,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 646,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 695,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 75,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 60,
+				"parent" : 0
+			},
+			{
+				"command" : 7,
+				"file" : 1,
+				"line" : 24,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 2,
+				"line" : 1232,
+				"parent" : 7
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 591,
+				"parent" : 8
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 647,
+				"parent" : 2
+			},
+			{
+				"command" : 9,
+				"file" : 2,
+				"line" : 896,
+				"parent" : 8
+			},
+			{
+				"command" : 8,
+				"file" : 2,
+				"line" : 3263,
+				"parent" : 11
+			},
+			{
+				"file" : 1,
+				"line" : -1,
+				"parent" : 0
+			},
+			{
+				"command" : 14,
+				"file" : 3,
+				"line" : 1,
+				"parent" : 13
+			},
+			{
+				"command" : 13,
+				"file" : 0,
+				"line" : 823,
+				"parent" : 14
+			},
+			{
+				"command" : 12,
+				"file" : 0,
+				"line" : 745,
+				"parent" : 15
+			},
+			{
+				"command" : 11,
+				"file" : 0,
+				"line" : 745,
+				"parent" : 16
+			},
+			{
+				"command" : 10,
+				"file" : 2,
+				"line" : 4102,
+				"parent" : 17
+			},
+			{
+				"command" : 8,
+				"file" : 2,
+				"line" : 3915,
+				"parent" : 18
+			},
+			{
+				"command" : 16,
+				"file" : 2,
+				"line" : 785,
+				"parent" : 8
+			},
+			{
+				"command" : 15,
+				"file" : 2,
+				"line" : 3643,
+				"parent" : 20
+			},
+			{
+				"command" : 15,
+				"file" : 2,
+				"line" : 3668,
+				"parent" : 20
+			},
+			{
+				"command" : 18,
+				"file" : 2,
+				"line" : 3468,
+				"parent" : 20
+			},
+			{
+				"command" : 17,
+				"file" : 0,
+				"line" : 1500,
+				"parent" : 23
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3634,
+				"parent" : 20
+			},
+			{
+				"command" : 21,
+				"file" : 2,
+				"line" : 839,
+				"parent" : 8
+			},
+			{
+				"command" : 20,
+				"file" : 0,
+				"line" : 406,
+				"parent" : 26
+			},
+			{
+				"command" : 19,
+				"file" : 0,
+				"line" : 2491,
+				"parent" : 27
+			},
+			{
+				"command" : 17,
+				"file" : 0,
+				"line" : 2089,
+				"parent" : 28
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 22,
+				"file" : 2,
+				"line" : 3135,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 1698,
+				"parent" : 31
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 2998,
+				"parent" : 11
+			},
+			{
+				"command" : 17,
+				"file" : 2,
+				"line" : 3191,
+				"parent" : 11
+			},
+			{
+				"command" : 21,
+				"file" : 2,
+				"line" : 3283,
+				"parent" : 11
+			},
+			{
+				"command" : 20,
+				"file" : 0,
+				"line" : 406,
+				"parent" : 58
+			},
+			{
+				"command" : 19,
+				"file" : 0,
+				"line" : 2491,
+				"parent" : 59
+			},
+			{
+				"command" : 17,
+				"file" : 0,
+				"line" : 2089,
+				"parent" : 60
+			},
+			{
+				"command" : 23,
+				"file" : 0,
+				"line" : 817,
+				"parent" : 14
+			},
+			{
+				"command" : 17,
+				"file" : 0,
+				"line" : 2212,
+				"parent" : 62
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-DQT_QML_DEBUG -g"
+				},
+				{
+					"backtrace" : 10,
+					"fragment" : "-fPIC"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 10,
+					"define" : "QT_CORE_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_GUI_LIB"
+				},
+				{
+					"backtrace" : 9,
+					"define" : "QT_NETWORK_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_OPENGL_LIB"
+				},
+				{
+					"backtrace" : 9,
+					"define" : "QT_QMLINTEGRATION_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QMLMETA_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QMLMODELS_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QMLWORKERSCRIPT_LIB"
+				},
+				{
+					"backtrace" : 9,
+					"define" : "QT_QML_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QUICK_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_SERIALPORT_LIB"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/home/uy/LT_OTO_CK/CarDashboard_CK/build/Desktop_Qt_6_8_1-Debug/appCarDashboard_CK_autogen/include"
+				},
+				{
+					"backtrace" : 21,
+					"path" : "/home/uy/LT_OTO_CK/CarDashboard_CK"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtQml/6.8.1"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtQml/6.8.1/QtQml"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtCore/6.8.1"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtCore/6.8.1/QtCore"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtCore"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/mkspecs/linux-g++"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtQml"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtQmlIntegration"
+				},
+				{
+					"backtrace" : 22,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtNetwork"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtQuick"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtGui"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtQmlMeta"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtQmlModels"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtQmlWorkerScript"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtOpenGL"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/uy/Qt/6.8.1/gcc_64/include/QtSerialPort"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				4,
+				6,
+				7,
+				9,
+				10,
+				12,
+				14,
+				16,
+				18,
+				20,
+				22,
+				24,
+				26,
+				28,
+				30,
+				32,
+				34,
+				35,
+				40
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 12,
+			"id" : "appCarDashboard_CK_tooling::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "appCarDashboard_CK_qmlimportscan::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "appCarDashboard_CK_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "appCarDashboard_CK_autogen::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "appCarDashboard_CK::@6890427a1f51a3e7e1df",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 5,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/usr/local"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-DQT_QML_DEBUG -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/home/uy/Qt/6.8.1/gcc_64/lib:",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6Quick.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6SerialPort.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6QmlMeta.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6QmlWorkerScript.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6QmlModels.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 9,
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6Qml.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6Network.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6OpenGL.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6Gui.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libGLX.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libOpenGL.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 10,
+				"fragment" : "/home/uy/Qt/6.8.1/gcc_64/lib/libQt6Core.so.6.8.1",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-Wl,-rpath-link,/home/uy/Qt/6.8.1/gcc_64/lib",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "appCarDashboard_CK",
+	"nameOnDisk" : "appCarDashboard_CK",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files\\Generated",
+			"sourceIndexes" : 
+			[
+				0,
+				39,
+				40,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				1,
+				4,
+				6,
+				7,
+				9,
+				10,
+				12,
+				14,
+				16,
+				18,
+				20,
+				22,
+				24,
+				26,
+				28,
+				30,
+				32,
+				34,
+				35
+			]
+		},
+		{
+			"name" : "Resources",
+			"sourceIndexes" : 
+			[
+				2,
+				36,
+				38
+			]
+		},
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				3
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				5,
+				8,
+				11,
+				13,
+				15,
+				17,
+				19,
+				21,
+				23,
+				25,
+				27,
+				29,
+				31,
+				33,
+				37
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/appCarDashboard_CK_autogen/mocs_compilation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "main.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "img.qrc",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"path" : "vehiclecontroller.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "vehiclecontroller.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 24,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/meta_types/qt6appcardashboard_ck_debug_metatypes.json.gen",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 25,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/appcardashboard_ck_qmltyperegistrations.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 29,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.qt/rcc/qrc_qmake_CarDashboard_CK.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 30,
+			"path" : "Main.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 32,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_qmlcache_loader.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 33,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Main_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 34,
+			"path" : "Common/QButton.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 35,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QButton_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 36,
+			"path" : "Common/QIndicator.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 37,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QIndicator_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 38,
+			"path" : "Common/QSlider.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 39,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QSlider_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 40,
+			"path" : "Common/QPanel.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 41,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QPanel_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 42,
+			"path" : "Common/QLedIndicator.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 43,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QLedIndicator_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 44,
+			"path" : "Common/QBadge.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 45,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QBadge_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 46,
+			"path" : "Cluster/ClusterWindow.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 47,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Cluster/ClusterWindow_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 48,
+			"path" : "HMI/HMIWindow.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 49,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/HMIWindow_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 50,
+			"path" : "HMI/CallPopup.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 51,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/CallPopup_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 52,
+			"path" : "HMI/ActiveCallOverlay.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 53,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/ActiveCallOverlay_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 54,
+			"path" : "HMI/MessagePopupStack.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 55,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/MessagePopupStack_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 56,
+			"path" : "HMI/HMISideButton.qml",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 57,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/HMISideButton_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 61,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.qt/rcc/qrc_appCarDashboard_CK_raw_qml_0.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 63,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.qt/rcc/qmake_CarDashboard_CK.qrc",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 63,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/CarDashboard_CK/qmldir",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 63,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.qt/rcc/appCarDashboard_CK_raw_qml_0.qrc",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/appCarDashboard_CK_autogen/timestamp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/appCarDashboard_CK_autogen/EWIEGA46WW/qrc_img.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/meta_types/qt6appcardashboard_ck_debug_metatypes.json.gen.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/appcardashboard_ck_qmltyperegistrations.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.qt/rcc/qrc_qmake_CarDashboard_CK.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_qmlcache_loader.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Main_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QButton_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QIndicator_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QSlider_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QPanel_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QLedIndicator_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Common/QBadge_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_Cluster/ClusterWindow_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/HMIWindow_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/CallPopup_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/ActiveCallOverlay_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/MessagePopupStack_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.rcc/qmlcache/appCarDashboard_CK_HMI/HMISideButton_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/.qt/rcc/qrc_appCarDashboard_CK_raw_qml_0.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/appCarDashboard_CK_autogen/timestamp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/appCarDashboard_CK_autogen/EWIEGA46WW/qrc_img.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_1-Debug/meta_types/appCarDashboard_CK_json_file_list.txt.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 10,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6core_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 9,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6qml_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 9,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6network_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6quick_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6gui_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6qmlmeta_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6qmlmodels_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6qmlworkerscript_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6opengl_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/uy/Qt/6.8.1/gcc_64/metatypes/qt6serialport_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

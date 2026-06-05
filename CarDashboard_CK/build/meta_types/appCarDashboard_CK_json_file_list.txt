@@ -1,0 +1,1 @@
+/home/uy/LT_OTO_CK/CarDashboard_CK/build/appCarDashboard_CK_autogen/include/../EWIEGA46WW/moc_vehiclecontroller.cpp.json

@@ -1,0 +1,17 @@
+--resource
+/home/uy/LT_OTO_CK/CarDashboard_CK/build/Desktop_Qt_6_8_1-Debug/.qt/rcc/qmake_CarDashboard_CK.qrc
+--resource
+/home/uy/LT_OTO_CK/CarDashboard_CK/build/Desktop_Qt_6_8_1-Debug/.qt/rcc/appCarDashboard_CK_raw_qml_0.qrc
+/qt/qml/CarDashboard_CK/Main.qml
+/qt/qml/CarDashboard_CK/Common/QButton.qml
+/qt/qml/CarDashboard_CK/Common/QIndicator.qml
+/qt/qml/CarDashboard_CK/Common/QSlider.qml
+/qt/qml/CarDashboard_CK/Common/QPanel.qml
+/qt/qml/CarDashboard_CK/Common/QLedIndicator.qml
+/qt/qml/CarDashboard_CK/Common/QBadge.qml
+/qt/qml/CarDashboard_CK/Cluster/ClusterWindow.qml
+/qt/qml/CarDashboard_CK/HMI/HMIWindow.qml
+/qt/qml/CarDashboard_CK/HMI/CallPopup.qml
+/qt/qml/CarDashboard_CK/HMI/ActiveCallOverlay.qml
+/qt/qml/CarDashboard_CK/HMI/MessagePopupStack.qml
+/qt/qml/CarDashboard_CK/HMI/HMISideButton.qml

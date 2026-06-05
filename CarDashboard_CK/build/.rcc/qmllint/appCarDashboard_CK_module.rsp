@@ -1,0 +1,10 @@
+-I
+/home/uy/LT_OTO_CK/CarDashboard_CK/build
+-I
+/home/uy/Qt/6.8.1/gcc_64/qml
+--resource
+/home/uy/LT_OTO_CK/CarDashboard_CK/build/.qt/rcc/qmake_CarDashboard_CK.qrc
+--resource
+/home/uy/LT_OTO_CK/CarDashboard_CK/build/.qt/rcc/appCarDashboard_CK_raw_qml_0.qrc
+--module
+CarDashboard_CK

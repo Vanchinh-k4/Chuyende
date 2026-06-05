@@ -1,0 +1,2 @@
+module CarDashboard_CK.Cluster
+ClusterWindow 1.0 ClusterWindow.qml

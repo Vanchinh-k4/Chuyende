@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/CarDashboard_CK">
+    <file alias="qmldir">/home/uy/LT_OTO_CK/CarDashboard_CK/build/Desktop_Qt_6_8_1-Debug/CarDashboard_CK/qmldir</file>
+  </qresource>
+</RCC>
+

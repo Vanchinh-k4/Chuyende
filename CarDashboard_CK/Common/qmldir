@@ -1,0 +1,7 @@
+module CarDashboard_CK.Common
+QButton 1.0 QButton.qml
+QIndicator 1.0 QIndicator.qml
+QSlider 1.0 QSlider.qml
+QPanel 1.0 QPanel.qml
+QLedIndicator 1.0 QLedIndicator.qml
+QBadge 1.0 QBadge.qml

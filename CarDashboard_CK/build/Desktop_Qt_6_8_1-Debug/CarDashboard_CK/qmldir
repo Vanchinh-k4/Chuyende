@@ -1,0 +1,17 @@
+module CarDashboard_CK
+typeinfo appCarDashboard_CK.qmltypes
+prefer :/qt/qml/CarDashboard_CK/
+Main 1.0 Main.qml
+QButton 1.0 Common/QButton.qml
+QIndicator 1.0 Common/QIndicator.qml
+QSlider 1.0 Common/QSlider.qml
+QPanel 1.0 Common/QPanel.qml
+QLedIndicator 1.0 Common/QLedIndicator.qml
+QBadge 1.0 Common/QBadge.qml
+ClusterWindow 1.0 Cluster/ClusterWindow.qml
+HMIWindow 1.0 HMI/HMIWindow.qml
+CallPopup 1.0 HMI/CallPopup.qml
+ActiveCallOverlay 1.0 HMI/ActiveCallOverlay.qml
+MessagePopupStack 1.0 HMI/MessagePopupStack.qml
+HMISideButton 1.0 HMI/HMISideButton.qml
+

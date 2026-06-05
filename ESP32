@@ -1,0 +1,537 @@
+#include <Arduino.h>
+
+#define RIGHT_BUTTON_PIN 32
+#define LEFT_BUTTON_PIN 33
+#define HAZARD_BUTTON_PIN 25
+#define MODE_BUTTON_PIN 26
+
+// ============================================================
+// MỚI SỬA:
+// Thêm 2 nút vật lý cho HMI:
+// CALL_BUTTON_PIN    -> gửi cuộc gọi đến lên Qt
+// MESSAGE_BUTTON_PIN -> gửi tin nhắn đến lên Qt
+// Đấu: GPIO --- nút nhấn --- GND
+// ============================================================
+#define CALL_BUTTON_PIN 27
+#define MESSAGE_BUTTON_PIN 14
+
+#define TACHO_PIN 34
+#define SPEED_PIN 35
+
+// ============================================================
+// MỚI SỬA:
+// Thêm LED phần cứng để nhận dữ liệu chiều ngược từ Qt.
+// Qt gửi trạng thái xi nhan/hazard/call về ESP32.
+// ESP32 dùng các trạng thái này để bật LED.
+// ============================================================
+#define LEFT_LED_PIN 18
+#define RIGHT_LED_PIN 19
+#define CALL_LED_PIN 21
+
+bool rightTurnState = false;
+bool leftTurnState = false;
+bool hazardState = false;
+
+// 0 = NORMAL, 1 = AUTO, 2 = SPORT
+int driveMode = 0;
+
+bool lastRightReading = HIGH;
+bool lastLeftReading = HIGH;
+bool lastHazardReading = HIGH;
+bool lastModeReading = HIGH;
+
+// ============================================================
+// MỚI SỬA:
+// Trạng thái chống dội cho nút cuộc gọi và nút tin nhắn.
+// ============================================================
+bool lastCallReading = HIGH;
+bool lastMessageReading = HIGH;
+
+bool stableRightState = HIGH;
+bool stableLeftState = HIGH;
+bool stableHazardState = HIGH;
+bool stableModeState = HIGH;
+
+// ============================================================
+// MỚI SỬA:
+// Trạng thái ổn định cho nút cuộc gọi và nút tin nhắn.
+// ============================================================
+bool stableCallState = HIGH;
+bool stableMessageState = HIGH;
+
+unsigned long lastRightDebounceTime = 0;
+unsigned long lastLeftDebounceTime = 0;
+unsigned long lastHazardDebounceTime = 0;
+unsigned long lastModeDebounceTime = 0;
+
+// ============================================================
+// MỚI SỬA:
+// Thời gian chống dội cho nút cuộc gọi và tin nhắn.
+// ============================================================
+unsigned long lastCallDebounceTime = 0;
+unsigned long lastMessageDebounceTime = 0;
+
+const unsigned long debounceDelay = 80;
+
+unsigned long lastSendTime = 0;
+const unsigned long sendInterval = 100;
+
+// ============================================================
+// MỚI SỬA:
+// Event gửi 1 lần lên Qt.
+// Khi nhấn nút CALL thì callRequestEvent = true,
+// ESP32 gửi CALL=1 một lần rồi tự đưa về false.
+// Tương tự với MSG.
+// ============================================================
+bool callRequestEvent = false;
+bool messageRequestEvent = false;
+
+// ============================================================
+// MỚI SỬA:
+// Các trạng thái LED do Qt gửi ngược về ESP32.
+// Đây là phần chứng minh dữ liệu đi 2 chiều:
+// ESP32 -> Qt: gửi nút/biến trở
+// Qt -> ESP32: gửi trạng thái LED
+// ============================================================
+bool qtLeftLedState = false;
+bool qtRightLedState = false;
+bool qtHazardLedState = false;
+bool qtCallLedState = false;
+
+unsigned long lastBlinkTime = 0;
+const unsigned long blinkInterval = 500;
+bool ledBlinkState = true;
+
+String qtSerialBuffer = "";
+
+// ============================================================
+// Lọc mượt biến trở để kim đồng hồ không bị nhảy liên tục
+// ============================================================
+float tachoFiltered = 0;
+float speedFiltered = 0;
+
+const float filterAlpha = 0.12;
+const int adcDeadband = 25;
+
+int lastTachoSend = -1;
+int lastSpeedSend = -1;
+
+int readAnalogSmooth(int pin) {
+    long sum = 0;
+
+    for (int i = 0; i < 20; i++) {
+        sum += analogRead(pin);
+        delayMicroseconds(300);
+    }
+
+    return sum / 20;
+}
+
+// ============================================================
+// Hàm xử lý nút nhấn có chống dội
+// reading: giá trị đọc hiện tại
+// lastReading: giá trị đọc lần trước
+// stableState: trạng thái ổn định sau chống dội
+// lastDebounceTime: thời điểm bắt đầu dội
+// return true nếu phát hiện một lần nhấn mới
+// ============================================================
+bool isButtonPressedOnce(bool reading,
+                         bool &lastReading,
+                         bool &stableState,
+                         unsigned long &lastDebounceTime)
+{
+    if (reading != lastReading) {
+        lastDebounceTime = millis();
+    }
+
+    bool pressed = false;
+
+    if ((millis() - lastDebounceTime) > debounceDelay) {
+        if (reading != stableState) {
+            stableState = reading;
+
+            // INPUT_PULLUP:
+            // Không nhấn = HIGH
+            // Nhấn = LOW
+            if (stableState == LOW) {
+                pressed = true;
+            }
+        }
+    }
+
+    lastReading = reading;
+    return pressed;
+}
+
+// ============================================================
+// MỚI SỬA:
+// Xử lý 1 token dạng KEY=VALUE trong lệnh Qt gửi xuống.
+// Ví dụ:
+// L=1
+// R=0
+// H=0
+// CLED=1
+// ============================================================
+void processQtToken(String token) {
+    token.trim();
+
+    int equalIndex = token.indexOf('=');
+    if (equalIndex <= 0) {
+        return;
+    }
+
+    String key = token.substring(0, equalIndex);
+    String value = token.substring(equalIndex + 1);
+
+    key.trim();
+    value.trim();
+
+    int number = value.toInt();
+
+    if (key == "L") {
+        qtLeftLedState = (number == 1);
+    } else if (key == "R") {
+        qtRightLedState = (number == 1);
+    } else if (key == "H") {
+        qtHazardLedState = (number == 1);
+    } else if (key == "CLED") {
+        qtCallLedState = (number == 1);
+    }
+}
+
+// ============================================================
+// MỚI SỬA:
+// Qt gửi xuống ESP32 dạng:
+// OUT:L=1,R=0,H=0,CLED=1
+//
+// L    = trạng thái xi nhan trái trên Cluster
+// R    = trạng thái xi nhan phải trên Cluster
+// H    = trạng thái hazard trên Cluster
+// CLED = trạng thái cuộc gọi đang nghe trên HMI
+// ============================================================
+void processQtCommand(String line) {
+    line.trim();
+
+    if (!line.startsWith("OUT:")) {
+        return;
+    }
+
+    line.remove(0, 4);
+
+    int startIndex = 0;
+
+    while (true) {
+        int commaIndex = line.indexOf(',', startIndex);
+
+        if (commaIndex == -1) {
+            String token = line.substring(startIndex);
+            processQtToken(token);
+            break;
+        }
+
+        String token = line.substring(startIndex, commaIndex);
+        processQtToken(token);
+
+        startIndex = commaIndex + 1;
+    }
+}
+
+// ============================================================
+// MỚI SỬA:
+// Đọc dữ liệu Qt gửi ngược xuống ESP32.
+// Không dùng delay để tránh làm chậm chương trình.
+// ============================================================
+void readQtSerialCommands() {
+    while (Serial.available() > 0) {
+        char c = Serial.read();
+
+        if (c == '\n') {
+            processQtCommand(qtSerialBuffer);
+            qtSerialBuffer = "";
+        } else if (c != '\r') {
+            qtSerialBuffer += c;
+
+            if (qtSerialBuffer.length() > 120) {
+                qtSerialBuffer = "";
+            }
+        }
+    }
+}
+
+// ============================================================
+// MỚI SỬA:
+// Cập nhật LED phần cứng theo trạng thái Qt gửi xuống.
+// Xi nhan trái/phải/hazard sẽ nháy giống Cluster.
+// LED cuộc gọi sáng khi đang nghe máy, tắt khi kết thúc.
+// ============================================================
+void updateHardwareLeds() {
+    if (millis() - lastBlinkTime >= blinkInterval) {
+        lastBlinkTime = millis();
+        ledBlinkState = !ledBlinkState;
+    }
+
+    bool leftLedOutput = false;
+    bool rightLedOutput = false;
+
+    if (qtHazardLedState) {
+        leftLedOutput = ledBlinkState;
+        rightLedOutput = ledBlinkState;
+    } else {
+        leftLedOutput = qtLeftLedState && ledBlinkState;
+        rightLedOutput = qtRightLedState && ledBlinkState;
+    }
+
+    digitalWrite(LEFT_LED_PIN, leftLedOutput ? HIGH : LOW);
+    digitalWrite(RIGHT_LED_PIN, rightLedOutput ? HIGH : LOW);
+    digitalWrite(CALL_LED_PIN, qtCallLedState ? HIGH : LOW);
+}
+
+void setup() {
+    Serial.begin(115200);
+
+    // ============================================================
+    // Các nút nhấn dùng INPUT_PULLUP
+    // Đấu: GPIO --- nút nhấn --- GND
+    // Không cần nối 3.3V vào nút
+    // ============================================================
+    pinMode(RIGHT_BUTTON_PIN, INPUT_PULLUP);
+    pinMode(LEFT_BUTTON_PIN, INPUT_PULLUP);
+    pinMode(HAZARD_BUTTON_PIN, INPUT_PULLUP);
+    pinMode(MODE_BUTTON_PIN, INPUT_PULLUP);
+
+    // ============================================================
+    // MỚI SỬA:
+    // Nút vật lý gửi cuộc gọi đến và tin nhắn đến.
+    // ============================================================
+    pinMode(CALL_BUTTON_PIN, INPUT_PULLUP);
+    pinMode(MESSAGE_BUTTON_PIN, INPUT_PULLUP);
+
+    // ============================================================
+    // MỚI SỬA:
+    // LED phần cứng nhận trạng thái từ Qt.
+    // ============================================================
+    pinMode(LEFT_LED_PIN, OUTPUT);
+    pinMode(RIGHT_LED_PIN, OUTPUT);
+    pinMode(CALL_LED_PIN, OUTPUT);
+
+    digitalWrite(LEFT_LED_PIN, LOW);
+    digitalWrite(RIGHT_LED_PIN, LOW);
+    digitalWrite(CALL_LED_PIN, LOW);
+
+    analogReadResolution(12);
+
+    analogSetPinAttenuation(TACHO_PIN, ADC_11db);
+    analogSetPinAttenuation(SPEED_PIN, ADC_11db);
+
+    int t0 = readAnalogSmooth(TACHO_PIN);
+    int s0 = readAnalogSmooth(SPEED_PIN);
+
+    tachoFiltered = t0;
+    speedFiltered = s0;
+}
+
+void loop() {
+    // ============================================================
+    // MỚI SỬA:
+    // Luôn đọc lệnh Qt gửi xuống trước để LED phản hồi nhanh.
+    // ============================================================
+    readQtSerialCommands();
+
+    bool rightReading = digitalRead(RIGHT_BUTTON_PIN);
+    bool leftReading = digitalRead(LEFT_BUTTON_PIN);
+    bool hazardReading = digitalRead(HAZARD_BUTTON_PIN);
+    bool modeReading = digitalRead(MODE_BUTTON_PIN);
+
+    // ============================================================
+    // MỚI SỬA:
+    // Đọc thêm nút cuộc gọi và tin nhắn.
+    // ============================================================
+    bool callReading = digitalRead(CALL_BUTTON_PIN);
+    bool messageReading = digitalRead(MESSAGE_BUTTON_PIN);
+
+    // ============================================================
+    // Nút xi nhan phải
+    // Nhấn lần 1 bật, nhấn lần 2 tắt
+    // Nếu hazard đang bật thì không cho bật xi nhan riêng
+    // ============================================================
+    if (isButtonPressedOnce(rightReading,
+                            lastRightReading,
+                            stableRightState,
+                            lastRightDebounceTime)) {
+        if (!hazardState) {
+            rightTurnState = !rightTurnState;
+
+            if (rightTurnState) {
+                leftTurnState = false;
+            }
+        }
+    }
+
+    // ============================================================
+    // Nút xi nhan trái
+    // Nhấn lần 1 bật, nhấn lần 2 tắt
+    // Nếu hazard đang bật thì không cho bật xi nhan riêng
+    // ============================================================
+    if (isButtonPressedOnce(leftReading,
+                            lastLeftReading,
+                            stableLeftState,
+                            lastLeftDebounceTime)) {
+        if (!hazardState) {
+            leftTurnState = !leftTurnState;
+
+            if (leftTurnState) {
+                rightTurnState = false;
+            }
+        }
+    }
+
+    // ============================================================
+    // Nút hazard / cảnh báo
+    // Nhấn lần 1 bật cảnh báo, nhấn lần 2 tắt
+    // Khi bật hazard thì tắt xi nhan trái/phải riêng
+    // ============================================================
+    if (isButtonPressedOnce(hazardReading,
+                            lastHazardReading,
+                            stableHazardState,
+                            lastHazardDebounceTime)) {
+        hazardState = !hazardState;
+
+        if (hazardState) {
+            leftTurnState = false;
+            rightTurnState = false;
+        }
+    }
+
+    // ============================================================
+    // Nút chuyển chế độ lái
+    // Mỗi lần nhấn chuyển:
+    // NORMAL -> AUTO -> SPORT -> NORMAL
+    // ============================================================
+    if (isButtonPressedOnce(modeReading,
+                            lastModeReading,
+                            stableModeState,
+                            lastModeDebounceTime)) {
+        driveMode++;
+
+        if (driveMode > 2) {
+            driveMode = 0;
+        }
+    }
+
+    // ============================================================
+    // MỚI SỬA:
+    // Nút vật lý gửi cuộc gọi đến lên HMI.
+    // ESP32 chỉ gửi CALL=1 một lần khi phát hiện nhấn.
+    // ============================================================
+    if (isButtonPressedOnce(callReading,
+                            lastCallReading,
+                            stableCallState,
+                            lastCallDebounceTime)) {
+        callRequestEvent = true;
+    }
+
+    // ============================================================
+    // MỚI SỬA:
+    // Nút vật lý gửi tin nhắn đến lên HMI.
+    // ESP32 chỉ gửi MSG=1 một lần khi phát hiện nhấn.
+    // ============================================================
+    if (isButtonPressedOnce(messageReading,
+                            lastMessageReading,
+                            stableMessageState,
+                            lastMessageDebounceTime)) {
+        messageRequestEvent = true;
+    }
+
+    int tachoRaw = readAnalogSmooth(TACHO_PIN);
+    int speedRaw = readAnalogSmooth(SPEED_PIN);
+
+    tachoFiltered = filterAlpha * tachoRaw + (1.0 - filterAlpha) * tachoFiltered;
+    speedFiltered = filterAlpha * speedRaw + (1.0 - filterAlpha) * speedFiltered;
+
+    int tachoValue = (int)tachoFiltered;
+    int speedValue = (int)speedFiltered;
+
+    if (lastTachoSend >= 0 && abs(tachoValue - lastTachoSend) < adcDeadband) {
+        tachoValue = lastTachoSend;
+    }
+
+    if (lastSpeedSend >= 0 && abs(speedValue - lastSpeedSend) < adcDeadband) {
+        speedValue = lastSpeedSend;
+    }
+
+    // ============================================================
+    // MỚI SỬA:
+    // Cập nhật LED theo lệnh Qt gửi xuống.
+    // ============================================================
+    updateHardwareLeds();
+
+    if (millis() - lastSendTime >= sendInterval) {
+        lastSendTime = millis();
+
+        lastTachoSend = tachoValue;
+        lastSpeedSend = speedValue;
+
+        // ========================================================
+        // Gửi dữ liệu sang Qt
+        //
+        // L = xi nhan trái
+        // R = xi nhan phải
+        // H = hazard / cảnh báo
+        // M = chế độ lái: 0 NORMAL, 1 AUTO, 2 SPORT
+        // T = tachometer
+        // S = speedometer
+        // CALL = gửi cuộc gọi đến, 1 lần rồi về 0
+        // MSG  = gửi tin nhắn đến, 1 lần rồi về 0
+        //
+        // BR/BL/BH/BM/BC/BMSG chỉ để debug trạng thái nút thật
+        // ========================================================
+        Serial.print("L=");
+        Serial.print(leftTurnState ? 1 : 0);
+
+        Serial.print(",R=");
+        Serial.print(rightTurnState ? 1 : 0);
+
+        Serial.print(",H=");
+        Serial.print(hazardState ? 1 : 0);
+
+        Serial.print(",M=");
+        Serial.print(driveMode);
+
+        Serial.print(",T=");
+        Serial.print(tachoValue);
+
+        Serial.print(",S=");
+        Serial.print(speedValue);
+
+        Serial.print(",CALL=");
+        Serial.print(callRequestEvent ? 1 : 0);
+
+        Serial.print(",MSG=");
+        Serial.print(messageRequestEvent ? 1 : 0);
+
+        Serial.print(",BR=");
+        Serial.print(rightReading == LOW ? 0 : 1);
+
+        Serial.print(",BL=");
+        Serial.print(leftReading == LOW ? 0 : 1);
+
+        Serial.print(",BH=");
+        Serial.print(hazardReading == LOW ? 0 : 1);
+
+        Serial.print(",BM=");
+        Serial.print(modeReading == LOW ? 0 : 1);
+
+        Serial.print(",BC=");
+        Serial.print(callReading == LOW ? 0 : 1);
+
+        Serial.print(",BMSG=");
+        Serial.println(messageReading == LOW ? 0 : 1);
+
+        // ========================================================
+        // MỚI SỬA:
+        // CALL và MSG là sự kiện 1 lần, gửi xong thì reset.
+        // ========================================================
+        callRequestEvent = false;
+        messageRequestEvent = false;
+    }
+}

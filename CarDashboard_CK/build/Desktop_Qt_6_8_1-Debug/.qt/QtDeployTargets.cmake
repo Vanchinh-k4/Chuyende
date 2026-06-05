@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appCarDashboard_CK_FILE /home/uy/LT_OTO_CK/CarDashboard_CK/build/Desktop_Qt_6_8_1-Debug/appCarDashboard_CK)
+set(__QT_DEPLOY_TARGET_appCarDashboard_CK_TYPE EXECUTABLE)

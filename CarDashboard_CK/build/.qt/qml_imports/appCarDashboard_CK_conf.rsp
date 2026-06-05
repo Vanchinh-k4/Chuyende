@@ -1,0 +1,14 @@
+-rootPath
+/home/uy/LT_OTO_CK/CarDashboard_CK
+-cmake-output
+-output-file
+/home/uy/LT_OTO_CK/CarDashboard_CK/build/.qt/qml_imports/appCarDashboard_CK_conf.cmake
+-importPath
+/home/uy/LT_OTO_CK/CarDashboard_CK/build/CarDashboard_CK
+-importPath
+/home/uy/LT_OTO_CK/CarDashboard_CK/build
+-importPath
+/home/uy/Qt/6.8.1/gcc_64/qml
+-qrcFiles
+/home/uy/LT_OTO_CK/CarDashboard_CK/build/.qt/rcc/qmake_CarDashboard_CK.qrc
+/home/uy/LT_OTO_CK/CarDashboard_CK/build/.qt/rcc/appCarDashboard_CK_raw_qml_0.qrc

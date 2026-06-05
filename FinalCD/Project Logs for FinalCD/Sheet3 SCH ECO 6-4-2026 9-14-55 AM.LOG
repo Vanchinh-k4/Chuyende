@@ -1,0 +1,8 @@
+Change Component Comment: Designator=Hazard Old Comment=Hazard New Comment=Cancel
+Change Component Comment: Designator=Mode Old Comment=Mode New Comment=Oke
+Change Component Designator: OldDesignator=Call NewDesignator=Call?
+Change Component Designator: OldDesignator=Hazard NewDesignator=Cancel?
+Change Component Designator: OldDesignator=LL NewDesignator=LL?
+Change Component Designator: OldDesignator=LR NewDesignator=LR?
+Change Component Designator: OldDesignator=Mess NewDesignator=Mess?
+Change Component Designator: OldDesignator=Mode NewDesignator=Ok?

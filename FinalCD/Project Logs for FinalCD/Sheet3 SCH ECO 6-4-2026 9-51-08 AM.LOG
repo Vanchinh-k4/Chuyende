@@ -1,0 +1,4 @@
+Remove Pin=C3-9 From Net=Mode
+Change Component Comment: Designator=Mode Old Comment=Mode New Comment=Oke
+Change Component Designator: OldDesignator=Mode NewDesignator=Ok?
+Add Pin To Net: Pin=C3-9 Old Net=Mode New Net=HiBeam

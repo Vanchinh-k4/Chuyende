@@ -1,0 +1,3 @@
+Remove Pin=C3-9 From Net=Mode
+Remove Pin=Hi-1 From Net=HiBeam
+Add Pin To Net: Pin=C3-9 Old Net=Mode New Net=HiBeam

@@ -1,0 +1,4 @@
+Added Component: Designator=Hi(SW2)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=HiBeam Pin=Hi-1
+Added Member To Class: ClassName=Sheet3 Member=Component Hi Mess

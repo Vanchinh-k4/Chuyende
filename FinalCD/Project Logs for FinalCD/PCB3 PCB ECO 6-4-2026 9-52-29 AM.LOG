@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=HiBeam Pin=C3-9
+Added Component: Designator=Hi(SW2)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Mode Pin=C3-9
+Added Member To Class: ClassName=Sheet3 Member=Component Hi Mess

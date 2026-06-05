@@ -1,0 +1,23 @@
+Removed Pin From Net: NetName=Mode Pin=C?-1
+Removed Pin From Net: NetName=LedLeft Pin=C?-2
+Removed Pin From Net: NetName=LRight Pin=C?-3
+Removed Pin From Net: NetName=Hazard Pin=C?-4
+Removed Pin From Net: NetName=LCall Pin=C?-5
+Removed Pin From Net: NetName=LLeft Pin=C?-6
+Removed Pin From Net: NetName=RPM Pin=C?-7
+Removed Pin From Net: NetName=Speed Pin=C?-10
+Removed Pin From Net: NetName=Calling Pin=C?-20
+Removed Pin From Net: NetName=Mess Pin=C?-21
+Added Pin To Net: NetName=LedLeft Pin=C?-1
+Added Pin To Net: NetName=RPM Pin=C?-3
+Added Pin To Net: NetName=Speed Pin=C?-4
+Added Pin To Net: NetName=Hazard Pin=C?-5
+Added Pin To Net: NetName=Calling Pin=C?-6
+Added Pin To Net: NetName=Mess Pin=C?-7
+Added Pin To Net: NetName=LRight Pin=C?-10
+Added Pin To Net: NetName=LLeft Pin=C?-20
+Added Pin To Net: NetName=Mode Pin=C?-21
+Added Pin To Net: NetName=LedCall Pin=C?-2
+Added Net: Name=LedCall
+Added Member To Class: ClassName=Sheet4 Member=Component R? 1k
+Added Member To Class: ClassName=Sheet4 Member=Component R? 1k

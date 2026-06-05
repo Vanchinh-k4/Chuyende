@@ -1,0 +1,87 @@
+Added Component: Designator=C3(MODULE_ESP32-C3_SUPERMINI_TH)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif+Systems/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Espressif Systems"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESP32-C3 SuperMini_TH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif+Systems/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Call?(SW2)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Component: Designator=Fog(SW2)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Component: Designator=Hi(SW2)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Component: Designator=Left(LED-3)
+Add component (AddParameter): Name = "Value"; Value = "LED 3 ly Single Colour"; VariantName = "[No Variations]"
+Added Component: Designator=LL?(SW2)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Component: Designator=LR?(SW2)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Component: Designator=Mess?(SW2)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Component: Designator=Ok?(SW2)
+Add component (AddParameter): Name = "Value"; Value = "SW chip 2 pin"; VariantName = "[No Variations]"
+Added Component: Designator=R1(R1/4W)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=R2(R1/4W)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=Right(LED-3)
+Add component (AddParameter): Name = "Value"; Value = "LED 3 ly Single Colour"; VariantName = "[No Variations]"
+Added Component: Designator=RPM(VOL_SMD)
+Add component (AddParameter): Name = "Value"; Value = "Volume 50k"; VariantName = "[No Variations]"
+Added Component: Designator=Speed(VOL_SMD)
+Add component (AddParameter): Name = "Value"; Value = "Volume 50k"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=LedRight Pin=C3-0
+Added Pin To Net: NetName=LedLeft Pin=C3-1
+Added Pin To Net: NetName=LLeft Pin=C3-2
+Added Pin To Net: NetName=3.3 Pin=C3-3.3
+Added Pin To Net: NetName=LRight Pin=C3-3
+Added Pin To Net: NetName=HiBeam Pin=C3-4
+Added Pin To Net: NetName=FogBeam Pin=C3-5
+Added Pin To Net: NetName=RPM Pin=C3-7
+Added Pin To Net: NetName=Speed Pin=C3-8
+Added Pin To Net: NetName=HiBeam Pin=C3-9
+Added Pin To Net: NetName=Calling Pin=C3-20
+Added Pin To Net: NetName=Mess Pin=C3-21
+Added Pin To Net: NetName=GND Pin=C3-G
+Added Pin To Net: NetName=Calling Pin=Call?-1
+Added Pin To Net: NetName=GND Pin=Call?-2
+Added Pin To Net: NetName=FogBeam Pin=Fog-1
+Added Pin To Net: NetName=GND Pin=Fog-2
+Added Pin To Net: NetName=HiBeam Pin=Hi-1
+Added Pin To Net: NetName=NetLeft_1 Pin=Left-1
+Added Pin To Net: NetName=GND Pin=Left-2
+Added Pin To Net: NetName=LLeft Pin=LL?-1
+Added Pin To Net: NetName=GND Pin=LL?-2
+Added Pin To Net: NetName=LRight Pin=LR?-1
+Added Pin To Net: NetName=GND Pin=LR?-2
+Added Pin To Net: NetName=Mess Pin=Mess?-1
+Added Pin To Net: NetName=GND Pin=Mess?-2
+Added Pin To Net: NetName=Mode Pin=Ok?-1
+Added Pin To Net: NetName=GND Pin=Ok?-2
+Added Pin To Net: NetName=LedLeft Pin=R1-1
+Added Pin To Net: NetName=NetLeft_1 Pin=R1-2
+Added Pin To Net: NetName=LedRight Pin=R2-1
+Added Pin To Net: NetName=NetR2_2 Pin=R2-2
+Added Pin To Net: NetName=NetR2_2 Pin=Right-1
+Added Pin To Net: NetName=GND Pin=Right-2
+Added Pin To Net: NetName=3.3 Pin=RPM-1
+Added Pin To Net: NetName=Speed Pin=RPM-2
+Added Pin To Net: NetName=GND Pin=RPM-3
+Added Pin To Net: NetName=3.3 Pin=Speed-1
+Added Pin To Net: NetName=RPM Pin=Speed-2
+Added Pin To Net: NetName=GND Pin=Speed-3
+Added Member To Class: ClassName=Sheet3 Member=Component C3 ESP32-C3_SUPERMINI_TH
+Added Member To Class: ClassName=Sheet3 Member=Component Call? Call
+Added Member To Class: ClassName=Sheet3 Member=Component Fog Call
+Added Member To Class: ClassName=Sheet3 Member=Component Hi Mess
+Added Member To Class: ClassName=Sheet3 Member=Component Left LED
+Added Member To Class: ClassName=Sheet3 Member=Component LL? LL
+Added Member To Class: ClassName=Sheet3 Member=Component LR? LR
+Added Member To Class: ClassName=Sheet3 Member=Component Mess? Mess
+Added Member To Class: ClassName=Sheet3 Member=Component Ok? Oke
+Added Member To Class: ClassName=Sheet3 Member=Component R1 1k
+Added Member To Class: ClassName=Sheet3 Member=Component R2 1k
+Added Member To Class: ClassName=Sheet3 Member=Component Right LED
+Added Member To Class: ClassName=Sheet3 Member=Component RPM 100K
+Added Member To Class: ClassName=Sheet3 Member=Component Speed 100K

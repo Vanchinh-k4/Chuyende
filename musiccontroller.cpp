@@ -25,13 +25,17 @@ void MusicController::loadInitialData()
     m_allCustomPlaylists.clear();
     m_customPlaylistsInfo.clear();
 
-    auto createSong = [](QString title, QString artist, QString duration) -> QVariantMap {
+    int indexCounter = 0;
+
+    auto createSong = [&indexCounter](QString title, QString artist, QString duration) -> QVariantMap {
         QVariantMap song;
         song["title"] = title;
         song["artist"] = artist;
         song["duration"] = duration;
         song["isPlaying"] = false;
         song["isFavorite"] = false;
+
+        song["originalIndex"] = indexCounter++;
         return song;
     };
     m_usbPlaylist.append(createSong("Đừng làm trái tim anh đau", "Sơn Tùng M-TP", "5:25"));
@@ -174,6 +178,7 @@ void MusicController::addSong(QString title, QString artist, QString duration)
     newSong["duration"] = duration;
     newSong["isPlaying"] = false;
     newSong["isFavorite"] = false;
+    newSong["originalIndex"] = m_usbPlaylist.count();
     m_playlist.append(newSong);
     syncActivePlaylist();
     emit playlistChanged();
@@ -267,7 +272,11 @@ void MusicController::playSong(int index)
 {
     if (index < 0 || index >= m_playlist.count()) return;
 
-    QString cmd = QString("play_track:%1").arg(index + 1);
+    // 1. RÚT LẤY "CĂN CƯỚC CÔNG DÂN" (VỊ TRÍ GỐC) CỦA BÀI HÁT
+    int originalIdx = m_playlist[index].toMap()["originalIndex"].toInt();
+
+    // 2. ÉP GỬI LỆNH XUỐNG ESP32 BẰNG VỊ TRÍ GỐC NÀY
+    QString cmd = QString("play_track:%1").arg(originalIdx + 1);
     emit requestCommandESP(cmd);
 
     m_currentSongIndex = index;
@@ -282,6 +291,7 @@ void MusicController::playSong(int index)
     QString title = playingSong["title"].toString();
     QString artist = playingSong["artist"].toString();
 
+    // Cập nhật Nghe gần đây (Recent Playlist)
     for (int i = 0; i < m_recentPlaylist.count(); ++i) {
         if (m_recentPlaylist[i].toMap()["title"] == title && m_recentPlaylist[i].toMap()["artist"] == artist) {
             m_recentPlaylist.removeAt(i);
@@ -301,7 +311,7 @@ void MusicController::playSong(int index)
     emit currentSongIndexChanged();
     emit songProgressChanged();
     emit isPlayingChanged();
-    emit playingSongInfoChanged(); // THÔNG BÁO CHO GIAO DIỆN CẬP NHẬT
+    emit playingSongInfoChanged();
 }
 
 void MusicController::nextSong()

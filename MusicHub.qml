@@ -6,7 +6,7 @@ Item {
     id: hubRoot
 
     Component.onCompleted: {
-        contentLoader.setSource("PlaylistView.qml", { "pageTitle": "Tất cả bài hát (USB)", "playlistType": "all" })
+        contentLoader.setSource("PlaylistView.qml", { "pageTitle": "Tất cả bài hát", "playlistType": "all" })
     }
 
     ColumnLayout {

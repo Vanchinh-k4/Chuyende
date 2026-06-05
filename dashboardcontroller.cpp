@@ -3,15 +3,16 @@
 DashboardController::DashboardController(QObject *parent)
     : QObject(parent),
     m_speed(0), m_tacho(0), m_speedAngle(-120.0), m_tachoAngle(-120.0),
-    m_turnLeft(false), m_turnRight(false), m_hiBeam(false), m_engineOil(false), m_battery(false)
+    m_turnLeft(false), m_turnRight(false), m_hiBeam(false),
+    m_fogLight(false), m_dimLight(false) // Đã đồng bộ tên biến mới
 {
-    // THÊM MỚI: Khởi tạo kết nối USB ngay khi chạy app
+    // Khởi tạo kết nối USB ngay khi chạy app
     serial = new QSerialPort(this);
     connectToESP();
     connect(serial, &QSerialPort::readyRead, this, &DashboardController::readSerialData);
 }
 
-// THÊM MỚI: Hàm tự động quét và mở cổng kết nối với ESP32
+// Hàm tự động quét và mở cổng kết nối với ESP32
 void DashboardController::connectToESP() {
     for (const QSerialPortInfo &info : QSerialPortInfo::availablePorts()) {
         serial->setPortName(info.portName());
@@ -19,6 +20,8 @@ void DashboardController::connectToESP() {
 
         if (serial->open(QIODevice::ReadWrite)) {
             qDebug() << "Đã kết nối ESP32 tại cổng:" << info.portName();
+
+            // GIỮ LẠI TỪ CODE BẠN KIA: Phát lệnh pause để ổn định âm thanh lúc khởi động
             serial->write("pause\n");
             serial->flush();
             return;
@@ -27,7 +30,7 @@ void DashboardController::connectToESP() {
     qDebug() << "LỖI: Không tìm thấy mạch ESP32. Hãy kiểm tra cáp USB!";
 }
 
-// THÊM MỚI: Xử lý dữ liệu bay từ cáp USB vào
+// Xử lý dữ liệu JSON truyền từ ESP32 lên màn hình QT
 void DashboardController::readSerialData() {
     while (serial->canReadLine()) {
         QByteArray data = serial->readLine().trimmed();
@@ -38,7 +41,6 @@ void DashboardController::readSerialData() {
         if (error.error == QJsonParseError::NoError && doc.isObject()) {
             QJsonObject obj = doc.object();
 
-            // Đọc JSON và nạp vào 2 hàm Setters đã có sẵn của bạn
             if (obj.contains("speed")) {
                 setSpeed(obj["speed"].toInt());
             }
@@ -54,29 +56,34 @@ void DashboardController::readSerialData() {
             if (obj.contains("hiBeam")) {
                 setHiBeam(obj["hiBeam"].toBool());
             }
-            if (obj.contains("engineOil")) {
-                setEngineOil(obj["engineOil"].toBool());
+            // Đã đổi key JSON từ "engineOil" -> "fogLight" cho đồng bộ với RTOS trên ESP32
+            if (obj.contains("fogLight")) {
+                setFogLight(obj["fogLight"].toBool());
             }
-            if (obj.contains("battery")) {
-                setBattery(obj["battery"].toBool());
+            // Đã đổi key JSON từ "battery" -> "dimLight" cho đồng bộ với RTOS trên ESP32
+            if (obj.contains("dimLight")) {
+                setDimLight(obj["dimLight"].toBool());
             }
         }
     }
 }
 
+// Hàm đẩy lệnh điều khiển nhạc từ QML xuống ESP32
 void DashboardController::sendCommandToESP(QString cmd) {
     if (serial && serial->isOpen()) {
-        // BẮT BUỘC có "\n" để ESP32 biết câu lệnh đã kết thúc
+        // BẮT BUỘC có "\n" để lệnh FreeRTOS bên dưới ESP32 nhận biết được
         QString commandToSend = cmd + "\n";
         serial->write(commandToSend.toUtf8());
-        serial->flush(); // Ép đẩy dữ liệu đi ngay lập tức
+        serial->flush();
         qDebug() << "Đã gửi lệnh xuống ESP32:" << cmd;
     } else {
         qDebug() << "LỖI: Cổng USB chưa mở, không thể gửi lệnh!";
     }
 }
 
-//  SLIDERS VÀ LOGIC TÍNH GÓC
+// =========================================================
+// SLIDERS VÀ LOGIC TÍNH GÓC KIM ĐỒNG HỒ
+// =========================================================
 int DashboardController::speed() const { return m_speed; }
 double DashboardController::speedAngle() const { return m_speedAngle; }
 
@@ -105,12 +112,20 @@ void DashboardController::setTacho(int tacho) {
     emit tachoAngleChanged();
 }
 
-//  BUTTONS
+// =========================================================
+// BUTTONS VÀ LOGIC KHÓA LẪN (MUTUAL EXCLUSIVITY) ĐÃ ĐỒNG BỘ
+// =========================================================
+
 bool DashboardController::turnLeft() const { return m_turnLeft; }
 void DashboardController::setTurnLeft(bool turnLeft) {
     if (m_turnLeft == turnLeft) return;
     m_turnLeft = turnLeft;
     emit turnLeftChanged();
+
+    // Khóa lẫn Xi-nhan: Bật trái thì ép phải tắt
+    if (m_turnLeft) {
+        setTurnRight(false);
+    }
 }
 
 bool DashboardController::turnRight() const { return m_turnRight; }
@@ -118,6 +133,11 @@ void DashboardController::setTurnRight(bool turnRight) {
     if (m_turnRight == turnRight) return;
     m_turnRight = turnRight;
     emit turnRightChanged();
+
+    // Khóa lẫn Xi-nhan: Bật phải thì ép trái tắt
+    if (m_turnRight) {
+        setTurnLeft(false);
+    }
 }
 
 bool DashboardController::hiBeam() const { return m_hiBeam; }
@@ -125,18 +145,36 @@ void DashboardController::setHiBeam(bool hiBeam) {
     if (m_hiBeam == hiBeam) return;
     m_hiBeam = hiBeam;
     emit hiBeamChanged();
+
+    // Khóa lẫn Cụm Đèn: Bật đèn Xa (Pha) thì tắt đèn Gần (Cốt) và Phá sương
+    if (m_hiBeam) {
+        setFogLight(false);
+        setDimLight(false);
+    }
 }
 
-bool DashboardController::engineOil() const { return m_engineOil; }
-void DashboardController::setEngineOil(bool engineOil) {
-    if (m_engineOil == engineOil) return;
-    m_engineOil = engineOil;
-    emit engineOilChanged();
+bool DashboardController::fogLight() const { return m_fogLight; }
+void DashboardController::setFogLight(bool fogLight) {
+    if (m_fogLight == fogLight) return;
+    m_fogLight = fogLight;
+    emit fogLightChanged();
+
+    // Khóa lẫn Cụm Đèn: Bật đèn Phá sương thì tắt đèn Xa (Pha) và Gần (Cốt)
+    if (m_fogLight) {
+        setHiBeam(false);
+        setDimLight(false);
+    }
 }
 
-bool DashboardController::battery() const { return m_battery; }
-void DashboardController::setBattery(bool battery) {
-    if (m_battery == battery) return;
-    m_battery = battery;
-    emit batteryChanged();
+bool DashboardController::dimLight() const { return m_dimLight; }
+void DashboardController::setDimLight(bool dimLight) {
+    if (m_dimLight == dimLight) return;
+    m_dimLight = dimLight;
+    emit dimLightChanged();
+
+    // Khóa lẫn Cụm Đèn: Bật đèn Gần (Cốt) thì tắt đèn Xa (Pha) và Phá sương
+    if (m_dimLight) {
+        setHiBeam(false);
+        setFogLight(false);
+    }
 }

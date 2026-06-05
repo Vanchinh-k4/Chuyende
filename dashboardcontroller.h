@@ -6,6 +6,7 @@
 #include <QSerialPortInfo>  // THÊM MỚI
 #include <QJsonDocument>    // THÊM MỚI
 #include <QJsonObject>      // THÊM MỚI
+
 class DashboardController : public QObject
 {
     Q_OBJECT
@@ -22,8 +23,8 @@ class DashboardController : public QObject
     Q_PROPERTY(bool turnLeft READ turnLeft WRITE setTurnLeft NOTIFY turnLeftChanged)
     Q_PROPERTY(bool turnRight READ turnRight WRITE setTurnRight NOTIFY turnRightChanged)
     Q_PROPERTY(bool hiBeam READ hiBeam WRITE setHiBeam NOTIFY hiBeamChanged)
-    Q_PROPERTY(bool engineOil READ engineOil WRITE setEngineOil NOTIFY engineOilChanged)
-    Q_PROPERTY(bool battery READ battery WRITE setBattery NOTIFY batteryChanged)
+    Q_PROPERTY(bool fogLight READ fogLight WRITE setFogLight NOTIFY fogLightChanged) // ĐÃ ĐỔI THÀNH FOG LIGHT
+    Q_PROPERTY(bool dimLight READ dimLight WRITE setDimLight NOTIFY dimLightChanged) // ĐÃ ĐỔI THÀNH DIM LIGHT
 
 public:
     explicit DashboardController(QObject *parent = nullptr);
@@ -36,8 +37,8 @@ public:
     bool turnLeft() const;
     bool turnRight() const;
     bool hiBeam() const;
-    bool engineOil() const;
-    bool battery() const;
+    bool fogLight() const; // ĐÃ ĐỔI
+    bool dimLight() const; // ĐÃ ĐỔI
 
 public slots:
     void setSpeed(int speed);
@@ -45,9 +46,15 @@ public slots:
     void setTurnLeft(bool turnLeft);
     void setTurnRight(bool turnRight);
     void setHiBeam(bool hiBeam);
-    void setEngineOil(bool engineOil);
-    void setBattery(bool battery);
+
+    // void setEngineOil(bool engineOil);
+    // void setBattery(bool battery);
+    // void sendCommandToESP(QString cmd);
+
+    void setFogLight(bool fogLight); // ĐÃ ĐỔI
+    void setDimLight(bool dimLight); // ĐÃ ĐỔI
     void sendCommandToESP(QString cmd);
+
 private slots:                     // <--- THÊM KHU VỰC NÀY
     void readSerialData();         // <--- THÊM DÒNG NÀY
 
@@ -60,8 +67,8 @@ signals:
     void turnLeftChanged();
     void turnRightChanged();
     void hiBeamChanged();
-    void engineOilChanged();
-    void batteryChanged();
+    void fogLightChanged(); // ĐÃ ĐỔI
+    void dimLightChanged(); // ĐÃ ĐỔI
 
 private:
     int m_speed;
@@ -72,8 +79,13 @@ private:
     bool m_turnLeft;
     bool m_turnRight;
     bool m_hiBeam;
-    bool m_engineOil;
-    bool m_battery;
+
+    // bool m_engineOil;
+    // bool m_battery;
+
+    bool m_fogLight; // ĐÃ ĐỔI
+    bool m_dimLight; // ĐÃ ĐỔI
+
 
     QSerialPort *serial;   // THÊM MỚI: Đối tượng quản lý cáp USB
     void connectToESP();   // THÊM MỚI: Hàm khởi tạo kết nối

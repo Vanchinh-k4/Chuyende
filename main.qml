@@ -22,9 +22,6 @@ Window {
         }
     }
 
-    // =========================================================
-    // 1. TỰ ĐỘNG CĂN CHỈNH MÀN MUSIC (BÊN TRÁI)
-    // =========================================================
     Component.onCompleted: {
         var screenW = Screen.desktopAvailableWidth
         var screenH = Screen.desktopAvailableHeight
@@ -37,9 +34,10 @@ Window {
 
         var date = new Date()
         root.currentTimeStr = Qt.formatDateTime(date, "HH:mm")
+
+        // Gọi màn hình Ô tô
         showCarWindow()
     }
-
     function navigateTo(pageId, pageUrl) {
         if (root.activePage !== pageId) {
             root.activePage = pageId
@@ -47,7 +45,9 @@ Window {
         }
     }
 
-    // TOP BAR
+    // =========================================================
+    // GIAO DIỆN: TOP BAR
+    // =========================================================
     Rectangle {
         id: topBar
         height: 50
@@ -84,15 +84,19 @@ Window {
             anchors.verticalCenter: parent.verticalCenter
             spacing: 20
 
+
             Text { text: "25°C"; color: "#C3C3C3"; font.pixelSize: 14 }
             Text { text: root.currentTimeStr; color: "#C3C3C3"; font.pixelSize: 14 }
+
 
             Image { source: "qrc:/image_icons/wifi.png"; width: 25; height: 25; fillMode: Image.PreserveAspectFit }
             Image { source: "qrc:/image_icons/bluetooth.png"; width: 25; height: 25; fillMode: Image.PreserveAspectFit }
         }
     }
 
-    // RIGHT BAR
+    // =========================================================
+    // GIAO DIỆN: RIGHT BAR MENU
+    // =========================================================
     Rectangle {
         id: rightBar
         width: 80
@@ -175,7 +179,9 @@ Window {
             color: "#0f111a"
             flags: Qt.Window
 
+
             DashboardCar { anchors.fill: parent }
+
 
             Connections {
                 target: innerCarWindow
@@ -196,12 +202,14 @@ Window {
 
         var screenW = Screen.desktopAvailableWidth
 
+
         // Setup khối Car: Chiếm 58% màn hình, chừa lại khe hở 1% ở giữa 2 màn hình
         carWindowInstance.width = screenW * 0.58
         carWindowInstance.height = root.height // Ép bằng chiều cao màn Music (520)
 
         carWindowInstance.x = root.x + root.width + (screenW * 0.01) // Xếp ngay sát bên phải
         carWindowInstance.y = root.y // Phẳng hàng tuyệt đối với màn Music
+
 
         carWindowInstance.show()
         carWindowInstance.raise()

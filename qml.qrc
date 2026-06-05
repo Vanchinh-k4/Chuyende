@@ -95,6 +95,8 @@
         <file alias="light-high.svg">Data_Lab05/Qt/img_Lab05/icons/icons-right/mdi_car-light-high.svg</file>
         <file alias="seatbelt.svg">Data_Lab05/Qt/img_Lab05/icons/icons-right/mdi_seatbelt.svg</file>
         <file alias="right-two.svg">Data_Lab05/Qt/img_Lab05/icons/icons-right/icon-park-solid_right-two.svg</file>
+        <file alias="light-fog2.svg">Data_Lab05/Qt/img_Lab05/icons/icons-right/mdi_car-light-fog (copy).svg</file>
+        <file alias="light-dimmed2.svg">Data_Lab05/Qt/img_Lab05/icons/icons-right/mdi_car-light-dimmed (copy).svg</file>
     </qresource>
     <qresource prefix="/icons-right-checked">
         <file alias="parking.svg">Data_Lab05/Qt/img_Lab05/icons/icons-right-checked/mdi_car-brake-parking.svg</file>

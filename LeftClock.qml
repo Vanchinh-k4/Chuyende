@@ -16,4 +16,15 @@ Item {
 
         Behavior on rotation { NumberAnimation { duration: 200 } }
     }
+
+    // THÊM HÌNH TRÒN TẠI TÂM (ĐUÔI KIM)
+    Rectangle {
+        width: 20
+        height: 20
+        radius: 10
+        color: "#111111" // Màu tối phù hợp với nền bảng điều khiển
+        border.color: "#555555"
+        border.width: 2
+        anchors.centerIn: parent
+    }
 }

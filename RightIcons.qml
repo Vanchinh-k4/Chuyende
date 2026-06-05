@@ -43,7 +43,9 @@ Item {
         anchors.topMargin: 40
     }
     Image {
-        source: "qrc:/icons-right/light-dimmed.svg"
+        source: myController.hiBeam
+                        ? "qrc:/icons-right-checked/light-high.svg"
+                        : "qrc:/icons-right/light-high.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
         anchors.right: parent.right
         anchors.rightMargin: 210
@@ -51,22 +53,24 @@ Item {
         anchors.topMargin: 60
     }
     Image {
-        source: myController.hiBeam
-                        ? "qrc:/icons-right-checked/light-high.svg"
-                        : "qrc:/icons-right/light-high.svg"
+        source: myController.fogLight
+                        ?"qrc:/icons-right/light-fog.svg"
+                        :"qrc:/icons-right/light-fog2.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
         anchors.right: parent.right
-        anchors.rightMargin: 170
+        anchors.rightMargin: 180
         anchors.top: parent.top
-        anchors.topMargin: 80
+        anchors.topMargin: 90
     }
     Image {
-        source: "qrc:/icons-right/light-fog.svg"
+        source: myController.dimLight
+                        ?"qrc:/icons-right/light-dimmed.svg"
+                        :"qrc:/icons-right/light-dimmed2.svg"
         width: 30; height: 30; fillMode: Image.PreserveAspectFit
         anchors.right: parent.right
-        anchors.rightMargin: 130
+        anchors.rightMargin: 150
         anchors.top: parent.top
-        anchors.topMargin: 110
+        anchors.topMargin: 120
     }
 
 }

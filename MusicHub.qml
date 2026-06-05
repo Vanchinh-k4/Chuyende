@@ -128,7 +128,7 @@ Item {
                                 Layout.preferredHeight: 24
                             }
                             Text {
-                                text: "Tất cả bài hát (USB)"
+                                text: "Tất cả bài hát"
                                 color: usbMouse.containsMouse ? "white" : "#94a3b8"
                                 font.pixelSize: 16
                                 Layout.fillWidth: true
@@ -138,7 +138,7 @@ Item {
                             id: usbMouse
                             anchors.fill: parent
                             hoverEnabled: true
-                            onClicked: contentLoader.setSource("PlaylistView.qml", { "pageTitle": "Tất cả bài hát (USB)", "playlistType": "all" })
+                            onClicked: contentLoader.setSource("PlaylistView.qml", { "pageTitle": "Tất cả bài hát", "playlistType": "all" })
                         }
                     }
 

@@ -27,3 +27,11 @@ HEADERS += \
     dashboardcontroller.h \
     musiccontroller.h \
     serialmanager.h
+
+
+DISTFILES += \
+    Data_Lab05/Qt/img_Lab05/icons/icons-right/mdi_car-light-dimmed (copy).svg \
+    Data_Lab05/Qt/img_Lab05/icons/icons-right/mdi_car-light-dimmed (copy).svg \
+    Data_Lab05/Qt/img_Lab05/icons/icons-right/mdi_car-light-fog (copy).svg \
+    Data_Lab05/Qt/img_Lab05/icons/icons-right/mdi_car-light-fog (copy).svg
+

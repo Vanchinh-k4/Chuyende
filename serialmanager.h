@@ -27,4 +27,4 @@ private:
     void connectToDevice(); // Hàm tự động dò tìm ESP32
 };
 
-#endif // SERIALMANAGER_H
+#endif

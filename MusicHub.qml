@@ -20,7 +20,7 @@ Item {
             Layout.fillHeight: true
             spacing: hubRoot.width < 900 ? 15 : 30
 
-            // --- CỘT TRÁI (SIDEBAR) RESPONSIVE ---
+            //  CỘT TRÁI (SIDEBAR) RESPONSIVE
             Rectangle {
                 // TỰ THU HẸP SIDEBAR XUỐNG 220PX KHI BỊ CHIA ĐÔI MÀN HÌNH
                 Layout.preferredWidth: hubRoot.width < 900 ? 220 : 320
@@ -291,9 +291,7 @@ Item {
             }
         }
 
-        // ==========================================
         // MINI PLAYER RESPONSIVE
-        // ==========================================
         Rectangle {
             id: miniPlayer
             Layout.fillWidth: true
@@ -322,10 +320,10 @@ Item {
                 anchors.rightMargin: hubRoot.width < 900 ? 10 : 15
                 spacing: hubRoot.width < 900 ? 10 : 20
 
-                // 1. THU NHỎ KHỐI ICON MUSIC
+                // THU NHỎ KHỐI ICON MUSIC
                 Rectangle {
-                    width: 45 // Từ 60 -> 45
-                    height: 45 // Từ 60 -> 45
+                    width: 45
+                    height: 45
                     radius: 12
                     gradient: Gradient {
                         GradientStop { position: 0.0; color: "#c084fc" }
@@ -333,8 +331,8 @@ Item {
                     }
                     Image {
                         source: "qrc:/image_icons/music.png"
-                        width: 24 // Từ 30 -> 24
-                        height: 24 // Từ 30 -> 24
+                        width: 24
+                        height: 24
                         anchors.centerIn: parent
                         RotationAnimator on rotation {
                             running: MusicApp.isPlaying
@@ -355,14 +353,14 @@ Item {
                         text: miniPlayer.hasValidSong ? MusicApp.playlist[MusicApp.currentSongIndex].title : ""
                         color: "white"
                         font.bold: true
-                        font.pixelSize: 15 // Từ 18 -> 15
+                        font.pixelSize: 15
                         elide: Text.ElideRight
                         width: parent.width
                     }
                     Text {
                         text: miniPlayer.hasValidSong ? MusicApp.playlist[MusicApp.currentSongIndex].artist : ""
                         color: "#94a3b8"
-                        font.pixelSize: 12 // Từ 14 -> 12
+                        font.pixelSize: 12
                         elide: Text.ElideRight
                         width: parent.width
                     }
@@ -388,13 +386,13 @@ Item {
                     }
                 }
 
-                // 3. THU NHỎ CÁC NÚT ĐIỀU KHIỂN
+                //  THU NHỎ CÁC NÚT ĐIỀU KHIỂN
                 Row {
                     spacing: hubRoot.width < 900 ? 10 : 15
                     Layout.alignment: Qt.AlignVCenter
 
                     Item {
-                        width: 30; height: 30 // Từ 40 -> 30
+                        width: 30; height: 30
                         scale: mousePrevMini.pressed ? 0.8 : (mousePrevMini.containsMouse ? 1.1 : 1.0)
                         Behavior on scale { NumberAnimation { duration: 100 } }
                         Image { source: "qrc:/image_icons/previous.png"; anchors.fill: parent }
@@ -407,7 +405,7 @@ Item {
                     }
 
                     Item {
-                        width: 30; height: 30 // Từ 40 -> 30
+                        width: 30; height: 30
                         scale: mousePlayMini.pressed ? 0.8 : (mousePlayMini.containsMouse ? 1.1 : 1.0)
                         Behavior on scale { NumberAnimation { duration: 100 } }
                         Image { source: MusicApp.isPlaying ? "qrc:/image_icons/pause.png" : "qrc:/image_icons/play.png"; anchors.fill: parent }
@@ -420,7 +418,7 @@ Item {
                     }
 
                     Item {
-                        width: 30; height: 30 // Từ 40 -> 30
+                        width: 30; height: 30
                         scale: mouseNextMini.pressed ? 0.8 : (mouseNextMini.containsMouse ? 1.1 : 1.0)
                         Behavior on scale { NumberAnimation { duration: 100 } }
                         Image { source: "qrc:/image_icons/next.png"; anchors.fill: parent }

@@ -26,13 +26,13 @@ Window {
         var screenW = Screen.desktopAvailableWidth
         var screenH = Screen.desktopAvailableHeight
 
-        // Setup khối Music: Chiếm 38% màn hình, lùi vào lề 2%
+        // Setup khối Music: Chiếm 50% màn hình, lùi vào lề 2%
         root.width = screenW * 0.5
         root.height = 900  // Chiều cao chuẩn ôm vừa khít giao diện
         root.x = screenW * 0.02
         root.y = (screenH - root.height) / 2 // Căn giữa theo chiều dọc
 
-        // ---> THÊM ĐOẠN NÀY ĐỂ KHÓA MÀN HÌNH CHÍNH (MUSIC) <---
+        // KHÓA MÀN HÌNH CHÍNH
         root.minimumWidth = root.width
         root.maximumWidth = root.width
         root.minimumHeight = root.height
@@ -52,9 +52,7 @@ Window {
         }
     }
 
-    // =========================================================
-    // GIAO DIỆN: TOP BAR
-    // =========================================================
+    // TOP BAR
     Rectangle {
         id: topBar
         height: 50
@@ -98,10 +96,7 @@ Window {
             Image { source: "qrc:/image_icons/bluetooth.png"; width: 25; height: 25; fillMode: Image.PreserveAspectFit }
         }
     }
-
-    // =========================================================
-    // GIAO DIỆN: RIGHT BAR MENU
-    // =========================================================
+    //  RIGHT BAR MENU
     Rectangle {
         id: rightBar
         width: 80
@@ -172,10 +167,7 @@ Window {
         replaceEnter: Transition { PropertyAnimation { property: "opacity"; from: 0.0; to: 1.0; duration: 250 } }
         replaceExit: Transition { PropertyAnimation { property: "opacity"; from: 1.0; to: 0.0; duration: 250 } }
     }
-
-    // =========================================================
-    // 2. WINDOW MÀN HÌNH ĐIỀU KHIỂN Ô TÔ (BÊN PHẢI)
-    // =========================================================
+    // WINDOW MÀN HÌNH ĐIỀU KHIỂN Ô TÔ (BÊN PHẢI)
     Component {
         id: carWindowComponent
         Window {
@@ -205,14 +197,14 @@ Window {
 
         var screenW = Screen.desktopAvailableWidth
 
-        // Setup khối Car: Chiếm 58% màn hình, chừa lại khe hở 1% ở giữa 2 màn hình
+        // Setup khối Car: Chiếm 50% màn hình, chừa lại khe hở 1% ở giữa 2 màn hình
         carWindowInstance.width = screenW * 0.50
         carWindowInstance.height = root.height // Ép bằng chiều cao màn Music (520)
 
         carWindowInstance.x = root.x + root.width + (screenW * 0.01) // Xếp ngay sát bên phải
         carWindowInstance.y = root.y // Phẳng hàng tuyệt đối với màn Music
 
-        // ---> THÊM ĐOẠN NÀY ĐỂ KHÓA MÀN HÌNH CHỤP Ô TÔ <---
+        //  KHÓA MÀN HÌNH CHỤP Ô TÔ
         carWindowInstance.minimumWidth = carWindowInstance.width
         carWindowInstance.maximumWidth = carWindowInstance.width
         carWindowInstance.minimumHeight = carWindowInstance.height

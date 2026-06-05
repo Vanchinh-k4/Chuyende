@@ -17,7 +17,6 @@ Item {
         Behavior on rotation { NumberAnimation { duration: 200 } }
     }
 
-    // THÊM HÌNH TRÒN TẠI TÂM (ĐUÔI KIM)
     Rectangle {
         width: 20
         height: 20

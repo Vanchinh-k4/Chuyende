@@ -6,30 +6,6 @@ Item {
         anchors.fill: parent
         source: "qrc:/Speedometer.png"
         fillMode: Image.PreserveAspectFit
-
-        // // HIỂN THỊ TỐC ĐỘ ĐỘNG
-        // Text {
-        //      id: speedText
-        //      // Tính toán vận tốc (km/h) dựa trên góc quay của kim (speedAngle)
-        //      // Giả định góc quay từ -135 độ (0 km/h) đến +135 độ (220 km/h)
-        //      property int currentSpeed: Math.max(0, Math.round((myController.speedAngle + 135) * (220 / 270)))
-
-        //      text: currentSpeed
-        //      color: "white"
-        //      font.pixelSize: 45
-        //      font.bold: true
-        //      anchors.centerIn: parent
-        //      anchors.verticalCenterOffset: 30
-        // }
-
-        // Text {
-        //      text: "km/h"
-        //      color: "#64748b"
-        //      font.pixelSize: 14
-        //      font.bold: true
-        //      anchors.top: speedText.bottom
-        //      anchors.horizontalCenter: parent.horizontalCenter
-        // }
     }
 
     QIndicator {

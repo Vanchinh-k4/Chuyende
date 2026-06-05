@@ -104,4 +104,4 @@ private:
     void syncActivePlaylist();
 };
 
-#endif // MUSICCONTROLLER_H
+#endif

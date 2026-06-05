@@ -2,43 +2,42 @@
 #define DASHBOARDCONTROLLER_H
 
 #include <QObject>
-#include <QSerialPort>      // THÊM MỚI
-#include <QSerialPortInfo>  // THÊM MỚI
-#include <QJsonDocument>    // THÊM MỚI
-#include <QJsonObject>      // THÊM MỚI
+#include <QSerialPort>
+#include <QSerialPortInfo>
+#include <QJsonDocument>
+#include <QJsonObject>
 
 class DashboardController : public QObject
 {
     Q_OBJECT
 
-    // 2 Biến cho Slider (Giá trị thô)
+    //  Biến cho Slider (Giá trị thô)
     Q_PROPERTY(int speed READ speed WRITE setSpeed NOTIFY speedChanged)
     Q_PROPERTY(int tacho READ tacho WRITE setTacho NOTIFY tachoChanged)
 
-    // THÊM MỚI: 2 Biến Góc quay để QML đọc (Kết quả sau khi C++ tính toán)
+    //  Biến Góc quay để QML đọc (Kết quả sau khi C++ tính toán)
     Q_PROPERTY(double speedAngle READ speedAngle NOTIFY speedAngleChanged)
     Q_PROPERTY(double tachoAngle READ tachoAngle NOTIFY tachoAngleChanged)
 
-    // 5 Biến cho Buttons
+    //  Biến cho Buttons
     Q_PROPERTY(bool turnLeft READ turnLeft WRITE setTurnLeft NOTIFY turnLeftChanged)
     Q_PROPERTY(bool turnRight READ turnRight WRITE setTurnRight NOTIFY turnRightChanged)
     Q_PROPERTY(bool hiBeam READ hiBeam WRITE setHiBeam NOTIFY hiBeamChanged)
-    Q_PROPERTY(bool fogLight READ fogLight WRITE setFogLight NOTIFY fogLightChanged) // ĐÃ ĐỔI THÀNH FOG LIGHT
-    Q_PROPERTY(bool dimLight READ dimLight WRITE setDimLight NOTIFY dimLightChanged) // ĐÃ ĐỔI THÀNH DIM LIGHT
+    Q_PROPERTY(bool fogLight READ fogLight WRITE setFogLight NOTIFY fogLightChanged)
+    Q_PROPERTY(bool dimLight READ dimLight WRITE setDimLight NOTIFY dimLightChanged)
 
 public:
     explicit DashboardController(QObject *parent = nullptr);
 
     int speed() const;
     int tacho() const;
-    double speedAngle() const; // THÊM MỚI
-    double tachoAngle() const; // THÊM MỚI
-
+    double speedAngle() const;
+    double tachoAngle() const;
     bool turnLeft() const;
     bool turnRight() const;
     bool hiBeam() const;
-    bool fogLight() const; // ĐÃ ĐỔI
-    bool dimLight() const; // ĐÃ ĐỔI
+    bool fogLight() const;
+    bool dimLight() const;
 
 public slots:
     void setSpeed(int speed);
@@ -47,48 +46,40 @@ public slots:
     void setTurnRight(bool turnRight);
     void setHiBeam(bool hiBeam);
 
-    // void setEngineOil(bool engineOil);
-    // void setBattery(bool battery);
-    // void sendCommandToESP(QString cmd);
-
-    void setFogLight(bool fogLight); // ĐÃ ĐỔI
-    void setDimLight(bool dimLight); // ĐÃ ĐỔI
+    void setFogLight(bool fogLight);
+    void setDimLight(bool dimLight);
     void sendCommandToESP(QString cmd);
 
-private slots:                     // <--- THÊM KHU VỰC NÀY
-    void readSerialData();         // <--- THÊM DÒNG NÀY
+private slots:
+    void readSerialData();
 
 signals:
     void speedChanged();
     void tachoChanged();
-    void speedAngleChanged(); // THÊM MỚI
-    void tachoAngleChanged(); // THÊM MỚI
+    void speedAngleChanged();
+    void tachoAngleChanged();
 
     void turnLeftChanged();
     void turnRightChanged();
     void hiBeamChanged();
-    void fogLightChanged(); // ĐÃ ĐỔI
-    void dimLightChanged(); // ĐÃ ĐỔI
+    void fogLightChanged();
+    void dimLightChanged();
 
 private:
     int m_speed;
     int m_tacho;
-    double m_speedAngle; // THÊM MỚI
-    double m_tachoAngle; // THÊM MỚI
+    double m_speedAngle;
+    double m_tachoAngle;
 
     bool m_turnLeft;
     bool m_turnRight;
     bool m_hiBeam;
 
-    // bool m_engineOil;
-    // bool m_battery;
+    bool m_fogLight;
+    bool m_dimLight;
 
-    bool m_fogLight; // ĐÃ ĐỔI
-    bool m_dimLight; // ĐÃ ĐỔI
-
-
-    QSerialPort *serial;   // THÊM MỚI: Đối tượng quản lý cáp USB
-    void connectToESP();   // THÊM MỚI: Hàm khởi tạo kết nối
+    QSerialPort *serial;   //  Đối tượng quản lý cáp USB
+    void connectToESP();   // Hàm khởi tạo kết nối
 };
 
-#endif // DASHBOARDCONTROLLER_H
+#endif

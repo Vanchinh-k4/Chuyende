@@ -70,10 +70,7 @@ Item {
 
             // Tọa độ Y: Chạy từ trên (0.05) xuống dưới
             y: (parent.height * 0.05) + (progress * parent.height * 0.9)
-
-            // TỌA ĐỘ X (CÔNG THỨC CHUẨN LÀN TRÁI):
-            // -45 : Nằm giữa làn trái lúc ở tít chân trời
-            // progress * 260 : Dạt rất mạnh sang trái khi tới gần để bám đúng giữa làn
+            // progress * 40 : Dạt rất mạnh sang trái khi tới gần để bám đúng giữa làn
             x: (parent.width / 2) - 10 - (progress * 40) - (width / 2)
 
             scale: 0.1 + (progress * 1.1)

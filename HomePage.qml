@@ -71,10 +71,7 @@ Item {
         Item {
             Layout.fillHeight: true
         }
-
-        // ==========================================
         // MINI PLAYER
-        // ==========================================
         Rectangle {
             id: miniPlayerHome
             Layout.fillWidth: true
@@ -84,7 +81,7 @@ Item {
             border.color: "#1e293b"
             border.width: 1
 
-            // ĐÃ THÊM DÒNG NÀY: CHỈ HIỂN THỊ KHI ĐÃ CÓ NHẠC VÀ ĐÃ BẤM PHÁT
+            // CHỈ HIỂN THỊ KHI ĐÃ CÓ NHẠC VÀ ĐÃ BẤM PHÁT
             visible: MusicApp.playlist.length > 0 && MusicApp.hasStartedPlaying
             property var playingSong: MusicApp.playingSongInfo
             property bool hasValidSong: MusicApp.playlist.length > 0 && MusicApp.currentSongIndex >= 0 && MusicApp.currentSongIndex < MusicApp.playlist.length

@@ -9,9 +9,7 @@ Item {
 
     property bool hasValidSong: MusicApp.playlist.length > 0 && MusicApp.currentSongIndex >= 0 && MusicApp.currentSongIndex < MusicApp.playlist.length
 
-    // ==========================================
     // LISTVIEW GÁNH TOÀN BỘ MÀN HÌNH
-    // ==========================================
     ListView {
         id: playlistView
         anchors.fill: parent
@@ -19,7 +17,7 @@ Item {
         anchors.topMargin: nowPlayingRoot.width < 600 ? 20 : 40
         anchors.bottomMargin: nowPlayingRoot.width < 600 ? 20 : 40
 
-        // --- SỬA THÀNH LỀ TRONG CỦA FLICKABLE (KHÔNG CÓ ANCHORS) ---
+        // SỬA THÀNH LỀ TRONG CỦA FLICKABLE (KHÔNG CÓ ANCHORS)
         leftMargin: nowPlayingRoot.width < 600 ? 20 : 40
         rightMargin: nowPlayingRoot.width < 600 ? 20 : 40
         model: MusicApp.playlist
@@ -39,9 +37,9 @@ Item {
             }
         }
 
-        // ==========================================
+
         // HEADER: NHÉT TOÀN BỘ ĐĨA THAN VÀO ĐÂY ĐỂ CUỘN ĐƯỢC
-        // ==========================================
+
         header: ColumnLayout {
             width: playlistView.width - playlistView.leftMargin - playlistView.rightMargin - (vbar.visible ? 25 : 0)
             spacing: nowPlayingRoot.width < 600 ? 15 : 30
@@ -93,7 +91,7 @@ Item {
                     }
                 }
 
-                // --- TÊN BÀI HÁT & ICON TIM ---
+                //  TÊN BÀI HÁT & ICON TIM
                 RowLayout {
                     anchors.horizontalCenter: parent.horizontalCenter
                     spacing: 20
@@ -143,7 +141,7 @@ Item {
                     }
                 }
 
-                // --- THANH THỜI GIAN RESPONSIVE ---
+                // THANH THỜI GIAN RESPONSIVE
                 RowLayout {
                     width: Math.min(nowPlayingRoot.width - 60, 600)
                     anchors.horizontalCenter: parent.horizontalCenter
@@ -213,7 +211,7 @@ Item {
                     }
                 }
 
-                // --- HÀNG NÚT BẤM ---
+                //HÀNG NÚT BẤM
                 Row {
                     anchors.horizontalCenter: parent.horizontalCenter
                     spacing: nowPlayingRoot.width < 600 ? 10 : 15
@@ -366,9 +364,7 @@ Item {
             }
         }
 
-        // ==========================================
         // THIẾT KẾ CHO TỪNG BÀI HÁT (GIỮ NGUYÊN)
-        // ==========================================
         delegate: Rectangle {
             id: songRow
             width: playlistView.width - playlistView.leftMargin - playlistView.rightMargin - (vbar.visible ? 25 : 0)
@@ -510,9 +506,7 @@ Item {
         }
     }
 
-    // ==========================================
     // CÁC POPUP VÀ MENU CHO BÀI HÁT
-    // ==========================================
     Menu {
         id: addToPlaylistMenu
         property int targetSongIndex: -1

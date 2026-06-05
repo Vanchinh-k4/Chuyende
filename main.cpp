@@ -7,7 +7,7 @@
 
 // Include các file header của Controller C++
 #include "dashboardcontroller.h"
-#include "musiccontroller.h" // THÊM DÒNG NÀY
+#include "musiccontroller.h"
 
 int main(int argc, char *argv[])
 {
@@ -16,13 +16,13 @@ int main(int argc, char *argv[])
 
     // 1. Khởi tạo các Controller
     DashboardController controller;
-    MusicController musicCtrl; // THÊM DÒNG NÀY
+    MusicController musicCtrl;
     QObject::connect(&musicCtrl, &MusicController::requestCommandESP,
                      &controller, &DashboardController::sendCommandToESP);
 
     // 2. Bơm các Controller vào môi trường QML
     engine.rootContext()->setContextProperty("myController", &controller);
-    engine.rootContext()->setContextProperty("MusicApp", &musicCtrl); // THÊM DÒNG NÀY ĐỂ QML GỌI ĐƯỢC
+    engine.rootContext()->setContextProperty("MusicApp", &musicCtrl);
 
     const QUrl url(QStringLiteral("qrc:/main.qml"));
 
@@ -41,5 +41,5 @@ int main(int argc, char *argv[])
 
     engine.load(url);
 
-    return app.exec(); // Đổi QCoreApplication::exec() thành app.exec() để chuẩn xác hơn với QGuiApplication
+    return app.exec();
 }

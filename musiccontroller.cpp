@@ -3,7 +3,7 @@
 
 MusicController::MusicController(QObject *parent)
     : QObject(parent),
-    m_playingPlaylistType(""), // FIX CẢNH BÁO: Đã sắp xếp lại đúng thứ tự khai báo
+    m_playingPlaylistType(""),
     m_isPlaying(false),
     m_currentSongIndex(0),
     m_songProgress(0.0),
@@ -383,10 +383,10 @@ void MusicController::setIsPlaying(bool playing) {
         m_isPlaying = playing;
         if (m_isPlaying) {
             m_timer->start(1000);
-            emit requestCommandESP("play");  // <--- THÊM DÒNG NÀY
+            emit requestCommandESP("play");
         } else {
             m_timer->stop();
-            emit requestCommandESP("pause"); // <--- THÊM DÒNG NÀY
+            emit requestCommandESP("pause");
         }
         emit isPlayingChanged();
     }
@@ -410,14 +410,7 @@ QVariantList MusicController::playlist() const { return m_playlist; }
 QVariantList MusicController::customPlaylists() const { return m_customPlaylistsInfo; }
 bool MusicController::isPlaying() const { return m_isPlaying; }
 bool MusicController::hasStartedPlaying() const { return m_hasStartedPlaying; }
-// void MusicController::setIsPlaying(bool playing) {
-//     if (m_isPlaying != playing) {
-//         m_isPlaying = playing;
-//         if (m_isPlaying) m_timer->start(1000);
-//         else m_timer->stop();
-//         emit isPlayingChanged();
-//     }
-// }
+
 int MusicController::currentSongIndex() const { return m_currentSongIndex; }
 void MusicController::setCurrentSongIndex(int index) {
     if (m_currentSongIndex != index) {
@@ -445,7 +438,7 @@ void MusicController::setIsRepeat(bool repeat) {
     if (m_isRepeat != repeat) {
         m_isRepeat = repeat;
 
-        // --- THÊM 2 DÒNG NÀY ĐỂ BÁO CHO ESP32 BIẾT ---
+        //  BÁO CHO ESP32 BIẾT
         if (m_isRepeat) emit requestCommandESP("repeat_on");
         else emit requestCommandESP("repeat_off");
 

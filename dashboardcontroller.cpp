@@ -56,11 +56,9 @@ void DashboardController::readSerialData() {
             if (obj.contains("hiBeam")) {
                 setHiBeam(obj["hiBeam"].toBool());
             }
-            // Đã đổi key JSON từ "engineOil" -> "fogLight" cho đồng bộ với RTOS trên ESP32
             if (obj.contains("fogLight")) {
                 setFogLight(obj["fogLight"].toBool());
             }
-            // Đã đổi key JSON từ "battery" -> "dimLight" cho đồng bộ với RTOS trên ESP32
             if (obj.contains("dimLight")) {
                 setDimLight(obj["dimLight"].toBool());
             }
@@ -71,7 +69,6 @@ void DashboardController::readSerialData() {
 // Hàm đẩy lệnh điều khiển nhạc từ QML xuống ESP32
 void DashboardController::sendCommandToESP(QString cmd) {
     if (serial && serial->isOpen()) {
-        // BẮT BUỘC có "\n" để lệnh FreeRTOS bên dưới ESP32 nhận biết được
         QString commandToSend = cmd + "\n";
         serial->write(commandToSend.toUtf8());
         serial->flush();
@@ -81,9 +78,7 @@ void DashboardController::sendCommandToESP(QString cmd) {
     }
 }
 
-// =========================================================
 // SLIDERS VÀ LOGIC TÍNH GÓC KIM ĐỒNG HỒ
-// =========================================================
 int DashboardController::speed() const { return m_speed; }
 double DashboardController::speedAngle() const { return m_speedAngle; }
 
@@ -112,10 +107,7 @@ void DashboardController::setTacho(int tacho) {
     emit tachoAngleChanged();
 }
 
-// =========================================================
 // BUTTONS VÀ LOGIC KHÓA LẪN (MUTUAL EXCLUSIVITY) ĐÃ ĐỒNG BỘ
-// =========================================================
-
 bool DashboardController::turnLeft() const { return m_turnLeft; }
 void DashboardController::setTurnLeft(bool turnLeft) {
     if (m_turnLeft == turnLeft) return;

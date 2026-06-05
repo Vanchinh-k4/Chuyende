@@ -24,11 +24,10 @@ Item {
         source: "qrc:/TopBar.png"
         fillMode: Image.PreserveAspectFit
 
-        // --- LOGO MỚI (ĐÈ LÊN VỊ TRÍ SUZUKI) ---
+        // LOGO MỚI
         Image {
             id: customLogo
-            // Thay đường dẫn này bằng file logo của bạn (.png hoặc .svg)
-            source: "qrc:/image_icons/logo_nhom3.png"
+            // Thay đường dẫn này bằng file logo của bạn
 
             // Bạn có thể tùy chỉnh width/height ở đây cho vừa mắt
             width: 80

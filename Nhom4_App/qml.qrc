@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>Common/CircularGauge.qml</file>
+        <file>Common/QIndicator.qml</file>
+        <file>Common/Speedometer.qml</file>
+        <file>Common/Tachometer.qml</file>
+        <file>Common/IndicatorItem.qml</file>
+        <file>Common/DashboardScreen.qml</file>
+        <file>Common/TextInputScreen.qml</file>
+        <file>Common/VirtualKeyboard.qml</file>
+    </qresource>
+</RCC>

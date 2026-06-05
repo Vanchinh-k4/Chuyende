@@ -2,7 +2,10 @@
 #define DASHBOARDCONTROLLER_H
 
 #include <QObject>
-
+#include <QSerialPort>      // THÊM MỚI
+#include <QSerialPortInfo>  // THÊM MỚI
+#include <QJsonDocument>    // THÊM MỚI
+#include <QJsonObject>      // THÊM MỚI
 class DashboardController : public QObject
 {
     Q_OBJECT
@@ -44,6 +47,8 @@ public slots:
     void setHiBeam(bool hiBeam);
     void setEngineOil(bool engineOil);
     void setBattery(bool battery);
+private slots:                     // <--- THÊM KHU VỰC NÀY
+    void readSerialData();         // <--- THÊM DÒNG NÀY
 
 signals:
     void speedChanged();
@@ -68,6 +73,9 @@ private:
     bool m_hiBeam;
     bool m_engineOil;
     bool m_battery;
+
+    QSerialPort *serial;   // THÊM MỚI: Đối tượng quản lý cáp USB
+    void connectToESP();   // THÊM MỚI: Hàm khởi tạo kết nối
 };
 
 #endif // DASHBOARDCONTROLLER_H

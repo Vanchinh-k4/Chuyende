@@ -25,7 +25,7 @@
         <file alias="TopBar.png">Data_Lab05/Qt/img_Lab05/TopBar.png</file>
         <file alias="shade.png">Data_Lab05/Qt/img_Lab05/shade.png</file>
         <file alias="SportCarFloorShadow.png">Data_Lab05/Qt/img_Lab05/SportCarFloorShadow.png</file>
-        <file>PlaylistView.qml</file>
+
     </qresource>
     <qresource prefix="/image_icons">
         <file alias="wifi.png">image_icons/wifi.png</file>

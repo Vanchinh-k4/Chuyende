@@ -18,6 +18,7 @@ int main(int argc, char *argv[])
     DashboardController controller;
     MusicController musicCtrl; // THÊM DÒNG NÀY
 
+
     // 2. Bơm các Controller vào môi trường QML
     engine.rootContext()->setContextProperty("myController", &controller);
     engine.rootContext()->setContextProperty("MusicApp", &musicCtrl); // THÊM DÒNG NÀY ĐỂ QML GỌI ĐƯỢC

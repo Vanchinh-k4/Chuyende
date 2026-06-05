@@ -5,6 +5,46 @@ DashboardController::DashboardController(QObject *parent)
     m_speed(0), m_tacho(0), m_speedAngle(-120.0), m_tachoAngle(-120.0),
     m_turnLeft(false), m_turnRight(false), m_hiBeam(false), m_engineOil(false), m_battery(false)
 {
+    // THÊM MỚI: Khởi tạo kết nối USB ngay khi chạy app
+    serial = new QSerialPort(this);
+    connectToESP();
+    connect(serial, &QSerialPort::readyRead, this, &DashboardController::readSerialData);
+}
+
+// THÊM MỚI: Hàm tự động quét và mở cổng kết nối với ESP32
+void DashboardController::connectToESP() {
+    for (const QSerialPortInfo &info : QSerialPortInfo::availablePorts()) {
+        serial->setPortName(info.portName());
+        serial->setBaudRate(QSerialPort::Baud115200);
+
+        if (serial->open(QIODevice::ReadOnly)) {
+            qDebug() << "Đã kết nối ESP32 tại cổng:" << info.portName();
+            return;
+        }
+    }
+    qDebug() << "LỖI: Không tìm thấy mạch ESP32. Hãy kiểm tra cáp USB!";
+}
+
+// THÊM MỚI: Xử lý dữ liệu bay từ cáp USB vào
+             void DashboardController::readSerialData() {
+    while (serial->canReadLine()) {
+        QByteArray data = serial->readLine().trimmed();
+
+        QJsonParseError error;
+        QJsonDocument doc = QJsonDocument::fromJson(data, &error);
+
+        if (error.error == QJsonParseError::NoError && doc.isObject()) {
+            QJsonObject obj = doc.object();
+
+            // Đọc JSON và nạp vào 2 hàm Setters đã có sẵn của bạn
+            if (obj.contains("speed")) {
+                setSpeed(obj["speed"].toInt());
+            }
+            if (obj.contains("tacho")) {
+                setTacho(obj["tacho"].toInt());
+            }
+        }
+    }
 }
 
 //  SLIDERS VÀ LOGIC TÍNH GÓC

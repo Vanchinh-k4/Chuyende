@@ -1,4 +1,4 @@
-QT += quick
+QT += core gui qml quick serialport multimedia
 
 # You can make your code fail to compile if it uses deprecated APIs.
 # In order to do so, uncomment the following line.
@@ -7,7 +7,8 @@ QT += quick
 SOURCES += \
         main.cpp \
         dashboardcontroller.cpp \
-        musiccontroller.cpp
+        musiccontroller.cpp \
+        serialmanager.cpp
 
 RESOURCES += qml.qrc
 
@@ -24,4 +25,5 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 
 HEADERS += \
     dashboardcontroller.h \
-    musiccontroller.h
+    musiccontroller.h \
+    serialmanager.h

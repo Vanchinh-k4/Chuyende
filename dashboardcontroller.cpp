@@ -17,7 +17,7 @@ void DashboardController::connectToESP() {
         serial->setPortName(info.portName());
         serial->setBaudRate(QSerialPort::Baud115200);
 
-        if (serial->open(QIODevice::ReadOnly)) {
+        if (serial->open(QIODevice::ReadWrite)) {
             qDebug() << "Đã kết nối ESP32 tại cổng:" << info.portName();
             return;
         }

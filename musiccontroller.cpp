@@ -34,12 +34,16 @@ void MusicController::loadInitialData()
         song["isFavorite"] = false;
         return song;
     };
-
-    m_usbPlaylist.append(createSong("Đêm Nay Không Ngủ", "Hiếu Thứ Hai", "3:45"));
-    m_usbPlaylist.append(createSong("Có Chắc Yêu Là Đây", "Sơn Tùng M-TP", "4:12"));
-    m_usbPlaylist.append(createSong("Waiting For You", "MONO", "3:58"));
-    m_usbPlaylist.append(createSong("Nơi Này Có Anh", "Sơn Tùng M-TP", "4:32"));
-    m_usbPlaylist.append(createSong("Thiên Mệnh", "Quân AP", "5:01"));
+    m_usbPlaylist.append(createSong("Đừng làm trái tim anh đau", "Sơn Tùng M-TP", "5:25"));
+    m_usbPlaylist.append(createSong("Nơi này có anh", "Sơn Tùng M-TP", "4:18"));
+    m_usbPlaylist.append(createSong("Sugar", "Maroon 5", "5:01"));
+    m_usbPlaylist.append(createSong("Gió đêm qua đường", "Chu Thúy Quỳnh", "4:16"));
+    m_usbPlaylist.append(createSong("Pen Pineapple Apple Pen", "Pikotaro", "2:33"));
+    m_usbPlaylist.append(createSong("Baby", "Justin Bieber", "4:00"));
+    m_usbPlaylist.append(createSong("50 năm về sau", "Đặng Thanh Tuyền", "4:59"));
+    m_usbPlaylist.append(createSong("Cho con", "BRay", "2:17"));
+    m_usbPlaylist.append(createSong("Mất kết nối", "Dương Domic", "3:27"));
+    m_usbPlaylist.append(createSong("Phép màu", "Nguyễn Hùng", "4:16"));
 
     loadPlaylist("all");
 }
@@ -263,6 +267,9 @@ void MusicController::playSong(int index)
 {
     if (index < 0 || index >= m_playlist.count()) return;
 
+    QString cmd = QString("play_track:%1").arg(index + 1);
+    emit requestCommandESP(cmd);
+
     m_currentSongIndex = index;
     m_songProgress = 0.0;
     m_isPlaying = true;
@@ -299,16 +306,21 @@ void MusicController::playSong(int index)
 
 void MusicController::nextSong()
 {
-    emit requestCommandESP("next");
     if (m_playlist.isEmpty()) { setIsPlaying(false); return; }
+
     if (m_isRepeat) playSong(m_currentSongIndex);
     else if (m_isShuffle) {
+        // NẾU ĐANG BẬT SHUFFLE
         int nextIdx = m_currentSongIndex;
         if (m_playlist.count() > 1) {
-            while (nextIdx == m_currentSongIndex) nextIdx = QRandomGenerator::global()->bounded(m_playlist.count());
+            // "Lắc xí ngầu" liên tục cho đến khi ra một bài khác với bài đang phát
+            while (nextIdx == m_currentSongIndex)
+                nextIdx = QRandomGenerator::global()->bounded(m_playlist.count());
         }
+        // Phát bài ngẫu nhiên vừa bốc được (gọi play_track:X xuống ESP32)
         playSong(nextIdx);
     } else {
+        // NẾU PHÁT THEO THỨ TỰ BÌNH THƯỜNG
         int nextIdx = (m_currentSongIndex + 1) % m_playlist.count();
         playSong(nextIdx);
     }
@@ -316,7 +328,7 @@ void MusicController::nextSong()
 
 void MusicController::prevSong()
 {
-    emit requestCommandESP("prev");
+    // emit requestCommandESP("prev");
     if (m_playlist.isEmpty()) { setIsPlaying(false); return; }
     int prevIdx = m_currentSongIndex - 1;
     if (prevIdx < 0) prevIdx = m_playlist.count() - 1;
@@ -422,6 +434,11 @@ bool MusicController::isRepeat() const { return m_isRepeat; }
 void MusicController::setIsRepeat(bool repeat) {
     if (m_isRepeat != repeat) {
         m_isRepeat = repeat;
+
+        // --- THÊM 2 DÒNG NÀY ĐỂ BÁO CHO ESP32 BIẾT ---
+        if (m_isRepeat) emit requestCommandESP("repeat_on");
+        else emit requestCommandESP("repeat_off");
+
         emit isRepeatChanged();
     }
 }

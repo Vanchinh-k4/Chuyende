@@ -4,7 +4,7 @@ DashboardController::DashboardController(QObject *parent)
     : QObject(parent),
     m_speed(0), m_tacho(0), m_speedAngle(-120.0), m_tachoAngle(-120.0),
     m_turnLeft(false), m_turnRight(false), m_hiBeam(false),
-    m_fogLight(false), m_dimLight(false)
+    m_fogLight(false), m_dimLight(false) // Đã đồng bộ tên biến mới
 {
     // Khởi tạo kết nối USB ngay khi chạy app
     serial = new QSerialPort(this);
@@ -20,13 +20,17 @@ void DashboardController::connectToESP() {
 
         if (serial->open(QIODevice::ReadWrite)) {
             qDebug() << "Đã kết nối ESP32 tại cổng:" << info.portName();
+
+            // GIỮ LẠI TỪ CODE BẠN KIA: Phát lệnh pause để ổn định âm thanh lúc khởi động
+            serial->write("pause\n");
+            serial->flush();
             return;
         }
     }
     qDebug() << "LỖI: Không tìm thấy mạch ESP32. Hãy kiểm tra cáp USB!";
 }
 
-// Xử lý dữ liệu bay từ cáp USB vào
+// Xử lý dữ liệu JSON truyền từ ESP32 lên màn hình QT
 void DashboardController::readSerialData() {
     while (serial->canReadLine()) {
         QByteArray data = serial->readLine().trimmed();
@@ -52,9 +56,11 @@ void DashboardController::readSerialData() {
             if (obj.contains("hiBeam")) {
                 setHiBeam(obj["hiBeam"].toBool());
             }
+            // Đã đổi key JSON từ "engineOil" -> "fogLight" cho đồng bộ với RTOS trên ESP32
             if (obj.contains("fogLight")) {
                 setFogLight(obj["fogLight"].toBool());
             }
+            // Đã đổi key JSON từ "battery" -> "dimLight" cho đồng bộ với RTOS trên ESP32
             if (obj.contains("dimLight")) {
                 setDimLight(obj["dimLight"].toBool());
             }
@@ -62,12 +68,13 @@ void DashboardController::readSerialData() {
     }
 }
 
+// Hàm đẩy lệnh điều khiển nhạc từ QML xuống ESP32
 void DashboardController::sendCommandToESP(QString cmd) {
     if (serial && serial->isOpen()) {
-        // BẮT BUỘC có "\n" để ESP32 biết câu lệnh đã kết thúc
+        // BẮT BUỘC có "\n" để lệnh FreeRTOS bên dưới ESP32 nhận biết được
         QString commandToSend = cmd + "\n";
         serial->write(commandToSend.toUtf8());
-        serial->flush(); // Ép đẩy dữ liệu đi ngay lập tức
+        serial->flush();
         qDebug() << "Đã gửi lệnh xuống ESP32:" << cmd;
     } else {
         qDebug() << "LỖI: Cổng USB chưa mở, không thể gửi lệnh!";
@@ -75,10 +82,11 @@ void DashboardController::sendCommandToESP(QString cmd) {
 }
 
 // =========================================================
-// SLIDERS VÀ LOGIC TÍNH GÓC
+// SLIDERS VÀ LOGIC TÍNH GÓC KIM ĐỒNG HỒ
 // =========================================================
 int DashboardController::speed() const { return m_speed; }
 double DashboardController::speedAngle() const { return m_speedAngle; }
+
 void DashboardController::setSpeed(int speed) {
     if (m_speed == speed) return;
     m_speed = speed;
@@ -105,7 +113,7 @@ void DashboardController::setTacho(int tacho) {
 }
 
 // =========================================================
-// BUTTONS VÀ LOGIC KHÓA LẪN (MUTUAL EXCLUSIVITY)
+// BUTTONS VÀ LOGIC KHÓA LẪN (MUTUAL EXCLUSIVITY) ĐÃ ĐỒNG BỘ
 // =========================================================
 
 bool DashboardController::turnLeft() const { return m_turnLeft; }
@@ -138,7 +146,7 @@ void DashboardController::setHiBeam(bool hiBeam) {
     m_hiBeam = hiBeam;
     emit hiBeamChanged();
 
-    // Khóa lẫn Cụm Đèn: Bật đèn Xa thì tắt đèn Gần và Phá sương
+    // Khóa lẫn Cụm Đèn: Bật đèn Xa (Pha) thì tắt đèn Gần (Cốt) và Phá sương
     if (m_hiBeam) {
         setFogLight(false);
         setDimLight(false);
@@ -151,7 +159,7 @@ void DashboardController::setFogLight(bool fogLight) {
     m_fogLight = fogLight;
     emit fogLightChanged();
 
-    // Khóa lẫn Cụm Đèn: Bật đèn Phá sương thì tắt đèn Xa và Gần
+    // Khóa lẫn Cụm Đèn: Bật đèn Phá sương thì tắt đèn Xa (Pha) và Gần (Cốt)
     if (m_fogLight) {
         setHiBeam(false);
         setDimLight(false);
@@ -164,7 +172,7 @@ void DashboardController::setDimLight(bool dimLight) {
     m_dimLight = dimLight;
     emit dimLightChanged();
 
-    // Khóa lẫn Cụm Đèn: Bật đèn Gần thì tắt đèn Xa và Phá sương
+    // Khóa lẫn Cụm Đèn: Bật đèn Gần (Cốt) thì tắt đèn Xa (Pha) và Phá sương
     if (m_dimLight) {
         setHiBeam(false);
         setFogLight(false);

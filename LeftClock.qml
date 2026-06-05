@@ -6,30 +6,6 @@ Item {
         anchors.fill: parent
         source: "qrc:/Tacometer.png"
         fillMode: Image.PreserveAspectFit
-
-        // HIỂN THỊ SỐ VÒNG TUA (RPM) ĐỘNG
-        // Text {
-        //     id: rpmText
-        //     // Tính toán vòng tua dựa trên góc quay của kim (tachoAngle)
-        //     // Giả định góc quay từ -135 độ (0) đến +135 độ (8000 RPM)
-        //     property int currentRpm: Math.max(0, Math.round((myController.tachoAngle + 135) * (8000 / 270)))
-
-        //     text: currentRpm
-        //     color: "white"
-        //     font.pixelSize: 45
-        //     font.bold: true
-        //     anchors.centerIn: parent
-        //     anchors.verticalCenterOffset: 30
-        // }
-
-        // Text {
-        //     text: "RPM"
-        //     color: "#64748b"
-        //     font.pixelSize: 14
-        //     font.bold: true
-        //     anchors.top: rpmText.bottom
-        //     anchors.horizontalCenter: parent.horizontalCenter
-        // }
     }
 
     QIndicator {
@@ -39,5 +15,16 @@ Item {
         rotation: myController.tachoAngle
 
         Behavior on rotation { NumberAnimation { duration: 200 } }
+    }
+
+    // THÊM HÌNH TRÒN TẠI TÂM (ĐUÔI KIM)
+    Rectangle {
+        width: 20
+        height: 20
+        radius: 10
+        color: "#111111" // Màu tối phù hợp với nền bảng điều khiển
+        border.color: "#555555"
+        border.width: 2
+        anchors.centerIn: parent
     }
 }
